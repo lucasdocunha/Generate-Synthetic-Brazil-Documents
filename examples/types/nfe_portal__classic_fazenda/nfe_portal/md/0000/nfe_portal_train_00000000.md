@@ -3,7 +3,7 @@
 | Campo | Valor |
 | --- | --- |
 |  | Chave de Acesso Número NF-e Versão |
-|  | 00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3 |
+|  | 00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1 |
 |  | 108863 |
 |  | 4.00 |
 
@@ -18,7 +18,7 @@ Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor T
 |  | 108863 |
 |  | 17/11/2024 11:00:57-03:00 |
 |  | 17/11/2024 11:00:57-03:00 |
-|  | 3.163,20 |
+|  | 2.556,64 |
 
 Emitente
 
@@ -26,8 +26,8 @@ CNPJ Nome / Razão Social Inscrição Estadual UF
 
 | Campo | Valor |
 | --- | --- |
-|  | 16.029.934/3392-85 |
-|  | Indústria e Comércio de Cavalcante EPP |
+|  | 51.602.993/4339-91 |
+|  | Indústria e Comércio de Cavalcante LTDA |
 |  | 003740119541 |
 |  | MG |
 
@@ -52,12 +52,12 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 | Campo | Valor |
 | --- | --- |
 |  | 0 - com aplicativo do Contribuinte |
-|  | Venda de produção do estabelecimento |
+|  | Venda |
 |  | 4.0.0 |
 |  | 1 - Saída |
 |  | 0 - À vista |
 |  | 1 - Normal |
-|  | oZyzGQ2boM1E3wTOPOK50U24kFx= |
+|  | oM1E3wTOPOK50U24kFxdNDYRzBK= |
 |  | 1 - Normal |
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -67,8 +67,8 @@ Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 | Campo | Valor |
 | --- | --- |
 |  | Autorização de Uso |
-|  | 100241016564027 |
-|  | 17/11/2024 às 11:08:20-03:00 |
-|  | 17/11/2024 às 11:08:20-03:00 |
+|  | 100243093268985 |
+|  | 17/11/2024 às 11:03:07-03:00 |
+|  | 17/11/2024 às 11:03:07-03:00 |
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

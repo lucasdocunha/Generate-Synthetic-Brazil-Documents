@@ -29,7 +29,6 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": true,
     "special_items": false,
     "issqn": false,
     "ibs_cbs": false,
@@ -45,7 +44,7 @@
     "display_pis_cofins": false,
     "duplicates_only": false,
     "decimals": 4,
-    "has_logo": true,
+    "has_logo": false,
     "erp_style": "linx_autosystem",
     "vertical_block_labels": false
   },

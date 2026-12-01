@@ -1,7 +1,7 @@
 {
   "doc_id": "dacce_train_00000000",
   "doc_type": "DACCE",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/dacce_train_00000000.xml",
     "pdf_path": "pdfs/0000/dacce_train_00000000.pdf",

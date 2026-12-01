@@ -59,6 +59,10 @@ def validate(doctype: str, out: str = "dataset"):
         typer.echo(f"  {len(result['schema_errors'])} erros de esquema")
     if result["missing_files"]:
         typer.echo(f"  {len(result['missing_files'])} referências de arquivo ausentes")
+    if result.get("fiscal_errors"):
+        typer.echo(f"  {len(result['fiscal_errors'])} incoerências fiscais nos XMLs:")
+        for path, err in result["fiscal_errors"][:20]:
+            typer.echo(f"    {Path(path).name}: {err}")
 
 
 @app.command()

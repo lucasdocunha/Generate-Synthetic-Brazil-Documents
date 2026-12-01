@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000006",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000006.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000006.pdf",
@@ -221,7 +221,7 @@
           ]
         ]
       },
-      "text": "00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7"
+      "text": "00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4"
     },
     {
       "element_id": "e00006",
@@ -419,10 +419,8 @@
     },
     {
       "element_id": "e00012",
-      "field_ids": [
-        "item_3_cst"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 101.167,
@@ -849,9 +847,9 @@
       "page": 1,
       "bbox": {
         "x": 168.778,
-        "y": 72.782,
-        "w": 12.453,
-        "h": 3.76,
+        "y": 72.823,
+        "w": 11.08,
+        "h": 3.719,
         "unit": "mm",
         "obb_points": [
           [
@@ -859,12 +857,12 @@
             73.15
           ],
           [
-            181.129,
-            72.782
+            179.757,
+            72.823
           ],
           [
-            181.231,
-            76.173
+            179.858,
+            76.214
           ],
           [
             168.879,
@@ -872,7 +870,7 @@
           ]
         ]
       },
-      "text": "388.723,17"
+      "text": "47.709,45"
     },
     {
       "element_id": "e00026",
@@ -1986,9 +1984,9 @@
       "page": 1,
       "bbox": {
         "x": 14.284,
-        "y": 159.085,
-        "w": 7.237,
-        "h": 3.605,
+        "y": 158.557,
+        "w": 24.933,
+        "h": 4.133,
         "unit": "mm",
         "obb_points": [
           [
@@ -1996,12 +1994,12 @@
             159.298
           ],
           [
-            21.42,
-            159.085
+            39.116,
+            158.557
           ],
           [
-            21.521,
-            162.476
+            39.217,
+            161.948
           ],
           [
             14.385,
@@ -2009,7 +2007,7 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Venda de mercadorias"
     },
     {
       "element_id": "e00061",
@@ -2178,9 +2176,9 @@
       "page": 1,
       "bbox": {
         "x": 157.218,
-        "y": 153.921,
-        "w": 37.275,
-        "h": 4.501,
+        "y": 154.062,
+        "w": 32.545,
+        "h": 4.36,
         "unit": "mm",
         "obb_points": [
           [
@@ -2188,12 +2186,12 @@
             155.031
           ],
           [
-            194.392,
-            153.921
+            189.662,
+            154.062
           ],
           [
-            194.493,
-            157.312
+            189.763,
+            157.454
           ],
           [
             157.319,
@@ -2201,7 +2199,7 @@
           ]
         ]
       },
-      "text": "08xXMOY7aQ/AiMuKWSzSQLSF"
+      "text": "SQLSF+QgIYTqhIVj79umMi/f"
     },
     {
       "element_id": "e00067",
@@ -2363,7 +2361,7 @@
           ]
         ]
       },
-      "text": "100234766000146"
+      "text": "100236459057810"
     },
     {
       "element_id": "e00072",
@@ -2427,7 +2425,7 @@
           ]
         ]
       },
-      "text": "02/04/2023 às 03:15:34-03:00"
+      "text": "02/04/2023 às 03:08:35-03:00"
     },
     {
       "element_id": "e00074",
@@ -3397,11 +3395,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 9.468,
+        "w": 8.922,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "CIM-911"
+      "text": "PAI-201"
     },
     {
       "element_id": "e00115",
@@ -3427,11 +3425,11 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 15.234,
+        "w": 41.166,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cimento 25kg"
+      "text": "PAINÇO P/ SEMEADURA - VERSAN"
     },
     {
       "element_id": "e00117",
@@ -3461,7 +3459,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25236310"
+      "text": "10082190"
     },
     {
       "element_id": "e00119",
@@ -3517,11 +3515,11 @@
       "bbox": {
         "x": 140.0,
         "y": 69.587,
-        "w": 2.057,
+        "w": 3.43,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "SC"
     },
     {
       "element_id": "e00123",
@@ -3547,11 +3545,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75,0000"
+      "text": "5,0000"
     },
     {
       "element_id": "e00125",
@@ -3577,11 +3575,11 @@
       "bbox": {
         "x": 176.001,
         "y": 69.587,
-        "w": 12.357,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "132.338,25"
+      "text": "1.227,25"
     },
     {
       "element_id": "e00127",
@@ -3607,11 +3605,11 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 12.357,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.764,5100"
+      "text": "245,4500"
     },
     {
       "element_id": "e00129",
@@ -3663,11 +3661,11 @@
       "bbox": {
         "x": 103.999,
         "y": 78.086,
-        "w": 2.057,
+        "w": 3.43,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "SC"
     },
     {
       "element_id": "e00133",
@@ -3691,11 +3689,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75,0000"
+      "text": "5,0000"
     },
     {
       "element_id": "e00135",
@@ -3725,7 +3723,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5376405"
+      "text": "7394032"
     },
     {
       "element_id": "e00137",
@@ -3751,11 +3749,11 @@
       "bbox": {
         "x": 36.001,
         "y": 86.588,
-        "w": 15.234,
+        "w": 6.312,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cimento 50kg"
+      "text": "Colas"
     },
     {
       "element_id": "e00139",
@@ -3785,7 +3783,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25236315"
+      "text": "35052000"
     },
     {
       "element_id": "e00141",
@@ -3837,11 +3835,11 @@
       "bbox": {
         "x": 140.0,
         "y": 86.588,
-        "w": 2.057,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "UN"
     },
     {
       "element_id": "e00145",
@@ -3871,7 +3869,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "81,0000"
+      "text": "36,0000"
     },
     {
       "element_id": "e00147",
@@ -3897,11 +3895,11 @@
       "bbox": {
         "x": 176.001,
         "y": 86.588,
-        "w": 12.357,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "206.682,84"
+      "text": "750,60"
     },
     {
       "element_id": "e00149",
@@ -3927,11 +3925,11 @@
       "bbox": {
         "x": 14.002,
         "y": 95.086,
-        "w": 12.357,
+        "w": 8.925,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2.551,6400"
+      "text": "20,8500"
     },
     {
       "element_id": "e00151",
@@ -3983,11 +3981,11 @@
       "bbox": {
         "x": 103.999,
         "y": 95.086,
-        "w": 2.057,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "UN"
     },
     {
       "element_id": "e00155",
@@ -4015,7 +4013,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "81,0000"
+      "text": "36,0000"
     },
     {
       "element_id": "e00157",
@@ -4041,11 +4039,11 @@
       "bbox": {
         "x": 14.002,
         "y": 103.588,
-        "w": 9.611,
+        "w": 8.648,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4788246"
+      "text": "LIS-650"
     },
     {
       "element_id": "e00159",
@@ -4071,11 +4069,11 @@
       "bbox": {
         "x": 36.001,
         "y": 103.588,
-        "w": 22.371,
+        "w": 42.403,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Notebook 8GB RAM"
+      "text": "LISINA E SEUS ESTERES - MARFAR"
     },
     {
       "element_id": "e00161",
@@ -4105,7 +4103,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "84710446"
+      "text": "29224190"
     },
     {
       "element_id": "e00163",
@@ -4157,11 +4155,11 @@
       "bbox": {
         "x": 140.0,
         "y": 103.588,
-        "w": 2.057,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "KG"
     },
     {
       "element_id": "e00167",
@@ -4187,11 +4185,11 @@
       "bbox": {
         "x": 154.002,
         "y": 103.588,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "32,0000"
+      "text": "444,3412"
     },
     {
       "element_id": "e00169",
@@ -4221,7 +4219,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "49.702,08"
+      "text": "45.731,60"
     },
     {
       "element_id": "e00171",
@@ -4247,11 +4245,11 @@
       "bbox": {
         "x": 14.002,
         "y": 112.086,
-        "w": 12.357,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.553,1900"
+      "text": "102,9200"
     },
     {
       "element_id": "e00173",
@@ -4303,11 +4301,11 @@
       "bbox": {
         "x": 103.999,
         "y": 112.086,
-        "w": 2.057,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "KG"
     },
     {
       "element_id": "e00177",
@@ -4331,11 +4329,11 @@
       "bbox": {
         "x": 148.999,
         "y": 112.086,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "32,0000"
+      "text": "444,3412"
     },
     {
       "element_id": "e00179",
@@ -4485,11 +4483,11 @@
       "bbox": {
         "x": 14.002,
         "y": 142.087,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "388.723,17"
+      "text": "47.709,45"
     },
     {
       "element_id": "e00190",
@@ -4625,11 +4623,11 @@
       "bbox": {
         "x": 60.0,
         "y": 150.585,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "388.723,17"
+      "text": "47.709,45"
     },
     {
       "element_id": "e00200",
@@ -4723,11 +4721,11 @@
       "bbox": {
         "x": 14.002,
         "y": 172.087,
-        "w": 73.703,
+        "w": 73.567,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Documento emitido por ME ou EPP optante pelo Simples Nacional."
+      "text": "Não gera direito a crédito fiscal de IPI. Prazo para reclamação de a"
     },
     {
       "element_id": "e00207",
@@ -4822,22 +4820,22 @@
     ]
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nData Saída/Entrada\n02/04/2023\nValor Total da Nota\n388.723,17\nEmitente\nCNPJ\nO1.Q95.5HD/FYMY-85\nNome / Razão Social\nServiços de Pimenta ME\nInscrição Estadual\n026573253054\nUF\nBA\nDestinatário\nCNPJ\n28.179.105/5240-82\nNome / Razão Social\nServiços de Camargo EIRELI\nInscrição Estadual\n691902140353\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\n08xXMOY7aQ/AiMuKWSzSQLSF\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100234766000146\nData / Hora\n02/04/2023 às 03:15:34-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Pimenta ME\nNome Fantasia\nServiços de Araújo LTDA\nCNPJ\nO1.Q95.5HD/FYMY-85\nEndereço\nConjunto de da Mata, 1752\nBairro / Distrito\nRenascença\nCEP\n83898-906\nMunicípio\n2909703 - Cristópolis\nTelefone\n(48) 95329-1867\nUF\nBA\nInscrição Estadual\n026573253054\n\nDados do Destinatário / Remetente\nNome / Razão Social\nServiços de Camargo EIRELI\nCNPJ / CPF\n28.179.105/5240-82\nEndereço\nCampo Isabel Ribeiro, 1301\nBairro / Distrito\nFernão Dias\nCEP\n73991-699\nMunicípio\n2916203 - Itapé\nTelefone\n(81) 5996-5342\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nCIM-911\nDescrição\nCimento 25kg\nNCM\n25236310\nCFOP\n5102\nUnid.\nM\nQtd.\n75,0000\nValor(R$)\n132.338,25\nValor Unitário Comercial\n1.764,5100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n75,0000\nItem 2 - Cód.\n5376405\nDescrição\nCimento 50kg\nNCM\n25236315\nCFOP\n5102\nUnid.\nM\nQtd.\n81,0000\nValor(R$)\n206.682,84\nValor Unitário Comercial\n2.551,6400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n81,0000\nItem 3 - Cód.\n4788246\nDescrição\nNotebook 8GB RAM\nNCM\n84710446\nCFOP\n5102\nUnid.\nM\nQtd.\n32,0000\nValor(R$)\n49.702,08\nValor Unitário Comercial\n1.553,1900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n32,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n388.723,17\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n388.723,17\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nDocumento emitido por ME ou EPP optante pelo Simples Nacional.\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nData Saída/Entrada\n02/04/2023\nValor Total da Nota\n47.709,45\nEmitente\nCNPJ\nO1.Q95.5HD/FYMY-85\nNome / Razão Social\nServiços de Pimenta ME\nInscrição Estadual\n026573253054\nUF\nBA\nDestinatário\nCNPJ\n28.179.105/5240-82\nNome / Razão Social\nServiços de Camargo EIRELI\nInscrição Estadual\n691902140353\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadorias\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nSQLSF+QgIYTqhIVj79umMi/f\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100236459057810\nData / Hora\n02/04/2023 às 03:08:35-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Pimenta ME\nNome Fantasia\nServiços de Araújo LTDA\nCNPJ\nO1.Q95.5HD/FYMY-85\nEndereço\nConjunto de da Mata, 1752\nBairro / Distrito\nRenascença\nCEP\n83898-906\nMunicípio\n2909703 - Cristópolis\nTelefone\n(48) 95329-1867\nUF\nBA\nInscrição Estadual\n026573253054\n\nDados do Destinatário / Remetente\nNome / Razão Social\nServiços de Camargo EIRELI\nCNPJ / CPF\n28.179.105/5240-82\nEndereço\nCampo Isabel Ribeiro, 1301\nBairro / Distrito\nFernão Dias\nCEP\n73991-699\nMunicípio\n2916203 - Itapé\nTelefone\n(81) 5996-5342\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nPAI-201\nDescrição\nPAINÇO P/ SEMEADURA - VERSAN\nNCM\n10082190\nCFOP\n5102\nUnid.\nSC\nQtd.\n5,0000\nValor(R$)\n1.227,25\nValor Unitário Comercial\n245,4500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSC\nQuantidade Tributável\n5,0000\nItem 2 - Cód.\n7394032\nDescrição\nColas\nNCM\n35052000\nCFOP\n5102\nUnid.\nUN\nQtd.\n36,0000\nValor(R$)\n750,60\nValor Unitário Comercial\n20,8500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n36,0000\nItem 3 - Cód.\nLIS-650\nDescrição\nLISINA E SEUS ESTERES - MARFAR\nNCM\n29224190\nCFOP\n5102\nUnid.\nKG\nQtd.\n444,3412\nValor(R$)\n45.731,60\nValor Unitário Comercial\n102,9200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n444,3412\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n47.709,45\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n47.709,45\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Prazo para reclamação de a\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nData Saída/Entrada\n02/04/2023\nValor Total da Nota\n388.723,17\nEmitente\nCNPJ\nO1.Q95.5HD/FYMY-85\nNome / Razão Social\nServiços de Pimenta ME\nInscrição Estadual\n026573253054\nUF\nBA\nDestinatário\nCNPJ\n28.179.105/5240-82\nNome / Razão Social\nServiços de Camargo EIRELI\nInscrição Estadual\n691902140353\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\n08xXMOY7aQ/AiMuKWSzSQLSF\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100234766000146\nData / Hora\n02/04/2023 às 03:15:34-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Pimenta ME\nNome Fantasia\nServiços de Araújo LTDA\nCNPJ\nO1.Q95.5HD/FYMY-85\nEndereço\nConjunto de da Mata, 1752\nBairro / Distrito\nRenascença\nCEP\n83898-906\nMunicípio\n2909703 - Cristópolis\nTelefone\n(48) 95329-1867\nUF\nBA\nInscrição Estadual\n026573253054\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n741961\nData de Emissão\n02/04/2023 03:06:08-03:00\nData Saída/Entrada\n02/04/2023\nValor Total da Nota\n47.709,45\nEmitente\nCNPJ\nO1.Q95.5HD/FYMY-85\nNome / Razão Social\nServiços de Pimenta ME\nInscrição Estadual\n026573253054\nUF\nBA\nDestinatário\nCNPJ\n28.179.105/5240-82\nNome / Razão Social\nServiços de Camargo EIRELI\nInscrição Estadual\n691902140353\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadorias\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nSQLSF+QgIYTqhIVj79umMi/f\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100236459057810\nData / Hora\n02/04/2023 às 03:08:35-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Pimenta ME\nNome Fantasia\nServiços de Araújo LTDA\nCNPJ\nO1.Q95.5HD/FYMY-85\nEndereço\nConjunto de da Mata, 1752\nBairro / Distrito\nRenascença\nCEP\n83898-906\nMunicípio\n2909703 - Cristópolis\nTelefone\n(48) 95329-1867\nUF\nBA\nInscrição Estadual\n026573253054\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nServiços de Camargo EIRELI\nCNPJ / CPF\n28.179.105/5240-82\nEndereço\nCampo Isabel Ribeiro, 1301\nBairro / Distrito\nFernão Dias\nCEP\n73991-699\nMunicípio\n2916203 - Itapé\nTelefone\n(81) 5996-5342\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nCIM-911\nDescrição\nCimento 25kg\nNCM\n25236310\nCFOP\n5102\nUnid.\nM\nQtd.\n75,0000\nValor(R$)\n132.338,25\nValor Unitário Comercial\n1.764,5100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n75,0000\nItem 2 - Cód.\n5376405\nDescrição\nCimento 50kg\nNCM\n25236315\nCFOP\n5102\nUnid.\nM\nQtd.\n81,0000\nValor(R$)\n206.682,84\nValor Unitário Comercial\n2.551,6400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n81,0000\nItem 3 - Cód.\n4788246\nDescrição\nNotebook 8GB RAM\nNCM\n84710446\nCFOP\n5102\nUnid.\nM\nQtd.\n32,0000\nValor(R$)\n49.702,08\nValor Unitário Comercial\n1.553,1900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n32,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n388.723,17\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n388.723,17\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nDocumento emitido por ME ou EPP optante pelo Simples Nacional.\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nServiços de Camargo EIRELI\nCNPJ / CPF\n28.179.105/5240-82\nEndereço\nCampo Isabel Ribeiro, 1301\nBairro / Distrito\nFernão Dias\nCEP\n73991-699\nMunicípio\n2916203 - Itapé\nTelefone\n(81) 5996-5342\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nPAI-201\nDescrição\nPAINÇO P/ SEMEADURA - VERSAN\nNCM\n10082190\nCFOP\n5102\nUnid.\nSC\nQtd.\n5,0000\nValor(R$)\n1.227,25\nValor Unitário Comercial\n245,4500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSC\nQuantidade Tributável\n5,0000\nItem 2 - Cód.\n7394032\nDescrição\nColas\nNCM\n35052000\nCFOP\n5102\nUnid.\nUN\nQtd.\n36,0000\nValor(R$)\n750,60\nValor Unitário Comercial\n20,8500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n36,0000\nItem 3 - Cód.\nLIS-650\nDescrição\nLISINA E SEUS ESTERES - MARFAR\nNCM\n29224190\nCFOP\n5102\nUnid.\nKG\nQtd.\n444,3412\nValor(R$)\n45.731,60\nValor Unitário Comercial\n102,9200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n444,3412\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n47.709,45\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n47.709,45\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Prazo para reclamação de a\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
     "fields_total": 51,
-    "fields_matched_to_bbox": 48,
-    "match_rate": 0.941
+    "fields_matched_to_bbox": 47,
+    "match_rate": 0.922
   },
   "kie": {
     "issuer": {
@@ -4965,8 +4963,8 @@
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "002304O1Q955HDFYMY85550010007419611736102107",
-        "raw_value": "002304O1Q955HDFYMY85550010007419611736102107",
+        "value": "002304O1Q955HDFYMY85550010007419611287960454",
+        "raw_value": "002304O1Q955HDFYMY85550010007419611287960454",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -4975,25 +4973,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadorias",
+        "raw_value": "Venda de mercadorias",
         "bbox_ref": "e00060"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100234766000146",
-        "raw_value": "100234766000146",
+        "value": "100236459057810",
+        "raw_value": "100236459057810",
         "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "388723.17",
-        "raw_value": 388723.17,
+        "value": "47709.45",
+        "raw_value": 47709.45,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "388723.17",
-        "raw_value": 388723.17,
+        "value": "47709.45",
+        "raw_value": 47709.45,
         "bbox_ref": "e00025"
       },
       "icms_base": {
@@ -5042,8 +5044,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "86747.39",
-        "raw_value": 86747.39,
+        "value": "6082.95",
+        "raw_value": 6082.95,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -5063,18 +5075,18 @@
       {
         "index": 1,
         "code": {
-          "value": "CIM-911",
-          "raw_value": "CIM-911",
+          "value": "PAI-201",
+          "raw_value": "PAI-201",
           "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Cimento 25kg",
-          "raw_value": "Cimento 25kg",
+          "value": "PAINÇO P/ SEMEADURA - VERSAN",
+          "raw_value": "PAINÇO P/ SEMEADURA - VERSAN",
           "bbox_ref": "e00116"
         },
         "ncm": {
-          "value": "25236310",
-          "raw_value": "25236310",
+          "value": "10082190",
+          "raw_value": "10082190",
           "bbox_ref": "e00118"
         },
         "cfop": {
@@ -5083,28 +5095,28 @@
           "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0101",
+          "raw_value": "0101",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "SC",
+          "raw_value": "SC",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "75.0000",
-          "raw_value": 75.0,
+          "value": "5.0000",
+          "raw_value": 5.0,
           "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "1764.5100000000",
-          "raw_value": 1764.51,
+          "value": "245.4500000000",
+          "raw_value": 245.45,
           "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "132338.25",
-          "raw_value": 132338.25,
+          "value": "1227.25",
+          "raw_value": 1227.25,
           "bbox_ref": "e00126"
         },
         "icms_value": {
@@ -5117,23 +5129,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "5376405",
-          "raw_value": "5376405",
+          "value": "7394032",
+          "raw_value": "7394032",
           "bbox_ref": "e00136"
         },
         "description": {
-          "value": "Cimento 50kg",
-          "raw_value": "Cimento 50kg",
+          "value": "Colas",
+          "raw_value": "Colas",
           "bbox_ref": "e00138"
         },
         "ncm": {
-          "value": "25236315",
-          "raw_value": "25236315",
+          "value": "35052000",
+          "raw_value": "35052000",
           "bbox_ref": "e00140"
         },
         "cfop": {
@@ -5142,28 +5156,28 @@
           "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "0103",
-          "raw_value": "0103",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "81.0000",
-          "raw_value": 81.0,
+          "value": "36.0000",
+          "raw_value": 36.0,
           "bbox_ref": "e00146"
         },
         "unit_price": {
-          "value": "2551.6400000000",
-          "raw_value": 2551.64,
+          "value": "20.8500000000",
+          "raw_value": 20.85,
           "bbox_ref": "e00150"
         },
         "total_price": {
-          "value": "206682.84",
-          "raw_value": 206682.84,
+          "value": "750.60",
+          "raw_value": 750.6,
           "bbox_ref": "e00148"
         },
         "icms_value": {
@@ -5176,23 +5190,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Cor: Cinza. Embalagem com 11 unidades."
+        "cest": null,
+        "gtin": "7906190244039",
+        "additional_info": "Pedido 366704 item 21."
       },
       {
         "index": 3,
         "code": {
-          "value": "4788246",
-          "raw_value": "4788246",
+          "value": "LIS-650",
+          "raw_value": "LIS-650",
           "bbox_ref": "e00158"
         },
         "description": {
-          "value": "Notebook 8GB RAM",
-          "raw_value": "Notebook 8GB RAM",
+          "value": "LISINA E SEUS ESTERES - MARFAR",
+          "raw_value": "LISINA E SEUS ESTERES - MARFAR",
           "bbox_ref": "e00160"
         },
         "ncm": {
-          "value": "84710446",
-          "raw_value": "84710446",
+          "value": "29224190",
+          "raw_value": "29224190",
           "bbox_ref": "e00162"
         },
         "cfop": {
@@ -5201,28 +5217,28 @@
           "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "0300",
-          "raw_value": "0300",
-          "bbox_ref": "e00012"
+          "value": "0101",
+          "raw_value": "0101",
+          "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "32.0000",
-          "raw_value": 32.0,
+          "value": "444.3412",
+          "raw_value": 444.3412,
           "bbox_ref": "e00168"
         },
         "unit_price": {
-          "value": "1553.1900000000",
-          "raw_value": 1553.19,
+          "value": "102.9200000000",
+          "raw_value": 102.92,
           "bbox_ref": "e00172"
         },
         "total_price": {
-          "value": "49702.08",
-          "raw_value": 49702.08,
+          "value": "45731.60",
+          "raw_value": 45731.6,
           "bbox_ref": "e00170"
         },
         "icms_value": {
@@ -5235,6 +5251,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

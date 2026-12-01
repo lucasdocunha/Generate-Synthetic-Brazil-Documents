@@ -405,11 +405,13 @@ class Danfe(xFPDF):
 
             # merge 'origem' with 'CST' of ICMS.
             orig = extract_text(el_imp_ICMS, "orig")
+            # Simples Nacional usa CSOSN, mas os CSTs do monofásico de
+            # combustíveis (ex.: grupo ICMS61) valem para qualquer regime
+            # (NT 2023.001): sem CSOSN, cai no CST.
+            cst = ""
             if self.crt in ["1", "4"]:
-                # Regime Simples Nacional
                 cst = extract_text(el_imp_ICMS, "CSOSN")
-            else:
-                # Regime Normal
+            if not cst:
                 cst = extract_text(el_imp_ICMS, "CST")
             o_cst = orig + cst
 
@@ -528,11 +530,29 @@ class Danfe(xFPDF):
                     addit_data_next_pages = []
         return addit_data, addit_data_next_pages
 
+    def _fit_number_style(self, value, col_width: float, min_size: float = 4.0):
+        """FontFace com fonte reduzida quando o número não cabe na coluna.
+
+        Números quebrados em duas linhas ("1.411.52" / "2,37") ficam
+        ilegíveis; como fazem vários ERPs, a célula reduz a fonte só o
+        necessário (até `min_size`). Retorna None quando já cabe.
+        """
+        text = str(value or "")
+        available = col_width - 2 * self.c_margin
+        width = self.get_string_width(text)
+        if not text or width <= available:
+            return None
+        size = max(min_size, int(self.font_size_pt * available / width * 10) / 10)
+        return FontFace(size_pt=size)
+
     def _product_col_widths(self, cst_width: float) -> Tuple[Optional[float], ...]:
+        # NCM (8 dígitos) e unidade (até 3 letras, ex.: TON, PCT) cabem numa
+        # linha em Helvetica, contando 1 mm de margem de cada lado; a coluna
+        # de descrição (None) absorve a diferença.
         if self.default_font_factor is FontSize.SMALL.value:
-            return (15, None, 11, cst_width, 7, 6, 12, 13, 13, 13, 10, 10, 9, 8)
+            return (15, None, 12, cst_width, 7, 7, 12, 13, 13, 13, 10, 10, 9, 8)
         elif self.default_font_factor is FontSize.BIG.value:
-            return (15, None, 14, 8, 8, 8, 12, 13, 15, 14, 13, 10, 9, 9)
+            return (15, None, 15, 8, 8, 8.5, 12, 13, 15, 14, 13, 10, 9, 9)
 
         raise ValueError(f"Unsupported FontSize: {self.default_font_factor}")
 
@@ -1401,7 +1421,7 @@ class Danfe(xFPDF):
         if self.crt in ["1", "4"]:
             # Regime Simples Nacional
             cst_label = "CSOSN"
-            cst_width = 8
+            cst_width = 8.5  # "CSOSN" em negrito cabe numa linha
         if self.product_columns_preset == ProductColumnsPreset.FUEL_ANP:
             colunas = [
                 "CÓD. PROD.",
@@ -1474,7 +1494,10 @@ class Danfe(xFPDF):
                 row = table.row()
                 for i, value in enumerate(product):
                     align = Align.R if i in monetary_fields_index else Align.L
-                    row.cell(text=value, align=align, v_align=VAlign.T)
+                    style = None
+                    if i in monetary_fields_index:
+                        style = self._fit_number_style(value, fixed_col_widths[i])
+                    row.cell(text=value, align=align, v_align=VAlign.T, style=style)
         # restore x position
         self.x = x_before
 
@@ -1516,9 +1539,10 @@ class Danfe(xFPDF):
             return
         # content data
         im = extract_text(self.emit, "IM")
-        v_serv = extract_text(self.issqn_tot, "vServ")
-        v_bc = extract_text(self.issqn_tot, "vBC")
-        v_iss = extract_text(self.issqn_tot, "vISS")
+        # mesmo formato monetário do restante do DANFE (1.234,56)
+        v_serv = format_number(extract_text(self.issqn_tot, "vServ"), 2)
+        v_bc = format_number(extract_text(self.issqn_tot, "vBC"), 2)
+        v_iss = format_number(extract_text(self.issqn_tot, "vISS"), 2)
 
         block_issqn = DanfeBlock(
             rows_heights=(DEFAULT_FIELD_HEIGHT,),

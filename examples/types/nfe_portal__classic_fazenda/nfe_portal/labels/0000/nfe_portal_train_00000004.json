@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000004",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000004.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000004.pdf",
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9"
+      "text": "00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2"
     },
     {
       "element_id": "e00006",
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "18.543,79"
+      "text": "29.674,28"
     },
     {
       "element_id": "e00021",
@@ -1200,7 +1200,7 @@
           ]
         ]
       },
-      "text": "747.936.695-76"
+      "text": "793.669.523-08"
     },
     {
       "element_id": "e00036",
@@ -1885,9 +1885,9 @@
       "page": 1,
       "bbox": {
         "x": 13.303,
-        "y": 139.678,
-        "w": 7.722,
-        "h": 3.792,
+        "y": 139.315,
+        "w": 25.363,
+        "h": 4.155,
         "unit": "mm",
         "obb_points": [
           [
@@ -1895,12 +1895,12 @@
             139.836
           ],
           [
-            20.951,
-            139.678
+            38.592,
+            139.315
           ],
           [
-            21.025,
-            143.312
+            38.667,
+            142.949
           ],
           [
             13.378,
@@ -1908,7 +1908,7 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Venda de mercadoria"
     },
     {
       "element_id": "e00058",
@@ -1981,9 +1981,9 @@
       "page": 1,
       "bbox": {
         "x": 143.274,
-        "y": 136.309,
-        "w": 41.317,
-        "h": 4.484,
+        "y": 136.27,
+        "w": 43.228,
+        "h": 4.523,
         "unit": "mm",
         "obb_points": [
           [
@@ -1991,12 +1991,12 @@
             137.158
           ],
           [
-            184.516,
-            136.309
+            186.426,
+            136.27
           ],
           [
-            184.591,
-            139.943
+            186.501,
+            139.904
           ],
           [
             143.348,
@@ -2004,7 +2004,7 @@
           ]
         ]
       },
-      "text": "Q7LeMo/uIqxp3AKl7XawJfJnXOu="
+      "text": "p3AKl7XawJfJnXOuc1aEq0MQ7dZ="
     },
     {
       "element_id": "e00061",
@@ -2230,7 +2230,7 @@
           ]
         ]
       },
-      "text": "100249434959559"
+      "text": "100245720021814"
     },
     {
       "element_id": "e00068",
@@ -2262,7 +2262,7 @@
           ]
         ]
       },
-      "text": "17/07/2024 às 00:33:56-03:00"
+      "text": "17/07/2024 às 00:29:45-03:00"
     },
     {
       "element_id": "e00069",
@@ -2294,7 +2294,7 @@
           ]
         ]
       },
-      "text": "17/07/2024 às 00:33:56-03:00"
+      "text": "17/07/2024 às 00:29:45-03:00"
     },
     {
       "element_id": "e00070",
@@ -2368,7 +2368,7 @@
           "MASTERCARD            ************8434",
           "CVAD:362933",
           "CREDITO A VISTA",
-          "VALOR:         18.543,79"
+          "VALOR:         29.674,28"
         ]
       },
       {
@@ -2404,11 +2404,11 @@
     ]
   },
   "ocr": {
-    "full_text": "17/07/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9\n511910\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n511910\n17/07/2024 00:28:32-03:00\n17/07/2024 00:28:32-03:00\n18.543,79\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nQ7.SGD.VYH/0001-43\nDistribuidora de Viana ME\n315097067284\nPB\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n747.936.695-76\nFelipe Correia\nPB\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nQ7LeMo/uIqxp3AKl7XawJfJnXOu=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100249434959559\n17/07/2024 às 00:33:56-03:00\n17/07/2024 às 00:33:56-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "17/07/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2\n511910\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n511910\n17/07/2024 00:28:32-03:00\n17/07/2024 00:28:32-03:00\n29.674,28\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nQ7.SGD.VYH/0001-43\nDistribuidora de Viana ME\n315097067284\nPB\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n793.669.523-08\nFelipe Correia\nPB\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria\n1 - Saída\n0 - À vista\np3AKl7XawJfJnXOuc1aEq0MQ7dZ=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100245720021814\n17/07/2024 às 00:29:45-03:00\n17/07/2024 às 00:29:45-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "17/07/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9\n511910\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n511910\n17/07/2024 00:28:32-03:00\n17/07/2024 00:28:32-03:00\n18.543,79\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nQ7.SGD.VYH/0001-43\nDistribuidora de Viana ME\n315097067284\nPB\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n747.936.695-76\nFelipe Correia\nPB\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nQ7LeMo/uIqxp3AKl7XawJfJnXOu=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100249434959559\n17/07/2024 às 00:33:56-03:00\n17/07/2024 às 00:33:56-03:00\n"
+        "text": "17/07/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2\n511910\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n511910\n17/07/2024 00:28:32-03:00\n17/07/2024 00:28:32-03:00\n29.674,28\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nQ7.SGD.VYH/0001-43\nDistribuidora de Viana ME\n315097067284\nPB\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n793.669.523-08\nFelipe Correia\nPB\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria\n1 - Saída\n0 - À vista\np3AKl7XawJfJnXOuc1aEq0MQ7dZ=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100245720021814\n17/07/2024 às 00:29:45-03:00\n17/07/2024 às 00:29:45-03:00\n"
       },
       {
         "page_number": 2,
@@ -2480,8 +2480,8 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "74793669576",
-        "raw_value": "74793669576",
+        "value": "79366952308",
+        "raw_value": "79366952308",
         "bbox_ref": "e00035"
       },
       "tax_id_type": "cpf",
@@ -2498,8 +2498,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "385",
-          "raw_value": "385",
+          "value": "975",
+          "raw_value": "975",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2508,8 +2508,8 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Pedro Régis",
-          "raw_value": "Pedro Régis",
+          "value": "Caaporã",
+          "raw_value": "Caaporã",
           "bbox_ref": null
         },
         "uf": {
@@ -2518,8 +2518,8 @@
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "63368633",
-          "raw_value": "63368633",
+          "value": "80727882",
+          "raw_value": "80727882",
           "bbox_ref": null
         }
       }
@@ -2527,11 +2527,11 @@
     "pickup": null,
     "delivery": {
       "tax_id": {
-        "value": "23579130547161",
-        "raw_value": "23579130547161",
+        "value": "FMT4C3MI000108",
+        "raw_value": "FMT4C3MI000108",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
         "value": "Atacado de Fonseca ME",
         "raw_value": "Atacado de Fonseca ME",
@@ -2587,8 +2587,8 @@
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "002407Q7SGDVYH000143550100005119101800505379",
-        "raw_value": "002407Q7SGDVYH000143550100005119101800505379",
+        "value": "002407Q7SGDVYH000143550100005119101108461352",
+        "raw_value": "002407Q7SGDVYH000143550100005119101108461352",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2597,25 +2597,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadoria",
+        "raw_value": "Venda de mercadoria",
         "bbox_ref": "e00057"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100249434959559",
-        "raw_value": "100249434959559",
+        "value": "100245720021814",
+        "raw_value": "100245720021814",
         "bbox_ref": "e00067"
       }
     },
     "totals": {
       "total_value": {
-        "value": "18543.79",
-        "raw_value": 18543.79,
+        "value": "29674.28",
+        "raw_value": 29674.28,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "18543.79",
-        "raw_value": 18543.79,
+        "value": "29674.28",
+        "raw_value": 29674.28,
         "bbox_ref": null
       },
       "icms_base": {
@@ -2664,8 +2668,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "5458.87",
-        "raw_value": 5458.87,
+        "value": "2991.17",
+        "raw_value": 2991.17,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2685,18 +2699,18 @@
       {
         "index": 1,
         "code": {
-          "value": "1413252",
-          "raw_value": "1413252",
+          "value": "SKU26395",
+          "raw_value": "SKU26395",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cabo elétrico 50m",
-          "raw_value": "Cabo elétrico 50m",
+          "value": "ESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA",
+          "raw_value": "ESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "85444339",
-          "raw_value": "85444339",
+          "value": "65010000",
+          "raw_value": "65010000",
           "bbox_ref": null
         },
         "cfop": {
@@ -2705,8 +2719,8 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
@@ -2715,18 +2729,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "23.0000",
-          "raw_value": 23.0,
+          "value": "5.0000",
+          "raw_value": 5.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "667.6500000000",
-          "raw_value": 667.65,
+          "value": "54.3200000000",
+          "raw_value": 54.32,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "15355.95",
-          "raw_value": 15355.95,
+          "value": "271.60",
+          "raw_value": 271.6,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2739,23 +2753,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "2493265",
-          "raw_value": "2493265",
+          "value": "PRO-853",
+          "raw_value": "PRO-853",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cimento 50kg",
-          "raw_value": "Cimento 50kg",
+          "value": "PRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104",
+          "raw_value": "PRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "25236579",
-          "raw_value": "25236579",
+          "value": "72085400",
+          "raw_value": "72085400",
           "bbox_ref": null
         },
         "cfop": {
@@ -2764,28 +2780,28 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0500",
-          "raw_value": "0500",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "LT",
-          "raw_value": "LT",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "17.0000",
-          "raw_value": 17.0,
+          "value": "3117.9939",
+          "raw_value": 3117.9939,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "187.5200000000",
-          "raw_value": 187.52,
+          "value": "9.4300000000",
+          "raw_value": 9.43,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "3187.84",
-          "raw_value": 3187.84,
+          "value": "29402.68",
+          "raw_value": 29402.68,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2798,7 +2814,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": null,
+        "gtin": null,
+        "additional_info": "Cor: Branco. Embalagem com 19 unidades."
       }
     ]
   },

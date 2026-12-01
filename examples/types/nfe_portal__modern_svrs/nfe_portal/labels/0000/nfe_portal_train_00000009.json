@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000009",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000009.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000009.pdf",
@@ -113,7 +113,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2"
+      "text": "00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0"
     },
     {
       "element_id": "e00006",
@@ -186,7 +186,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "120384"
+      "text": "691834"
     },
     {
       "element_id": "e00011",
@@ -214,7 +214,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25/06/2024 11:50:43-03:00"
+      "text": "24/08/2023 20:35:12-03:00"
     },
     {
       "element_id": "e00013",
@@ -282,11 +282,11 @@
       "bbox": {
         "x": 39.0,
         "y": 75.087,
-        "w": 1.373,
+        "w": 4.119,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1"
+      "text": "101"
     },
     {
       "element_id": "e00018",
@@ -314,7 +314,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "120384"
+      "text": "691834"
     },
     {
       "element_id": "e00020",
@@ -342,7 +342,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25/06/2024 11:50:43-03:00"
+      "text": "24/08/2023 20:35:12-03:00"
     },
     {
       "element_id": "e00022",
@@ -372,7 +372,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25/06/2024"
+      "text": "24/08/2023"
     },
     {
       "element_id": "e00024",
@@ -404,7 +404,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53.159,61"
+      "text": "13.247,64"
     },
     {
       "element_id": "e00026",
@@ -578,11 +578,11 @@
       "bbox": {
         "x": 14.002,
         "y": 118.087,
-        "w": 26.072,
+        "w": 22.104,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "CM.GXG.CMD/0003-87"
+      "text": "35.484.353/8589-86"
     },
     {
       "element_id": "e00038",
@@ -608,11 +608,11 @@
       "bbox": {
         "x": 56.0,
         "y": 118.087,
-        "w": 31.019,
+        "w": 28.273,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Distribuidora de Santos S.A."
+      "text": "Serviços de Santos LTDA"
     },
     {
       "element_id": "e00040",
@@ -642,7 +642,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "685049957786"
+      "text": "539692465812"
     },
     {
       "element_id": "e00042",
@@ -668,11 +668,11 @@
       "bbox": {
         "x": 178.999,
         "y": 118.087,
-        "w": 3.43,
+        "w": 3.842,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "GO"
     },
     {
       "element_id": "e00044",
@@ -908,11 +908,11 @@
       "bbox": {
         "x": 14.002,
         "y": 156.586,
-        "w": 43.652,
+        "w": 24.843,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Venda de produção do estabelecimento"
+      "text": "Venda de mercadorias"
     },
     {
       "element_id": "e00061",
@@ -1068,7 +1068,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "100247190949471"
+      "text": "100237190949471"
     },
     {
       "element_id": "e00072",
@@ -1096,7 +1096,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25/06/2024 às 11:54:18-03:00"
+      "text": "24/08/2023 às 20:38:47-03:00"
     },
     {
       "element_id": "e00074",
@@ -1438,11 +1438,11 @@
       "bbox": {
         "x": 14.002,
         "y": 22.587,
-        "w": 31.019,
+        "w": 28.273,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Distribuidora de Santos S.A."
+      "text": "Serviços de Santos LTDA"
     },
     {
       "element_id": "e00098",
@@ -1466,11 +1466,11 @@
       "bbox": {
         "x": 105.999,
         "y": 22.587,
-        "w": 26.072,
+        "w": 22.104,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "CM.GXG.CMD/0003-87"
+      "text": "35.484.353/8589-86"
     },
     {
       "element_id": "e00100",
@@ -1496,11 +1496,11 @@
       "bbox": {
         "x": 14.002,
         "y": 31.085,
-        "w": 21.138,
+        "w": 22.511,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Estrada Costa, 782"
+      "text": "Estrada Costa, 1586"
     },
     {
       "element_id": "e00102",
@@ -1560,7 +1560,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "86592-792"
+      "text": "33512-535"
     },
     {
       "element_id": "e00106",
@@ -1586,11 +1586,11 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 29.789,
+        "w": 23.472,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4320354 - Sentinela do Sul"
+      "text": "5202353 - Arenópolis"
     },
     {
       "element_id": "e00108",
@@ -1620,7 +1620,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(21) 97743-2288"
+      "text": "(19) 96687-4334"
     },
     {
       "element_id": "e00110",
@@ -1644,11 +1644,11 @@
       "bbox": {
         "x": 105.999,
         "y": 48.085,
-        "w": 3.43,
+        "w": 3.842,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "GO"
     },
     {
       "element_id": "e00112",
@@ -1692,7 +1692,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3963858"
+      "text": "9165912"
     },
     {
       "element_id": "e00115",
@@ -1710,19 +1710,17 @@
     },
     {
       "element_id": "e00116",
-      "field_ids": [
-        "item_1_descricao"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 32.937,
+        "w": 106.618,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de consultoria mensal"
+      "text": "COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIV"
     },
     {
       "element_id": "e00117",
@@ -1752,7 +1750,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "99994974"
+      "text": "84144010"
     },
     {
       "element_id": "e00119",
@@ -1836,11 +1834,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "87,0000"
+      "text": "3,0000"
     },
     {
       "element_id": "e00125",
@@ -1868,7 +1866,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53.159,61"
+      "text": "13.247,64"
     },
     {
       "element_id": "e00127",
@@ -1887,19 +1885,18 @@
     {
       "element_id": "e00128",
       "field_ids": [
-        "item_1_vunit",
-        "item_1_cst"
+        "item_1_vunit"
       ],
       "role": "content",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 10.298,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "611,0300"
+      "text": "4.415,8800"
     },
     {
       "element_id": "e00129",
@@ -1979,11 +1976,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "87,0000"
+      "text": "3,0000"
     },
     {
       "element_id": "e00135",
@@ -2137,7 +2134,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53.159,61"
+      "text": "13.247,64"
     },
     {
       "element_id": "e00146",
@@ -2277,7 +2274,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53.159,61"
+      "text": "13.247,64"
     },
     {
       "element_id": "e00156",
@@ -2354,22 +2351,22 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n120384\nData de Emissão\n25/06/2024 11:50:43-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n120384\nData de Emissão\n25/06/2024 11:50:43-03:00\nData Saída/Entrada\n25/06/2024\nValor Total da Nota\n53.159,61\nEmitente\nCNPJ\n42.111.621/4149-17\nNome / Razão Social\nComércio de Cunha LTDA\nInscrição Estadual\n528211389370\nUF\nSP\nDestinatário\nCNPJ\nCM.GXG.CMD/0003-87\nNome / Razão Social\nDistribuidora de Santos S.A.\nInscrição Estadual\n685049957786\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de produção do estabelecimento\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noFCWOTEwJ/IZqs1fBPrs/pLM\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100247190949471\nData / Hora\n25/06/2024 às 11:54:18-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Cunha LTDA\nNome Fantasia\nComercial da Luz LTDA\nCNPJ\n42.111.621/4149-17\nEndereço\nSetor Almeida, 242\nBairro / Distrito\nFlavio De Oliveira\nCEP\n13441-615\nMunicípio\n3550209 - São Miguel Arcanjo\nTelefone\n(21) 91059-5694\nUF\nSP\nInscrição Estadual\n528211389370\n\nDados do Destinatário / Remetente\nNome / Razão Social\nDistribuidora de Santos S.A.\nCNPJ / CPF\nCM.GXG.CMD/0003-87\nEndereço\nEstrada Costa, 782\nBairro / Distrito\nSão Bento\nCEP\n86592-792\nMunicípio\n4320354 - Sentinela do Sul\nTelefone\n(21) 97743-2288\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\n3963858\nDescrição\nServiço de consultoria mensal\nNCM\n99994974\nCFOP\n6102\nUnid.\nUN\nQtd.\n87,0000\nValor(R$)\n53.159,61\nValor Unitário Comercial\n611,0300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n87,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n53.159,61\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n53.159,61\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n691834\nData de Emissão\n24/08/2023 20:35:12-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n691834\nData de Emissão\n24/08/2023 20:35:12-03:00\nData Saída/Entrada\n24/08/2023\nValor Total da Nota\n13.247,64\nEmitente\nCNPJ\n42.111.621/4149-17\nNome / Razão Social\nComércio de Cunha LTDA\nInscrição Estadual\n528211389370\nUF\nSP\nDestinatário\nCNPJ\n35.484.353/8589-86\nNome / Razão Social\nServiços de Santos LTDA\nInscrição Estadual\n539692465812\nUF\nGO\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadorias\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noFCWOTEwJ/IZqs1fBPrs/pLM\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100237190949471\nData / Hora\n24/08/2023 às 20:38:47-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Cunha LTDA\nNome Fantasia\nComercial da Luz LTDA\nCNPJ\n42.111.621/4149-17\nEndereço\nSetor Almeida, 242\nBairro / Distrito\nFlavio De Oliveira\nCEP\n13441-615\nMunicípio\n3550209 - São Miguel Arcanjo\nTelefone\n(21) 91059-5694\nUF\nSP\nInscrição Estadual\n528211389370\n\nDados do Destinatário / Remetente\nNome / Razão Social\nServiços de Santos LTDA\nCNPJ / CPF\n35.484.353/8589-86\nEndereço\nEstrada Costa, 1586\nBairro / Distrito\nSão Bento\nCEP\n33512-535\nMunicípio\n5202353 - Arenópolis\nTelefone\n(19) 96687-4334\nUF\nGO\nDados dos Produtos e Serviços\nItem 1 - Cód.\n9165912\nDescrição\nCOMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIV\nNCM\n84144010\nCFOP\n6102\nUnid.\nUN\nQtd.\n3,0000\nValor(R$)\n13.247,64\nValor Unitário Comercial\n4.415,8800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n3,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n13.247,64\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n13.247,64\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n120384\nData de Emissão\n25/06/2024 11:50:43-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n120384\nData de Emissão\n25/06/2024 11:50:43-03:00\nData Saída/Entrada\n25/06/2024\nValor Total da Nota\n53.159,61\nEmitente\nCNPJ\n42.111.621/4149-17\nNome / Razão Social\nComércio de Cunha LTDA\nInscrição Estadual\n528211389370\nUF\nSP\nDestinatário\nCNPJ\nCM.GXG.CMD/0003-87\nNome / Razão Social\nDistribuidora de Santos S.A.\nInscrição Estadual\n685049957786\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de produção do estabelecimento\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noFCWOTEwJ/IZqs1fBPrs/pLM\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100247190949471\nData / Hora\n25/06/2024 às 11:54:18-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Cunha LTDA\nNome Fantasia\nComercial da Luz LTDA\nCNPJ\n42.111.621/4149-17\nEndereço\nSetor Almeida, 242\nBairro / Distrito\nFlavio De Oliveira\nCEP\n13441-615\nMunicípio\n3550209 - São Miguel Arcanjo\nTelefone\n(21) 91059-5694\nUF\nSP\nInscrição Estadual\n528211389370\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n691834\nData de Emissão\n24/08/2023 20:35:12-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n691834\nData de Emissão\n24/08/2023 20:35:12-03:00\nData Saída/Entrada\n24/08/2023\nValor Total da Nota\n13.247,64\nEmitente\nCNPJ\n42.111.621/4149-17\nNome / Razão Social\nComércio de Cunha LTDA\nInscrição Estadual\n528211389370\nUF\nSP\nDestinatário\nCNPJ\n35.484.353/8589-86\nNome / Razão Social\nServiços de Santos LTDA\nInscrição Estadual\n539692465812\nUF\nGO\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadorias\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noFCWOTEwJ/IZqs1fBPrs/pLM\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100237190949471\nData / Hora\n24/08/2023 às 20:38:47-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Cunha LTDA\nNome Fantasia\nComercial da Luz LTDA\nCNPJ\n42.111.621/4149-17\nEndereço\nSetor Almeida, 242\nBairro / Distrito\nFlavio De Oliveira\nCEP\n13441-615\nMunicípio\n3550209 - São Miguel Arcanjo\nTelefone\n(21) 91059-5694\nUF\nSP\nInscrição Estadual\n528211389370\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nDistribuidora de Santos S.A.\nCNPJ / CPF\nCM.GXG.CMD/0003-87\nEndereço\nEstrada Costa, 782\nBairro / Distrito\nSão Bento\nCEP\n86592-792\nMunicípio\n4320354 - Sentinela do Sul\nTelefone\n(21) 97743-2288\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\n3963858\nDescrição\nServiço de consultoria mensal\nNCM\n99994974\nCFOP\n6102\nUnid.\nUN\nQtd.\n87,0000\nValor(R$)\n53.159,61\nValor Unitário Comercial\n611,0300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n87,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n53.159,61\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n53.159,61\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nServiços de Santos LTDA\nCNPJ / CPF\n35.484.353/8589-86\nEndereço\nEstrada Costa, 1586\nBairro / Distrito\nSão Bento\nCEP\n33512-535\nMunicípio\n5202353 - Arenópolis\nTelefone\n(19) 96687-4334\nUF\nGO\nDados dos Produtos e Serviços\nItem 1 - Cód.\n9165912\nDescrição\nCOMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIV\nNCM\n84144010\nCFOP\n6102\nUnid.\nUN\nQtd.\n3,0000\nValor(R$)\n13.247,64\nValor Unitário Comercial\n4.415,8800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n3,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n13.247,64\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n13.247,64\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 50,
-    "fields_matched_to_bbox": 35,
-    "match_rate": 0.7
+    "fields_total": 49,
+    "fields_matched_to_bbox": 33,
+    "match_rate": 0.673
   },
   "kie": {
     "issuer": {
@@ -2430,19 +2427,19 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "CMGXGCMD000387",
-        "raw_value": "CMGXGCMD000387",
+        "value": "35484353858986",
+        "raw_value": "35484353858986",
         "bbox_ref": "e00037"
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "Distribuidora de Santos S.A.",
-        "raw_value": "Distribuidora de Santos S.A.",
+        "value": "Serviços de Santos LTDA",
+        "raw_value": "Serviços de Santos LTDA",
         "bbox_ref": "e00039"
       },
       "state_registration": {
-        "value": "685049957786",
-        "raw_value": "685049957786",
+        "value": "539692465812",
+        "raw_value": "539692465812",
         "bbox_ref": "e00041"
       },
       "address": {
@@ -2452,8 +2449,8 @@
           "bbox_ref": "e00101"
         },
         "number": {
-          "value": "782",
-          "raw_value": "782",
+          "value": "1586",
+          "raw_value": "1586",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2462,18 +2459,18 @@
           "bbox_ref": "e00103"
         },
         "municipality": {
-          "value": "Sentinela do Sul",
-          "raw_value": "Sentinela do Sul",
+          "value": "Arenópolis",
+          "raw_value": "Arenópolis",
           "bbox_ref": "e00107"
         },
         "uf": {
-          "value": "RS",
-          "raw_value": "RS",
+          "value": "GO",
+          "raw_value": "GO",
           "bbox_ref": "e00043"
         },
         "cep": {
-          "value": "86592792",
-          "raw_value": "86592792",
+          "value": "33512535",
+          "raw_value": "33512535",
           "bbox_ref": "e00105"
         }
       }
@@ -2482,23 +2479,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "120384",
-        "raw_value": "120384",
+        "value": "691834",
+        "raw_value": "691834",
         "bbox_ref": "e00010"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "101",
+        "raw_value": "101",
         "bbox_ref": "e00017"
       },
       "issue_date": {
-        "value": "2024-06-25T11:50:43-03:00",
-        "raw_value": "2024-06-25T11:50:43-03:00",
+        "value": "2023-08-24T20:35:12-03:00",
+        "raw_value": "2023-08-24T20:35:12-03:00",
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00240642111621414917550010001203841224854222",
-        "raw_value": "00240642111621414917550010001203841224854222",
+        "value": "00230842111621414917551010006918341567806690",
+        "raw_value": "00230842111621414917551010006918341567806690",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2507,25 +2504,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda de produção do estabelecimento",
-        "raw_value": "Venda de produção do estabelecimento",
+        "value": "Venda de mercadorias",
+        "raw_value": "Venda de mercadorias",
         "bbox_ref": "e00060"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100247190949471",
-        "raw_value": "100247190949471",
+        "value": "100237190949471",
+        "raw_value": "100237190949471",
         "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "53159.61",
-        "raw_value": 53159.61,
+        "value": "13247.64",
+        "raw_value": 13247.64,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "53159.61",
-        "raw_value": 53159.61,
+        "value": "13247.64",
+        "raw_value": 13247.64,
         "bbox_ref": "e00025"
       },
       "icms_base": {
@@ -2574,8 +2575,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "6496.65",
-        "raw_value": 6496.65,
+        "value": "826.65",
+        "raw_value": 826.65,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2592,34 +2603,30 @@
     "carrier": {
       "freight_mode": "0",
       "tax_id": {
-        "value": "SJ1KJG0N000108",
-        "raw_value": "SJ1KJG0N000108",
+        "value": "05357434673",
+        "raw_value": "05357434673",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cpf",
       "name": {
-        "value": "Transportes Leão S.A.",
-        "raw_value": "Transportes Leão S.A.",
+        "value": "Luara Nascimento",
+        "raw_value": "Luara Nascimento",
         "bbox_ref": null
       },
-      "state_registration": {
-        "value": "273327671354",
-        "raw_value": "273327671354",
-        "bbox_ref": null
-      },
+      "state_registration": null,
       "address": {
-        "value": "Travessa Macedo, 836",
-        "raw_value": "Travessa Macedo, 836",
+        "value": "Conjunto Vasconcelos, 29",
+        "raw_value": "Conjunto Vasconcelos, 29",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "Coronel Xavier Chaves",
-        "raw_value": "Coronel Xavier Chaves",
+        "value": "Itaubal",
+        "raw_value": "Itaubal",
         "bbox_ref": null
       },
       "vehicle_plate": {
-        "value": "YRY8A93",
-        "raw_value": "YRY8A93",
+        "value": "YRA1W53",
+        "raw_value": "YRA1W53",
         "bbox_ref": null
       },
       "volumes": {
@@ -2634,40 +2641,40 @@
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "108.180",
-          "raw_value": "108.180",
+          "value": "5.828",
+          "raw_value": "5.828",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "105.559",
-          "raw_value": "105.559",
+          "value": "5.192",
+          "raw_value": "5.192",
           "bbox_ref": null
         }
       }
     },
     "billing": {
       "invoice_number": {
-        "value": "120384",
-        "raw_value": "120384",
+        "value": "691834",
+        "raw_value": "691834",
         "bbox_ref": "e00010"
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2024-07-02",
-          "value": "17719.87",
+          "due_date": "2023-08-31",
+          "value": "4415.88",
           "bbox_ref": null
         },
         {
           "number": "002",
-          "due_date": "2024-07-16",
-          "value": "17719.87",
+          "due_date": "2023-09-14",
+          "value": "4415.88",
           "bbox_ref": null
         },
         {
           "number": "003",
-          "due_date": "2024-07-30",
-          "value": "17719.87",
+          "due_date": "2023-09-28",
+          "value": "4415.88",
           "bbox_ref": null
         }
       ]
@@ -2676,18 +2683,18 @@
       {
         "index": 1,
         "code": {
-          "value": "3963858",
-          "raw_value": "3963858",
+          "value": "9165912",
+          "raw_value": "9165912",
           "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Serviço de consultoria mensal",
-          "raw_value": "Serviço de consultoria mensal",
-          "bbox_ref": "e00116"
+          "value": "COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIVO",
+          "raw_value": "COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIVO",
+          "bbox_ref": null
         },
         "ncm": {
-          "value": "99994974",
-          "raw_value": "99994974",
+          "value": "84144010",
+          "raw_value": "84144010",
           "bbox_ref": "e00118"
         },
         "cfop": {
@@ -2696,9 +2703,9 @@
           "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "0300",
-          "raw_value": "0300",
-          "bbox_ref": "e00128"
+          "value": "0101",
+          "raw_value": "0101",
+          "bbox_ref": null
         },
         "unit": {
           "value": "UN",
@@ -2706,18 +2713,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "87.0000",
-          "raw_value": 87.0,
+          "value": "3.0000",
+          "raw_value": 3.0,
           "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "611.0300000000",
-          "raw_value": 611.03,
+          "value": "4415.8800000000",
+          "raw_value": 4415.88,
           "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "53159.61",
-          "raw_value": 53159.61,
+          "value": "13247.64",
+          "raw_value": 13247.64,
           "bbox_ref": "e00025"
         },
         "icms_value": {
@@ -2730,6 +2737,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": "7898039469980",
         "additional_info": null
       }
     ]

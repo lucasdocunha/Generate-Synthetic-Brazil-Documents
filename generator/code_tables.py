@@ -1,79 +1,82 @@
-"""Tabelas de códigos fiscais (NCM/CFOP/CST).
+"""Tabelas de códigos fiscais curadas à mão.
 
-PoC v0: conjunto pequeno e curado, extraído/inspirado nos XMLs de fixture já
-existentes em generator/templates/upstream_fixtures/ — suficiente para gerar DANFEs plausíveis e
-estruturalmente coerentes.
-
-Isso NÃO substitui a decisão registrada em PLANO_GERADOR.md (secao 5.1) de
-usar a tabela oficial completa da Receita Federal/Siscomex mais adiante —
-fica como follow-up explícito (importar via um script único, não em tempo de
-geração), não uma regressão silenciosa da decisão.
+As tabelas oficiais completas (NCM, TIPI, CEST) ficam em generator/data/ e
+são lidas por `generator.fiscal_catalog`. Aqui ficam só os itens especiais
+(que exigem grupos próprios no XML) e os códigos dos grupos de ICMS.
 """
 
-# categoria -> (variantes de descrição, prefixo de NCM plausível, CFOP interno)
-PRODUCT_CATEGORIES = {
-    "Parafuso": (["Aço inox", "Aço carbono", "Latão"], "7318", "5102"),
-    "Cabo elétrico": (["100m", "50m", "10 AWG", "flexível"], "8544", "5102"),
-    "Camiseta": (["Algodão", "Poliéster", "Dry-fit"], "6109", "5102"),
-    "Cadeira": (["Escritório", "Gamer", "Plástica"], "9401", "5102"),
-    "Flipover": (["Padrão", "Magnético"], "9610", "5102"),
-    "Notebook": (["8GB RAM", "16GB RAM", "SSD 512GB"], "8471", "5102"),
-    "Serviço de consultoria": (["mensal", "avulso"], "9999", "5102"),
-    "Cimento": (["50kg", "25kg", "CP II"], "2523", "5102"),
-}
-
-# Ver nota no topo do arquivo: apenas CST 20 é suportado no template tpl_001
-# (subárvore <ICMS20> fixa). Outras famílias exigem mais templates.
-CST_ICMS_PROFILES = [
-    {"cst": "20", "pRedBC": 0.0},
-    {"cst": "20", "pRedBC": 30.0},
-    {"cst": "20", "pRedBC": 51.11},
-]
-
-
-# --- Diversidade estrutural da NF-e (perfil sorteado em generator/nfe_profile.py) ---
-
-# Categorias com grupos específicos de item: `kind` decide se o item ganha
+# Itens com grupos específicos no XML: `kind` decide se o item ganha
 # <comb> (ANP), <med> (ANVISA) + <rastro>, ou é um serviço (ISSQN).
+# Cada variante pareia descrição, código ANP e CEST, para que "S500" nunca
+# saia com o código ANP do S10. NCMs e CESTs conferidos na NCM vigente e no
+# Convênio ICMS 142/2018 (CEST 06.006.05 = "Óleo diesel B S10 (mistura
+# obrigatória)", NCM 2710.19.21). Medicamentos: o CEST depende da lista
+# (positiva/negativa/neutra) e é sorteado entre os do NCM.
 SPECIAL_PRODUCT_CATEGORIES = {
     "Óleo diesel": {
-        "variants": ["S10", "S500"], "ncm_prefix": "2710", "cfop": "5656",
-        "unit": "L", "kind": "anp",
-        "anp": [("820101034", "OLEO DIESEL B S10 - COMUM"), ("820101012", "OLEO DIESEL B S500 - COMUM")],
+        "ncm": "27101921", "unit": "L", "kind": "anp",
+        "variants": [
+            {
+                "label": "B S10",
+                "anp": ("820101034", "OLEO DIESEL B S10 - COMUM"),
+                "cest": "0600605",
+            },
+            {
+                "label": "B S500",
+                "anp": ("820101012", "OLEO DIESEL B S500 - COMUM"),
+                "cest": "0600601",
+            },
+        ],
     },
     "Gasolina": {
-        "variants": ["comum", "aditivada"], "ncm_prefix": "2710", "cfop": "5656",
-        "unit": "L", "kind": "anp",
-        "anp": [("320102001", "GASOLINA C COMUM"), ("320102002", "GASOLINA C ADITIVADA")],
+        "ncm": "27101259", "unit": "L", "kind": "anp",
+        "variants": [
+            {
+                "label": "C comum",
+                "anp": ("320102001", "GASOLINA C COMUM"),
+                "cest": "0600201",
+            },
+            {
+                "label": "C aditivada",
+                "anp": ("320102002", "GASOLINA C ADITIVADA"),
+                "cest": "0600201",
+            },
+        ],
     },
     "Dipirona sódica": {
-        "variants": ["500mg 10 comp", "1g 10 comp", "gotas 20ml"], "ncm_prefix": "3004",
-        "cfop": "5102", "unit": "CX", "kind": "anvisa",
+        # dipirona é da posição 29.33 (NCM 2933.11.11) -> 3004.90.69
+        "ncm": "30049069", "unit": "CX", "kind": "anvisa",
+        "variants": [
+            {"label": v} for v in ("500mg 10 comp", "1g 10 comp", "gotas 20ml")
+        ],
     },
     "Amoxicilina": {
-        "variants": ["500mg 21 caps", "875mg 14 comp"], "ncm_prefix": "3004",
-        "cfop": "5102", "unit": "CX", "kind": "anvisa",
+        "ncm": "30041012", "unit": "CX", "kind": "anvisa",
+        "variants": [{"label": v} for v in ("500mg 21 caps", "875mg 14 comp")],
     },
     "Serviço de instalação": {
-        "variants": ["elétrica", "hidráulica", "de equipamento"], "ncm_prefix": "0000",
-        "cfop": "5933", "unit": "SV", "kind": "service", "cListServ": "14.06",
+        "ncm": "00", "unit": "SV", "kind": "service", "cListServ": "14.06",
+        "variants": [
+            {"label": v} for v in ("elétrica", "hidráulica", "de equipamento")
+        ],
     },
     "Serviço de manutenção": {
-        "variants": ["preventiva", "corretiva"], "ncm_prefix": "0000",
-        "cfop": "5933", "unit": "SV", "kind": "service", "cListServ": "14.01",
+        "ncm": "00", "unit": "SV", "kind": "service", "cListServ": "14.01",
+        "variants": [{"label": v} for v in ("preventiva", "corretiva")],
     },
 }
 
-UNITS = ["UN", "UN", "UN", "PC", "CX", "KG", "M", "LT", "PCT", "DZ"]
-
 # Regime normal (CRT 3): CST do ICMS -> grupo XML e campos que ele carrega.
+# Quais CSTs cabem em cada CFOP fica em generator/data/cfop_cst.csv.
 ICMS_CST_GROUPS = {
     "00": {"tag": "ICMS00", "bc": True, "st": False, "red": False},
     "10": {"tag": "ICMS10", "bc": True, "st": True, "red": False},
     "20": {"tag": "ICMS20", "bc": True, "st": False, "red": True},
     "40": {"tag": "ICMS40", "bc": False, "st": False, "red": False},
     "41": {"tag": "ICMS40", "bc": False, "st": False, "red": False},
+    "50": {"tag": "ICMS40", "bc": False, "st": False, "red": False},
     "60": {"tag": "ICMS60", "bc": False, "st": False, "red": False},
+    "61": {"tag": "ICMS61", "bc": False, "st": False, "red": False},
     "90": {"tag": "ICMS90", "bc": True, "st": False, "red": False},
 }
 
@@ -82,6 +85,8 @@ CSOSN_GROUPS = {
     "101": {"tag": "ICMSSN101", "credit": True},
     "102": {"tag": "ICMSSN102", "credit": False},
     "103": {"tag": "ICMSSN102", "credit": False},
+    "201": {"tag": "ICMSSN201", "credit": True, "st": True},
+    "202": {"tag": "ICMSSN202", "credit": False, "st": True},
     "300": {"tag": "ICMSSN102", "credit": False},
     "400": {"tag": "ICMSSN102", "credit": False},
     "500": {"tag": "ICMSSN500", "credit": False},

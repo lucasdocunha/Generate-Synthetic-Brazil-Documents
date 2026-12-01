@@ -1,8 +1,8 @@
-06/02/2023 Portal da Nota Fiscal Eletrônica
+11/02/2025 Portal da Nota Fiscal Eletrônica
 
 - Chave de Acesso Número NF-e Versão
-- 00-2302-55.220.270/8847-26-55-001-000.270.432-123.029.360-2
-- 270432
+- 00-2502-55.522.027/0884-78-55-010-000.883.401-191.094.286-6
+- 883401
 - 4.00
 
 Dados da NF-e
@@ -10,31 +10,31 @@ Dados da NF-e
 Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor Total da Nota Fiscal
 
 - 55
-- 1
-- 270432
-- 06/02/2023 11:28:37-03:00
-- 06/02/2023 11:28:37-03:00
-- 141.609,18
+- 10
+- 883401
+- 11/02/2025 13:01:50-03:00
+- 11/02/2025 13:01:50-03:00
+- 88.936,63
 
 Emitente
 
 CNPJ Nome / Razão Social Inscrição Estadual UF
 
-- 55.220.270/8847-26
-- Distribuidora de Moreira LTDA
-- 734225674944
+- 55.522.027/0884-78
+- Transportes Moreira S.A.
+- 497337594351
 - RS
 
 Destinatário
 
 CNPJ Nome / Razão Social Inscrição Estadual UF Destino da operação Consumidor final Presença do Comprador
 
-- 67.568.361/8090-17
+- 78.675.683/6180-65
 - 1 - Operação Interna
-- Comercial Pires ME
+- Serviços de Pires LTDA
 - 1 - Consumidor final
 - 1 - Operação presencial
-- 443575522610
+- 501927625471
 - RS
 
 Emissão
@@ -47,7 +47,7 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 - 1 - Saída
 - 0 - À vista
 - 1 - Normal
-- 2nNqJH4uQegEJ4sR6pInzx5PCTD=
+- qmi2nNqJH4uQegEJ4sR6pInzx5P=
 - 1 - Normal
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -55,8 +55,8 @@ Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
 Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 
 - Autorização de Uso
-- 100237754301232
-- 06/02/2023 às 11:33:45-03:00
-- 06/02/2023 às 11:33:45-03:00
+- 100251463831124
+- 11/02/2025 às 13:10:42-03:00
+- 11/02/2025 às 13:10:42-03:00
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

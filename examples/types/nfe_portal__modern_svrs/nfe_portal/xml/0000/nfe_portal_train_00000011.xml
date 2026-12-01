@@ -1,20 +1,20 @@
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe>
-    <infNFe versao="4.00" Id="NFe002506BTJBU9XE000151550010000918921034663523">
+    <infNFe versao="4.00" Id="NFe00241217297427289336550100001625111034663525">
         <ide>
-            <cUF>31</cUF>
-            <cNF>95400294</cNF>
-            <natOp>Venda</natOp>
+            <cUF>22</cUF>
+            <cNF>16579676</cNF>
+            <natOp>Venda de mercadoria</natOp>
             <mod>55</mod>
-            <serie>1</serie>
-            <nNF>91892</nNF>
-            <dhEmi>2025-06-02T13:23:12-03:00</dhEmi>
-            <dhSaiEnt>2025-06-02T13:23:12-03:00</dhSaiEnt>
+            <serie>10</serie>
+            <nNF>162511</nNF>
+            <dhEmi>2024-12-24T03:11:26-03:00</dhEmi>
+            <dhSaiEnt>2024-12-24T03:11:26-03:00</dhSaiEnt>
             <tpNF>1</tpNF>
             <idDest>1</idDest>
-            <cMunFG>3120706</cMunFG>
+            <cMunFG>2202703</cMunFG>
             <tpImp>2</tpImp>
             <tpEmis>1</tpEmis>
-            <cDV>3</cDV>
+            <cDV>5</cDV>
             <tpAmb>2</tpAmb>
             <finNFe>1</finNFe>
             <indFinal>1</indFinal>
@@ -23,89 +23,90 @@
             <verProc>SYNTH-GEN 1.0</verProc>
         </ide>
         <emit>
-            <CNPJ>BTJBU9XE000151</CNPJ>
-            <xNome>Comércio de Cavalcante LTDA</xNome>
-            <xFant>Comercial Correia LTDA</xFant>
+            <CNPJ>17297427289336</CNPJ>
+            <xNome>Distribuidora de Cavalcante LTDA</xNome>
+            <xFant>Comércio de Correia LTDA</xFant>
             <enderEmit>
                 <xLgr>Loteamento Cardoso</xLgr>
-                <nro>1505</nro>
-                <xCpl>Sala 12</xCpl>
+                <nro>971</nro>
+                <xCpl>Ao lado do mercado</xCpl>
                 <xBairro>Santo André</xBairro>
-                <cMun>3120706</cMun>
-                <xMun>Cruzeiro da Fortaleza</xMun>
-                <UF>MG</UF>
-                <CEP>95429194</CEP>
+                <cMun>2202703</cMun>
+                <xMun>Cocal</xMun>
+                <UF>PI</UF>
+                <CEP>97303241</CEP>
                 <cPais>1058</cPais>
                 <xPais>Brasil</xPais>
-                <fone>4755148892</fone>
+                <fone>47994678892</fone>
             </enderEmit>
-            <IE>271793698929</IE>
+            <IE>209252688028</IE>
             <CRT>3</CRT>
         </emit>
         <dest>
-            <CNPJ>FPPSJVLO000236</CNPJ>
-            <xNome>Transportes da Luz LTDA</xNome>
+            <CNPJ>PSJVLOW4000113</CNPJ>
+            <xNome>Comercial da Luz LTDA</xNome>
             <enderDest>
                 <xLgr>Estação Asafe Ferreira</xLgr>
-                <nro>1327</nro>
-                <xCpl>Ao lado do mercado</xCpl>
+                <nro>801</nro>
                 <xBairro>Vila Nova</xBairro>
-                <cMun>3156700</cMun>
-                <xMun>Sabará</xMun>
-                <UF>MG</UF>
-                <CEP>43370323</CEP>
+                <cMun>2209807</cMun>
+                <xMun>São Gonçalo do Piauí</xMun>
+                <UF>PI</UF>
+                <CEP>85346092</CEP>
                 <cPais>1058</cPais>
                 <xPais>Brasil</xPais>
-                <fone>85913317462</fone>
+                <fone>81988605263</fone>
             </enderDest>
             <indIEDest>1</indIEDest>
-            <IE>375657497678</IE>
+            <IE>353725041094</IE>
             <email>erick44@dias.com</email>
         </dest>
         <det nItem="1">
             <prod>
-                <cProd>SKU24949</cProd>
-                <cEAN>SEM GTIN</cEAN>
-                <xProd>Cimento 25kg</xProd>
-                <NCM>25235456</NCM>
-                <CFOP>5102</CFOP>
-                <uCom>M</uCom>
-                <qCom>39.0000</qCom>
-                <vUnCom>1096.0700000000</vUnCom>
-                <vProd>42746.73</vProd>
-                <cEANTrib>SEM GTIN</cEANTrib>
-                <uTrib>M</uTrib>
-                <qTrib>39.0000</qTrib>
-                <vUnTrib>1096.0700000000</vUnTrib>
-                <vFrete>1645.77</vFrete>
+                <cProd>PAP-476</cProd>
+                <cEAN>7905336491467</cEAN>
+                <xProd>PAPEL PARA CIGARROS EM CADERNOS OU EM TUBOS - BRAPLAS</xProd>
+                <NCM>48131000</NCM>
+                <CEST>1401300</CEST>
+                <CFOP>5405</CFOP>
+                <uCom>CX</uCom>
+                <qCom>82.0000</qCom>
+                <vUnCom>425.7500000000</vUnCom>
+                <vProd>34911.50</vProd>
+                <cEANTrib>7905336491467</cEANTrib>
+                <uTrib>CX</uTrib>
+                <qTrib>82.0000</qTrib>
+                <vUnTrib>425.7500000000</vUnTrib>
+                <vFrete>1883.01</vFrete>
+                <vSeg>317.54</vSeg>
                 <indTot>1</indTot>
-            </prod>
+            <rastro><nLote>14054770</nLote><qLote>80.121</qLote><dFab>2024-07-24</dFab><dVal>2027-07-24</dVal></rastro><rastro><nLote>92405343</nLote><qLote>47.911</qLote><dFab>2024-11-07</dFab><dVal>2025-11-07</dVal></rastro></prod>
             <imposto>
-                <vTotTrib>11550.92</vTotTrib>
-            <ICMS><ICMS10><orig>0</orig><CST>10</CST><modBC>3</modBC><vBC>42746.73</vBC><pICMS>19.0000</pICMS><vICMS>8121.88</vICMS><modBCST>4</modBCST><pMVAST>40.0000</pMVAST><vBCST>59845.42</vBCST><pICMSST>18.0000</pICMSST><vICMSST>2650.30</vICMSST></ICMS10></ICMS><IPI><cEnq>999</cEnq><IPITrib><CST>50</CST><vBC>42746.73</vBC><pIPI>6.5000</pIPI><vIPI>2778.54</vIPI></IPITrib></IPI><PIS><PISAliq><CST>01</CST><vBC>42746.73</vBC><pPIS>0.6500</pPIS><vPIS>277.85</vPIS></PISAliq></PIS><COFINS><COFINSAliq><CST>01</CST><vBC>42746.73</vBC><pCOFINS>3.0000</pCOFINS><vCOFINS>1282.40</vCOFINS></COFINSAliq></COFINS></imposto>
+                <vTotTrib>8120.81</vTotTrib>
+            <ICMS><ICMS60><orig>0</orig><CST>60</CST><vBCSTRet>55439.94</vBCSTRet><pST>21.0000</pST><vICMSSubstituto>6954.45</vICMSSubstituto><vICMSSTRet>4687.94</vICMSSTRet></ICMS60></ICMS><PIS><PISAliq><CST>01</CST><vBC>37112.05</vBC><pPIS>1.6500</pPIS><vPIS>612.35</vPIS></PISAliq></PIS><COFINS><COFINSAliq><CST>01</CST><vBC>37112.05</vBC><pCOFINS>7.6000</pCOFINS><vCOFINS>2820.52</vCOFINS></COFINSAliq></COFINS></imposto>
             </det>
         <total>
             <ICMSTot>
-                <vBC>42746.73</vBC>
-                <vICMS>8121.88</vICMS>
+                <vBC>0.00</vBC>
+                <vICMS>0.00</vICMS>
                 <vICMSDeson>0.00</vICMSDeson>
                 <vFCP>0.00</vFCP>
-                <vBCST>59845.42</vBCST>
-                <vST>2650.30</vST>
+                <vBCST>0.00</vBCST>
+                <vST>0.00</vST>
                 <vFCPST>0.00</vFCPST>
                 <vFCPSTRet>0.00</vFCPSTRet>
-                <vProd>42746.73</vProd>
-                <vFrete>1645.77</vFrete>
-                <vSeg>0.00</vSeg>
+                <vProd>34911.50</vProd>
+                <vFrete>1883.01</vFrete>
+                <vSeg>317.54</vSeg>
                 <vDesc>0.00</vDesc>
                 <vII>0.00</vII>
-                <vIPI>2778.54</vIPI>
+                <vIPI>0.00</vIPI>
                 <vIPIDevol>0.00</vIPIDevol>
-                <vPIS>277.85</vPIS>
-                <vCOFINS>1282.40</vCOFINS>
+                <vPIS>612.35</vPIS>
+                <vCOFINS>2820.52</vCOFINS>
                 <vOutro>0.00</vOutro>
-                <vNF>49821.34</vNF>
-                <vTotTrib>11550.92</vTotTrib>
+                <vNF>37112.05</vNF>
+                <vTotTrib>8120.81</vTotTrib>
             </ICMSTot>
             </total>
         <transp>
@@ -113,26 +114,28 @@
             </transp>
         <cobr>
             <fat>
-                <nFat>91892</nFat>
-                <vOrig>49821.34</vOrig>
+                <nFat>162511</nFat>
+                <vOrig>37112.05</vOrig>
                 <vDesc>0.00</vDesc>
-                <vLiq>49821.34</vLiq>
+                <vLiq>37112.05</vLiq>
             </fat>
             <dup>
                 <nDup>001</nDup>
-                <dVenc>2025-06-02</dVenc>
-                <vDup>49821.34</vDup>
+                <dVenc>2025-01-07</dVenc>
+                <vDup>18556.03</vDup>
+            </dup>
+        <dup>
+                <nDup>002</nDup>
+                <dVenc>2025-01-22</dVenc>
+                <vDup>18556.02</vDup>
             </dup>
         </cobr>
         <pag>
             <detPag>
                 <indPag>1</indPag>
                 <tPag>15</tPag>
-                <vPag>49821.34</vPag>
+                <vPag>37112.05</vPag>
             </detPag>
         </pag>
-        <infAdic>
-            <infCpl>Documento emitido por ME ou EPP optante pelo Simples Nacional. Retenção de PIS/COFINS/CSLL conforme legislação vigente. Não gera direito a crédito fiscal de IPI. Documento emitido por ME ou EPP optante pelo Simples Nacional. Pedido de compra nº 425541. Retenção de PIS/COFINS/CSLL conforme legislação vigente. Valor aproximado dos tributos conforme Lei 12.741/2012. Mercadoria entregue conforme pedido 915384. Vendedor: Heloísa da Rosa. Valor aproximado dos tributos conforme Lei 12.741/2012. Não gera direito a crédito fiscal de IPI. Retenção de PIS/COFINS/CSLL conforme legislação vigente. Retenção de PIS/COFINS/CSLL conforme legislação vigente. Retenção de PIS/COFINS/CSLL conforme legislação vigente.</infCpl>
-        </infAdic>
-    </infNFe>
-</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>002506BTJBU9XE000151550010000918921034663523</chNFe><dhRecbto>2025-06-02T13:23:37-03:00</dhRecbto><nProt>100253034175856</nProt><digVal>ovmoW0UrI+5vPhN9m7K3gtoVI2w=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
+        </infNFe>
+</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>00241217297427289336550100001625111034663525</chNFe><dhRecbto>2024-12-24T03:13:18-03:00</dhRecbto><nProt>100241828106420</nProt><digVal>3wiCRbovmoW0UrI+5vPhN9m7K3g=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>

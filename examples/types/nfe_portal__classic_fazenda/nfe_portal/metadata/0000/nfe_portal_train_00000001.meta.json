@@ -29,12 +29,11 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": true,
-    "special_items": false,
+    "special_items": true,
     "issqn": false,
     "ibs_cbs": false,
     "inf_ad_prod_rate": 0.3,
-    "inf_cpl": true,
+    "inf_cpl": false,
     "nfe_proc": true,
     "n_items": 3,
     "landscape": true,
@@ -43,9 +42,9 @@
     "font_helvetica": false,
     "font_big": false,
     "display_pis_cofins": false,
-    "duplicates_only": true,
+    "duplicates_only": false,
     "decimals": 4,
-    "has_logo": false,
+    "has_logo": true,
     "erp_style": "standard",
     "vertical_block_labels": false
   },
@@ -55,8 +54,8 @@
   },
   "doc_formats": {
     "emit": "cnpj_numeric",
-    "dest": "cpf",
-    "retirada": "cnpj_numeric"
+    "dest": "cnpj_numeric",
+    "retirada": "cnpj_alnum"
   },
   "html": {
     "n_pages_html": 2,

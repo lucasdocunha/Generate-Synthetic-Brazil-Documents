@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000000",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000000.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000000.pdf",
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3"
+      "text": "00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1"
     },
     {
       "element_id": "e00006",
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "3.163,20"
+      "text": "2.556,64"
     },
     {
       "element_id": "e00021",
@@ -903,7 +903,7 @@
           ]
         ]
       },
-      "text": "16.029.934/3392-85"
+      "text": "51.602.993/4339-91"
     },
     {
       "element_id": "e00027",
@@ -914,9 +914,9 @@
       "page": 1,
       "bbox": {
         "x": 54.173,
-        "y": 70.587,
-        "w": 48.14,
-        "h": 4.457,
+        "y": 70.562,
+        "w": 49.609,
+        "h": 4.482,
         "unit": "mm",
         "obb_points": [
           [
@@ -924,12 +924,12 @@
             71.409
           ],
           [
-            102.251,
-            70.587
+            103.72,
+            70.562
           ],
           [
-            102.313,
-            74.221
+            103.782,
+            74.196
           ],
           [
             54.235,
@@ -937,7 +937,7 @@
           ]
         ]
       },
-      "text": "Indústria e Comércio de Cavalcante EPP"
+      "text": "Indústria e Comércio de Cavalcante LTDA"
     },
     {
       "element_id": "e00028",
@@ -1919,9 +1919,9 @@
       "page": 1,
       "bbox": {
         "x": 13.334,
-        "y": 138.716,
-        "w": 46.825,
-        "h": 4.434,
+        "y": 139.385,
+        "w": 7.71,
+        "h": 3.765,
         "unit": "mm",
         "obb_points": [
           [
@@ -1929,12 +1929,12 @@
             139.516
           ],
           [
-            60.097,
-            138.716
+            20.982,
+            139.385
           ],
           [
-            60.159,
-            142.35
+            21.044,
+            143.019
           ],
           [
             13.396,
@@ -1942,7 +1942,7 @@
           ]
         ]
       },
-      "text": "Venda de produção do estabelecimento"
+      "text": "Venda"
     },
     {
       "element_id": "e00059",
@@ -2015,9 +2015,9 @@
       "page": 1,
       "bbox": {
         "x": 143.313,
-        "y": 136.506,
-        "w": 46.005,
-        "h": 4.42,
+        "y": 136.489,
+        "w": 47.032,
+        "h": 4.438,
         "unit": "mm",
         "obb_points": [
           [
@@ -2025,12 +2025,12 @@
             137.292
           ],
           [
-            189.256,
-            136.506
+            190.283,
+            136.489
           ],
           [
-            189.318,
-            140.141
+            190.345,
+            140.123
           ],
           [
             143.375,
@@ -2038,7 +2038,7 @@
           ]
         ]
       },
-      "text": "oZyzGQ2boM1E3wTOPOK50U24kFx="
+      "text": "oM1E3wTOPOK50U24kFxdNDYRzBK="
     },
     {
       "element_id": "e00062",
@@ -2264,7 +2264,7 @@
           ]
         ]
       },
-      "text": "100241016564027"
+      "text": "100243093268985"
     },
     {
       "element_id": "e00069",
@@ -2296,7 +2296,7 @@
           ]
         ]
       },
-      "text": "17/11/2024 às 11:08:20-03:00"
+      "text": "17/11/2024 às 11:03:07-03:00"
     },
     {
       "element_id": "e00070",
@@ -2328,7 +2328,7 @@
           ]
         ]
       },
-      "text": "17/11/2024 às 11:08:20-03:00"
+      "text": "17/11/2024 às 11:03:07-03:00"
     },
     {
       "element_id": "e00071",
@@ -2363,11 +2363,11 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "17/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3\n108863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n108863\n17/11/2024 11:00:57-03:00\n17/11/2024 11:00:57-03:00\n3.163,20\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n16.029.934/3392-85\nIndústria e Comércio de Cavalcante EPP\n003740119541\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n74.156.118/8793-49\nComércio de Siqueira LTDA\n309990017057\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\noZyzGQ2boM1E3wTOPOK50U24kFx=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241016564027\n17/11/2024 às 11:08:20-03:00\n17/11/2024 às 11:08:20-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "17/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1\n108863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n108863\n17/11/2024 11:00:57-03:00\n17/11/2024 11:00:57-03:00\n2.556,64\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n51.602.993/4339-91\nIndústria e Comércio de Cavalcante LTDA\n003740119541\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n74.156.118/8793-49\nComércio de Siqueira LTDA\n309990017057\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\noM1E3wTOPOK50U24kFxdNDYRzBK=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100243093268985\n17/11/2024 às 11:03:07-03:00\n17/11/2024 às 11:03:07-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "17/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3\n108863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n108863\n17/11/2024 11:00:57-03:00\n17/11/2024 11:00:57-03:00\n3.163,20\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n16.029.934/3392-85\nIndústria e Comércio de Cavalcante EPP\n003740119541\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n74.156.118/8793-49\nComércio de Siqueira LTDA\n309990017057\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\noZyzGQ2boM1E3wTOPOK50U24kFx=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241016564027\n17/11/2024 às 11:08:20-03:00\n17/11/2024 às 11:08:20-03:00\n"
+        "text": "17/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1\n108863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n108863\n17/11/2024 11:00:57-03:00\n17/11/2024 11:00:57-03:00\n2.556,64\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n51.602.993/4339-91\nIndústria e Comércio de Cavalcante LTDA\n003740119541\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n74.156.118/8793-49\nComércio de Siqueira LTDA\n309990017057\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\noM1E3wTOPOK50U24kFxdNDYRzBK=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100243093268985\n17/11/2024 às 11:03:07-03:00\n17/11/2024 às 11:03:07-03:00\n"
       },
       {
         "page_number": 2,
@@ -2383,19 +2383,19 @@
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "16029934339285",
-        "raw_value": "16029934339285",
+        "value": "51602993433991",
+        "raw_value": "51602993433991",
         "bbox_ref": "e00026"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Indústria e Comércio de Cavalcante EPP",
-        "raw_value": "Indústria e Comércio de Cavalcante EPP",
+        "value": "Indústria e Comércio de Cavalcante LTDA",
+        "raw_value": "Indústria e Comércio de Cavalcante LTDA",
         "bbox_ref": "e00027"
       },
       "fantasy_name": {
-        "value": "Serviços de das Neves LTDA",
-        "raw_value": "Serviços de das Neves LTDA",
+        "value": "Distribuidora de das Neves ME",
+        "raw_value": "Distribuidora de das Neves ME",
         "bbox_ref": null
       },
       "state_registration": {
@@ -2550,8 +2550,8 @@
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00241116029934339285551010001088631099963793",
-        "raw_value": "00241116029934339285551010001088631099963793",
+        "value": "00241151602993433991551010001088631099963791",
+        "raw_value": "00241151602993433991551010001088631099963791",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2560,20 +2560,24 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda de produção do estabelecimento",
-        "raw_value": "Venda de produção do estabelecimento",
+        "value": "Venda",
+        "raw_value": "Venda",
         "bbox_ref": "e00058"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100241016564027",
-        "raw_value": "100241016564027",
+        "value": "100243093268985",
+        "raw_value": "100243093268985",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "3163.20",
-        "raw_value": 3163.2,
+        "value": "2556.64",
+        "raw_value": 2556.64,
         "bbox_ref": "e00020"
       },
       "products_value": {
@@ -2627,18 +2631,28 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "949.16",
-        "raw_value": 949.16,
+        "value": "287.61",
+        "raw_value": 287.61,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
-        "value": "3163.20",
-        "raw_value": 3163.2,
+        "value": "2556.64",
+        "raw_value": 2556.64,
         "bbox_ref": null
       },
       "iss_total": {
-        "value": "94.90",
-        "raw_value": 94.9,
+        "value": "51.13",
+        "raw_value": 51.13,
         "bbox_ref": null
       }
     },
@@ -2648,13 +2662,13 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU26406",
-          "raw_value": "SKU26406",
+          "value": "7868778",
+          "raw_value": "7868778",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de manutenção preventiva",
-          "raw_value": "Serviço de manutenção preventiva",
+          "value": "Serviço de instalação elétrica",
+          "raw_value": "Serviço de instalação elétrica",
           "bbox_ref": null
         },
         "ncm": {
@@ -2678,18 +2692,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "8.0000",
-          "raw_value": 8.0,
+          "value": "4.0000",
+          "raw_value": 4.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "395.4000000000",
-          "raw_value": 395.4,
+          "value": "639.1600000000",
+          "raw_value": 639.16,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "3163.20",
-          "raw_value": 3163.2,
+          "value": "2556.64",
+          "raw_value": 2556.64,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2702,7 +2716,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": null,
+        "gtin": null,
+        "additional_info": "Produto conforme especificação técnica 852759."
       }
     ]
   },

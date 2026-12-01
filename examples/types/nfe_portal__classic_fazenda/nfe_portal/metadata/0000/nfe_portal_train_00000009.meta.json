@@ -26,7 +26,6 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": false,
     "special_items": false,
     "issqn": false,
     "ibs_cbs": true,
@@ -52,8 +51,8 @@
   },
   "doc_formats": {
     "emit": "cnpj_numeric",
-    "dest": "cnpj_alnum",
-    "transp": "cnpj_alnum"
+    "dest": "cnpj_numeric",
+    "transp": "cpf"
   },
   "html": {
     "n_pages_html": 2,

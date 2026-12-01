@@ -50,10 +50,12 @@ def _kie_location(part, prefix, m):
 
 
 def build_kie_danfe(field_values: dict, field_id_to_element: dict = None) -> dict:
-    """KIE da NF-e (schema 0.3): destinatário com `tax_id` + `tax_id_type`
+    """KIE da NF-e (schema 0.5): destinatário com `tax_id` + `tax_id_type`
     (cpf | cnpj | cnpj_alnum) no lugar de `cpf`; nós opcionais `carrier`,
     `billing`, `pickup`, `delivery`, `authorization_protocol` são None quando
-    o bloco não existe no documento."""
+    o bloco não existe no documento. Desde a 0.4: item com `cest` e `gtin`;
+    documento com `operation`, `purpose` e `referenced_access_key`; desde a
+    0.5: `direction` (entrada/saida) e totais da partilha do ICMS (DIFAL)."""
     m = field_id_to_element
     emit_end = field_values["emit_endereco"]
     dest_end = field_values["dest_endereco"]
@@ -79,6 +81,12 @@ def build_kie_danfe(field_values: dict, field_id_to_element: dict = None) -> dic
                 "icms_value": _leaf(item["vICMS"], p + "vicms", m,
                                     raw_value=item.get("_vICMS", item.get("_v_icms"))),
                 "ipi_value": _leaf(item.get("vIPI", "0.00"), "__no_bbox__", m),
+                "cest": item.get("CEST") or None,
+                "gtin": (
+                    item["cEAN"]
+                    if item.get("cEAN") not in (None, "SEM GTIN")
+                    else None
+                ),
                 "additional_info": item.get("infAdProd") or None,
             }
         )
@@ -163,6 +171,15 @@ def build_kie_danfe(field_values: dict, field_id_to_element: dict = None) -> dic
             "access_key": _leaf(field_values["chave_acesso"], "chave_acesso", m),
             "environment": _leaf("homologacao", "__no_bbox__", m),
             "nature_of_operation": _leaf(field_values["natOp"], "natureza_operacao", m),
+            # operação sorteada (generator.fiscal_rules.OPERATIONS) e finNFe
+            "operation": field_values.get("operacao"),
+            "direction": (
+                "entrada"
+                if field_values.get("operacao") == "devolucao_venda"
+                else "saida"
+            ),
+            "purpose": "devolucao" if field_values.get("nfref") else "normal",
+            "referenced_access_key": (field_values.get("nfref") or {}).get("refNFe"),
             "authorization_protocol": _leaf(prot["nProt"], "protocolo_autorizacao", m) if prot else None,
         },
         "totals": {
@@ -180,6 +197,11 @@ def build_kie_danfe(field_values: dict, field_id_to_element: dict = None) -> dic
             "insurance": _money_leaf(totals.get("vSeg", 0.0), "total_vseg", m),
             "other_expenses": _money_leaf(totals.get("vOutro", 0.0), "total_voutro", m),
             "approx_taxes": _money_leaf(totals.get("vTotTrib", 0.0), "total_vtottrib", m),
+            # partilha do ICMS (DIFAL) e FCP da UF de destino; não aparecem no DANFE
+            "icms_uf_dest": _money_leaf(
+                totals.get("vICMSUFDest", 0.0), "__no_bbox__", m
+            ),
+            "fcp_uf_dest": _money_leaf(totals.get("vFCPUFDest", 0.0), "__no_bbox__", m),
             "services_value": _money_leaf(totals.get("vServ", 0.0), "issqn_vserv", m),
             "iss_total": _money_leaf(totals.get("vISS", 0.0), "issqn_viss", m),
         },

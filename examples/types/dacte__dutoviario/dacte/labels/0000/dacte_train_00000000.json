@@ -1,7 +1,7 @@
 {
   "doc_id": "dacte_train_00000000",
   "doc_type": "DACTE",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/dacte_train_00000000.xml",
     "pdf_path": "pdfs/0000/dacte_train_00000000.pdf",
@@ -1104,27 +1104,27 @@
       "role": "unlabeled",
       "page": 1,
       "bbox": {
-        "x": 146.72,
-        "y": 42.495,
+        "x": 146.226,
+        "y": 42.507,
         "w": 3.242,
         "h": 3.499,
         "unit": "mm",
         "obb_points": [
           [
-            146.72,
-            42.574
+            146.226,
+            42.587
           ],
           [
-            149.875,
-            42.495
+            149.381,
+            42.507
           ],
           [
-            149.961,
-            45.913
+            149.468,
+            45.926
           ],
           [
-            146.806,
-            45.993
+            146.313,
+            46.006
           ]
         ]
       },

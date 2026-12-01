@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000008",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000008.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000008.pdf",
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "text": "10/12/2024"
+      "text": "09/12/2023"
     },
     {
       "element_id": "e00001",
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2412-54.048.406/4551-73-55-101-000.734.577-171.492.540-7"
+      "text": "00-2312-54.048.406/4551-73-55-001-000.273.863-131.596.056-1"
     },
     {
       "element_id": "e00006",
@@ -257,7 +257,7 @@
           ]
         ]
       },
-      "text": "734577"
+      "text": "273863"
     },
     {
       "element_id": "e00007",
@@ -557,8 +557,8 @@
       "bbox": {
         "x": 34.857,
         "y": 45.005,
-        "w": 4.534,
-        "h": 3.783,
+        "w": 1.594,
+        "h": 3.683,
         "unit": "mm",
         "obb_points": [
           [
@@ -566,12 +566,12 @@
             45.005
           ],
           [
-            39.392,
-            45.156
+            36.451,
+            45.056
           ],
           [
-            39.268,
-            48.789
+            36.328,
+            48.688
           ],
           [
             34.857,
@@ -579,7 +579,7 @@
           ]
         ]
       },
-      "text": "101"
+      "text": "1"
     },
     {
       "element_id": "e00017",
@@ -611,7 +611,7 @@
           ]
         ]
       },
-      "text": "734577"
+      "text": "273863"
     },
     {
       "element_id": "e00018",
@@ -643,7 +643,7 @@
           ]
         ]
       },
-      "text": "10/12/2024 06:04:57-03:00"
+      "text": "09/12/2023 22:52:36-03:00"
     },
     {
       "element_id": "e00019",
@@ -675,7 +675,7 @@
           ]
         ]
       },
-      "text": "10/12/2024 06:04:57-03:00"
+      "text": "09/12/2023 22:52:36-03:00"
     },
     {
       "element_id": "e00020",
@@ -687,8 +687,8 @@
       "bbox": {
         "x": 165.782,
         "y": 49.463,
-        "w": 13.356,
-        "h": 4.083,
+        "w": 11.886,
+        "h": 4.033,
         "unit": "mm",
         "obb_points": [
           [
@@ -696,12 +696,12 @@
             49.463
           ],
           [
-            179.138,
-            49.914
+            177.667,
+            49.864
           ],
           [
-            179.014,
-            53.546
+            177.544,
+            53.496
           ],
           [
             165.782,
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "324.699,09"
+      "text": "18.433,25"
     },
     {
       "element_id": "e00021",
@@ -1178,8 +1178,8 @@
       "bbox": {
         "x": 15.297,
         "y": 90.569,
-        "w": 23.793,
-        "h": 4.439,
+        "w": 25.258,
+        "h": 4.489,
         "unit": "mm",
         "obb_points": [
           [
@@ -1187,12 +1187,12 @@
             90.569
           ],
           [
-            39.09,
-            91.375
+            40.555,
+            91.425
           ],
           [
-            38.966,
-            95.008
+            40.431,
+            95.058
           ],
           [
             15.297,
@@ -1200,7 +1200,7 @@
           ]
         ]
       },
-      "text": "20.072.594/6640-71"
+      "text": "30.VAL.JRO/0001-79"
     },
     {
       "element_id": "e00036",
@@ -1212,8 +1212,8 @@
       "bbox": {
         "x": 57.27,
         "y": 91.998,
-        "w": 36.274,
-        "h": 4.864,
+        "w": 31.279,
+        "h": 4.694,
         "unit": "mm",
         "obb_points": [
           [
@@ -1221,12 +1221,12 @@
             91.998
           ],
           [
-            93.544,
-            93.229
+            88.549,
+            93.059
           ],
           [
-            93.42,
-            96.862
+            88.425,
+            96.692
           ],
           [
             57.27,
@@ -1234,7 +1234,7 @@
           ]
         ]
       },
-      "text": "Distribuidora de Mendes LTDA"
+      "text": "Comércio de Mendes EPP"
     },
     {
       "element_id": "e00037",
@@ -1268,7 +1268,7 @@
           ]
         ]
       },
-      "text": "617080198408"
+      "text": "367472987771"
     },
     {
       "element_id": "e00038",
@@ -1920,8 +1920,8 @@
       "bbox": {
         "x": 13.789,
         "y": 134.842,
-        "w": 46.867,
-        "h": 5.224,
+        "w": 7.768,
+        "h": 3.893,
         "unit": "mm",
         "obb_points": [
           [
@@ -1929,12 +1929,12 @@
             134.842
           ],
           [
-            60.656,
-            136.433
+            21.558,
+            135.102
           ],
           [
-            60.532,
-            140.066
+            21.434,
+            138.735
           ],
           [
             13.789,
@@ -1942,7 +1942,7 @@
           ]
         ]
       },
-      "text": "Venda de produção do estabelecimento"
+      "text": "Venda"
     },
     {
       "element_id": "e00059",
@@ -2264,7 +2264,7 @@
           ]
         ]
       },
-      "text": "100248023561311"
+      "text": "100238023561311"
     },
     {
       "element_id": "e00069",
@@ -2296,7 +2296,7 @@
           ]
         ]
       },
-      "text": "10/12/2024 às 06:07:30-03:00"
+      "text": "09/12/2023 às 22:55:09-03:00"
     },
     {
       "element_id": "e00070",
@@ -2328,7 +2328,7 @@
           ]
         ]
       },
-      "text": "10/12/2024 às 06:07:30-03:00"
+      "text": "09/12/2023 às 22:55:09-03:00"
     },
     {
       "element_id": "e00071",
@@ -2393,7 +2393,7 @@
         "field_id": null,
         "text": [
           "RECEBEMOS",
-          "10/12/24",
+          "09/12/23",
           "COMÉRCIO DE PINTO LTDA"
         ]
       },
@@ -2438,11 +2438,11 @@
     ]
   },
   "ocr": {
-    "full_text": "10/12/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2412-54.048.406/4551-73-55-101-000.734.577-171.492.540-7\n734577\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n734577\n10/12/2024 06:04:57-03:00\n10/12/2024 06:04:57-03:00\n324.699,09\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n54.048.406/4551-73\nComércio de Pinto LTDA\n926819398024\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n20.072.594/6640-71\nDistribuidora de Mendes LTDA\n617080198408\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\nvSRXNBisGcCc4PN1+zl0L77fedg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100248023561311\n10/12/2024 às 06:07:30-03:00\n10/12/2024 às 06:07:30-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "09/12/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2312-54.048.406/4551-73-55-001-000.273.863-131.596.056-1\n273863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n273863\n09/12/2023 22:52:36-03:00\n09/12/2023 22:52:36-03:00\n18.433,25\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n54.048.406/4551-73\nComércio de Pinto LTDA\n926819398024\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n30.VAL.JRO/0001-79\nComércio de Mendes EPP\n367472987771\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nvSRXNBisGcCc4PN1+zl0L77fedg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100238023561311\n09/12/2023 às 22:55:09-03:00\n09/12/2023 às 22:55:09-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "10/12/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2412-54.048.406/4551-73-55-101-000.734.577-171.492.540-7\n734577\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n734577\n10/12/2024 06:04:57-03:00\n10/12/2024 06:04:57-03:00\n324.699,09\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n54.048.406/4551-73\nComércio de Pinto LTDA\n926819398024\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n20.072.594/6640-71\nDistribuidora de Mendes LTDA\n617080198408\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\nvSRXNBisGcCc4PN1+zl0L77fedg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100248023561311\n10/12/2024 às 06:07:30-03:00\n10/12/2024 às 06:07:30-03:00\n"
+        "text": "09/12/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2312-54.048.406/4551-73-55-001-000.273.863-131.596.056-1\n273863\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n273863\n09/12/2023 22:52:36-03:00\n09/12/2023 22:52:36-03:00\n18.433,25\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n54.048.406/4551-73\nComércio de Pinto LTDA\n926819398024\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n30.VAL.JRO/0001-79\nComércio de Mendes EPP\n367472987771\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nvSRXNBisGcCc4PN1+zl0L77fedg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100238023561311\n09/12/2023 às 22:55:09-03:00\n09/12/2023 às 22:55:09-03:00\n"
       },
       {
         "page_number": 2,
@@ -2514,19 +2514,19 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "20072594664071",
-        "raw_value": "20072594664071",
+        "value": "30VALJRO000179",
+        "raw_value": "30VALJRO000179",
         "bbox_ref": "e00035"
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Distribuidora de Mendes LTDA",
-        "raw_value": "Distribuidora de Mendes LTDA",
+        "value": "Comércio de Mendes EPP",
+        "raw_value": "Comércio de Mendes EPP",
         "bbox_ref": "e00036"
       },
       "state_registration": {
-        "value": "617080198408",
-        "raw_value": "617080198408",
+        "value": "367472987771",
+        "raw_value": "367472987771",
         "bbox_ref": "e00037"
       },
       "address": {
@@ -2536,8 +2536,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1704",
-          "raw_value": "1704",
+          "value": "1184",
+          "raw_value": "1184",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2546,8 +2546,8 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Santa Rita de Ibitipoca",
-          "raw_value": "Santa Rita de Ibitipoca",
+          "value": "Coronel Xavier Chaves",
+          "raw_value": "Coronel Xavier Chaves",
           "bbox_ref": null
         },
         "uf": {
@@ -2556,8 +2556,8 @@
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "76757339",
-          "raw_value": "76757339",
+          "value": "47125225",
+          "raw_value": "47125225",
           "bbox_ref": null
         }
       }
@@ -2566,23 +2566,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "734577",
-        "raw_value": "734577",
+        "value": "273863",
+        "raw_value": "273863",
         "bbox_ref": "e00006"
       },
       "series": {
-        "value": "101",
-        "raw_value": "101",
+        "value": "1",
+        "raw_value": "1",
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2024-12-10T06:04:57-03:00",
-        "raw_value": "2024-12-10T06:04:57-03:00",
+        "value": "2023-12-09T22:52:36-03:00",
+        "raw_value": "2023-12-09T22:52:36-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00241254048406455173551010007345771714925407",
-        "raw_value": "00241254048406455173551010007345771714925407",
+        "value": "00231254048406455173550010002738631315960561",
+        "raw_value": "00231254048406455173550010002738631315960561",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2591,35 +2591,39 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda de produção do estabelecimento",
-        "raw_value": "Venda de produção do estabelecimento",
+        "value": "Venda",
+        "raw_value": "Venda",
         "bbox_ref": "e00058"
       },
+      "operation": "venda_producao",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100248023561311",
-        "raw_value": "100248023561311",
+        "value": "100238023561311",
+        "raw_value": "100238023561311",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "324699.09",
-        "raw_value": 324699.09,
+        "value": "18433.25",
+        "raw_value": 18433.25,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "340600.10",
-        "raw_value": 340600.1,
+        "value": "18889.34",
+        "raw_value": 18889.34,
         "bbox_ref": null
       },
       "icms_base": {
-        "value": "5164.09",
-        "raw_value": 5164.09,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_total": {
-        "value": "619.69",
-        "raw_value": 619.69,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_st_base": {
@@ -2638,8 +2642,8 @@
         "bbox_ref": null
       },
       "discount": {
-        "value": "15901.01",
-        "raw_value": 15901.01,
+        "value": "456.09",
+        "raw_value": 456.09,
         "bbox_ref": null
       },
       "freight": {
@@ -2658,8 +2662,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "113688.58",
-        "raw_value": 113688.58,
+        "value": "2149.32",
+        "raw_value": 2149.32,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2674,16 +2688,16 @@
       }
     },
     "carrier": {
-      "freight_mode": "1",
+      "freight_mode": "0",
       "tax_id": {
-        "value": "95506018663879",
-        "raw_value": "95506018663879",
+        "value": "99550601866356",
+        "raw_value": "99550601866356",
         "bbox_ref": null
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Transportes da Paz LTDA",
-        "raw_value": "Transportes da Paz LTDA",
+        "value": "Transportes da Conceição LTDA",
+        "raw_value": "Transportes da Conceição LTDA",
         "bbox_ref": null
       },
       "state_registration": {
@@ -2692,8 +2706,8 @@
         "bbox_ref": null
       },
       "address": {
-        "value": "Avenida Ian Cunha, 714",
-        "raw_value": "Avenida Ian Cunha, 714",
+        "value": "Conjunto de da Mata, 714",
+        "raw_value": "Conjunto de da Mata, 714",
         "bbox_ref": null
       },
       "municipality": {
@@ -2718,28 +2732,28 @@
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "124.934",
-          "raw_value": "124.934",
+          "value": "530.307",
+          "raw_value": "530.307",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "117.206",
-          "raw_value": "117.206",
+          "value": "497.504",
+          "raw_value": "497.504",
           "bbox_ref": null
         }
       }
     },
     "billing": {
       "invoice_number": {
-        "value": "734577",
-        "raw_value": "734577",
+        "value": "273863",
+        "raw_value": "273863",
         "bbox_ref": null
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2025-01-09",
-          "value": "324699.09",
+          "due_date": "2024-01-08",
+          "value": "18433.25",
           "bbox_ref": null
         }
       ]
@@ -2748,146 +2762,28 @@
       {
         "index": 1,
         "code": {
-          "value": "CAB-399",
-          "raw_value": "CAB-399",
+          "value": "SKU62799",
+          "raw_value": "SKU62799",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cabo elétrico flexível",
-          "raw_value": "Cabo elétrico flexível",
+          "value": "ROLHAS - REF 49641",
+          "raw_value": "ROLHAS - REF 49641",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "85441114",
-          "raw_value": "85441114",
+          "value": "45031000",
+          "raw_value": "45031000",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "5101",
+          "raw_value": "5101",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0900",
-          "raw_value": "0900",
-          "bbox_ref": null
-        },
-        "unit": {
-          "value": "PC",
-          "raw_value": "PC",
-          "bbox_ref": null
-        },
-        "quantity": {
-          "value": "17.0000",
-          "raw_value": 17.0,
-          "bbox_ref": null
-        },
-        "unit_price": {
-          "value": "303.7700000000",
-          "raw_value": 303.77,
-          "bbox_ref": null
-        },
-        "total_price": {
-          "value": "5164.09",
-          "raw_value": 5164.09,
-          "bbox_ref": null
-        },
-        "icms_value": {
-          "value": "619.69",
-          "raw_value": 619.69,
-          "bbox_ref": null
-        },
-        "ipi_value": {
-          "value": "0.00",
-          "raw_value": "0.00",
-          "bbox_ref": null
-        },
-        "additional_info": null
-      },
-      {
-        "index": 2,
-        "code": {
-          "value": "4368838",
-          "raw_value": "4368838",
-          "bbox_ref": null
-        },
-        "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
-          "bbox_ref": null
-        },
-        "ncm": {
-          "value": "99997080",
-          "raw_value": "99997080",
-          "bbox_ref": null
-        },
-        "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": null
-        },
-        "cst_csosn": {
-          "value": "0300",
-          "raw_value": "0300",
-          "bbox_ref": null
-        },
-        "unit": {
-          "value": "PCT",
-          "raw_value": "PCT",
-          "bbox_ref": null
-        },
-        "quantity": {
-          "value": "39.4726",
-          "raw_value": 39.4726,
-          "bbox_ref": null
-        },
-        "unit_price": {
-          "value": "1873.2600000000",
-          "raw_value": 1873.26,
-          "bbox_ref": null
-        },
-        "total_price": {
-          "value": "73942.44",
-          "raw_value": 73942.44,
-          "bbox_ref": null
-        },
-        "icms_value": {
-          "value": "0.00",
-          "raw_value": 0.0,
-          "bbox_ref": null
-        },
-        "ipi_value": {
-          "value": "0.00",
-          "raw_value": "0.00",
-          "bbox_ref": null
-        },
-        "additional_info": null
-      },
-      {
-        "index": 3,
-        "code": {
-          "value": "3567032",
-          "raw_value": "3567032",
-          "bbox_ref": null
-        },
-        "description": {
-          "value": "Cadeira Escritório",
-          "raw_value": "Cadeira Escritório",
-          "bbox_ref": null
-        },
-        "ncm": {
-          "value": "94016651",
-          "raw_value": "94016651",
-          "bbox_ref": null
-        },
-        "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": null
-        },
-        "cst_csosn": {
-          "value": "0500",
-          "raw_value": "0500",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
@@ -2896,18 +2792,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "97.0000",
-          "raw_value": 97.0,
+          "value": "351.0000",
+          "raw_value": 351.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "2695.8100000000",
-          "raw_value": 2695.81,
+          "value": "1.6600000000",
+          "raw_value": 1.66,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "261493.57",
-          "raw_value": 261493.57,
+          "value": "582.66",
+          "raw_value": 582.66,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2920,7 +2816,131 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Pedido 619612 item 6."
+        "cest": null,
+        "gtin": "7895102203748",
+        "additional_info": null
+      },
+      {
+        "index": 2,
+        "code": {
+          "value": "SKU8021",
+          "raw_value": "SKU8021",
+          "bbox_ref": null
+        },
+        "description": {
+          "value": "Sucos e extratos vegetais - Galline",
+          "raw_value": "Sucos e extratos vegetais - Galline",
+          "bbox_ref": null
+        },
+        "ncm": {
+          "value": "13021999",
+          "raw_value": "13021999",
+          "bbox_ref": null
+        },
+        "cfop": {
+          "value": "5101",
+          "raw_value": "5101",
+          "bbox_ref": null
+        },
+        "cst_csosn": {
+          "value": "2101",
+          "raw_value": "2101",
+          "bbox_ref": null
+        },
+        "unit": {
+          "value": "KG",
+          "raw_value": "KG",
+          "bbox_ref": null
+        },
+        "quantity": {
+          "value": "27.2638",
+          "raw_value": 27.2638,
+          "bbox_ref": null
+        },
+        "unit_price": {
+          "value": "295.1600000000",
+          "raw_value": 295.16,
+          "bbox_ref": null
+        },
+        "total_price": {
+          "value": "8047.18",
+          "raw_value": 8047.18,
+          "bbox_ref": null
+        },
+        "icms_value": {
+          "value": "0.00",
+          "raw_value": 0.0,
+          "bbox_ref": null
+        },
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
+      },
+      {
+        "index": 3,
+        "code": {
+          "value": "5217287",
+          "raw_value": "5217287",
+          "bbox_ref": null
+        },
+        "description": {
+          "value": "BOLAS DE TÊNIS",
+          "raw_value": "BOLAS DE TÊNIS",
+          "bbox_ref": null
+        },
+        "ncm": {
+          "value": "95066100",
+          "raw_value": "95066100",
+          "bbox_ref": null
+        },
+        "cfop": {
+          "value": "5101",
+          "raw_value": "5101",
+          "bbox_ref": null
+        },
+        "cst_csosn": {
+          "value": "0101",
+          "raw_value": "0101",
+          "bbox_ref": null
+        },
+        "unit": {
+          "value": "UN",
+          "raw_value": "UN",
+          "bbox_ref": null
+        },
+        "quantity": {
+          "value": "355.0000",
+          "raw_value": 355.0,
+          "bbox_ref": null
+        },
+        "unit_price": {
+          "value": "28.9000000000",
+          "raw_value": 28.9,
+          "bbox_ref": null
+        },
+        "total_price": {
+          "value": "10259.50",
+          "raw_value": 10259.5,
+          "bbox_ref": null
+        },
+        "icms_value": {
+          "value": "0.00",
+          "raw_value": 0.0,
+          "bbox_ref": null
+        },
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

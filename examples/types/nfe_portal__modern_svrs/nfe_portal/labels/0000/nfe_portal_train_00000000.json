@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000000",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000000.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000000.pdf",
@@ -221,7 +221,7 @@
           ]
         ]
       },
-      "text": "00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3"
+      "text": "00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1"
     },
     {
       "element_id": "e00006",
@@ -871,7 +871,7 @@
           ]
         ]
       },
-      "text": "3.163,20"
+      "text": "2.556,64"
     },
     {
       "element_id": "e00026",
@@ -969,7 +969,7 @@
           ]
         ]
       },
-      "text": "16.029.934/3392-85"
+      "text": "51.602.993/4339-91"
     },
     {
       "element_id": "e00029",
@@ -1012,9 +1012,9 @@
       "page": 1,
       "bbox": {
         "x": 55.119,
-        "y": 96.663,
-        "w": 44.931,
-        "h": 4.16,
+        "y": 96.64,
+        "w": 46.301,
+        "h": 4.184,
         "unit": "mm",
         "obb_points": [
           [
@@ -1022,12 +1022,12 @@
             97.431
           ],
           [
-            99.993,
-            96.663
+            101.362,
+            96.64
           ],
           [
-            100.051,
-            100.056
+            101.421,
+            100.032
           ],
           [
             55.177,
@@ -1035,7 +1035,7 @@
           ]
         ]
       },
-      "text": "Indústria e Comércio de Cavalcante EPP"
+      "text": "Indústria e Comércio de Cavalcante LTDA"
     },
     {
       "element_id": "e00031",
@@ -1985,9 +1985,9 @@
       "page": 1,
       "bbox": {
         "x": 14.154,
-        "y": 157.395,
-        "w": 43.704,
-        "h": 4.139,
+        "y": 158.019,
+        "w": 7.196,
+        "h": 3.515,
         "unit": "mm",
         "obb_points": [
           [
@@ -1995,12 +1995,12 @@
             158.141
           ],
           [
-            57.799,
-            157.395
+            21.292,
+            158.019
           ],
           [
-            57.857,
-            160.787
+            21.35,
+            161.412
           ],
           [
             14.212,
@@ -2008,7 +2008,7 @@
           ]
         ]
       },
-      "text": "Venda de produção do estabelecimento"
+      "text": "Venda"
     },
     {
       "element_id": "e00061",
@@ -2177,9 +2177,9 @@
       "page": 1,
       "bbox": {
         "x": 157.131,
-        "y": 155.055,
-        "w": 37.519,
-        "h": 4.033,
+        "y": 155.048,
+        "w": 37.926,
+        "h": 4.04,
         "unit": "mm",
         "obb_points": [
           [
@@ -2187,12 +2187,12 @@
             155.695
           ],
           [
-            194.591,
-            155.055
+            194.999,
+            155.048
           ],
           [
-            194.649,
-            158.447
+            195.057,
+            158.44
           ],
           [
             157.189,
@@ -2200,7 +2200,7 @@
           ]
         ]
       },
-      "text": "oZyzGQ2boM1E3wTOPOK50U24"
+      "text": "oM1E3wTOPOK50U24kFxdNDYR"
     },
     {
       "element_id": "e00067",
@@ -2362,7 +2362,7 @@
           ]
         ]
       },
-      "text": "100241016564027"
+      "text": "100243093268985"
     },
     {
       "element_id": "e00072",
@@ -2426,7 +2426,7 @@
           ]
         ]
       },
-      "text": "17/11/2024 às 11:08:20-03:00"
+      "text": "17/11/2024 às 11:03:07-03:00"
     },
     {
       "element_id": "e00074",
@@ -2499,9 +2499,9 @@
       "page": 1,
       "bbox": {
         "x": 14.889,
-        "y": 200.367,
-        "w": 44.931,
-        "h": 4.16,
+        "y": 200.344,
+        "w": 46.301,
+        "h": 4.184,
         "unit": "mm",
         "obb_points": [
           [
@@ -2509,12 +2509,12 @@
             201.135
           ],
           [
-            59.762,
-            200.367
+            61.132,
+            200.344
           ],
           [
-            59.821,
-            203.76
+            61.19,
+            203.736
           ],
           [
             14.947,
@@ -2522,7 +2522,7 @@
           ]
         ]
       },
-      "text": "Indústria e Comércio de Cavalcante EPP"
+      "text": "Indústria e Comércio de Cavalcante LTDA"
     },
     {
       "element_id": "e00077",
@@ -2563,9 +2563,9 @@
       "page": 1,
       "bbox": {
         "x": 106.873,
-        "y": 199.01,
-        "w": 32.304,
-        "h": 3.944,
+        "y": 198.979,
+        "w": 34.087,
+        "h": 3.975,
         "unit": "mm",
         "obb_points": [
           [
@@ -2573,12 +2573,12 @@
             199.561
           ],
           [
-            139.119,
-            199.01
+            140.902,
+            198.979
           ],
           [
-            139.177,
-            202.402
+            140.96,
+            202.372
           ],
           [
             106.931,
@@ -2586,7 +2586,7 @@
           ]
         ]
       },
-      "text": "Serviços de das Neves LTDA"
+      "text": "Distribuidora de das Neves ME"
     },
     {
       "element_id": "e00079",
@@ -2650,7 +2650,7 @@
           ]
         ]
       },
-      "text": "16.029.934/3392-85"
+      "text": "51.602.993/4339-91"
     },
     {
       "element_id": "e00081",
@@ -3396,11 +3396,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 11.942,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU26406"
+      "text": "7868778"
     },
     {
       "element_id": "e00115",
@@ -3426,11 +3426,11 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 38.02,
+        "w": 32.115,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de manutenção preventiva"
+      "text": "Serviço de instalação elétrica"
     },
     {
       "element_id": "e00117",
@@ -3548,7 +3548,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "8,0000"
+      "text": "4,0000"
     },
     {
       "element_id": "e00125",
@@ -3576,7 +3576,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3.163,20"
+      "text": "2.556,64"
     },
     {
       "element_id": "e00127",
@@ -3606,7 +3606,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "395,4000"
+      "text": "639,1600"
     },
     {
       "element_id": "e00129",
@@ -3690,7 +3690,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "8,0000"
+      "text": "4,0000"
     },
     {
       "element_id": "e00135",
@@ -3984,7 +3984,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3.163,20"
+      "text": "2.556,64"
     },
     {
       "element_id": "e00156",
@@ -4030,19 +4030,17 @@
     },
     {
       "element_id": "e00159",
-      "field_ids": [
-        "issqn_viss"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 152.001,
         "y": 116.588,
-        "w": 14.417,
+        "w": 15.79,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "20,56 / 94,90"
+      "text": "42,18 / 194,30"
     },
     {
       "element_id": "e00160",
@@ -4080,11 +4078,11 @@
       "bbox": {
         "x": 14.002,
         "y": 138.086,
-        "w": 67.527,
+        "w": 62.865,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Retenção de PIS/COFINS/CSLL conforme legislação vigente."
+      "text": "Valor aproximado dos tributos conforme Lei 12.741/2012."
     },
     {
       "element_id": "e00163",
@@ -4105,39 +4103,39 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nData Saída/Entrada\n17/11/2024\nValor Total da Nota\n3.163,20\nEmitente\nCNPJ\n16.029.934/3392-85\nNome / Razão Social\nIndústria e Comércio de Cavalcante EPP\nInscrição Estadual\n003740119541\nUF\nMG\nDestinatário\nCNPJ\n74.156.118/8793-49\nNome / Razão Social\nComércio de Siqueira LTDA\nInscrição Estadual\n309990017057\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de produção do estabelecimento\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noZyzGQ2boM1E3wTOPOK50U24\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100241016564027\nData / Hora\n17/11/2024 às 11:08:20-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Cavalcante EPP\nNome Fantasia\nServiços de das Neves LTDA\nCNPJ\n16.029.934/3392-85\nEndereço\nTrevo Borges, 207\nBairro / Distrito\nVila Primeiro De Maio\nCEP\n03059-506\nMunicípio\n3144656 - Ninheira\nTelefone\n(48) 5315-3085\nUF\nMG\nInscrição Estadual\n003740119541\n\nDados do Destinatário / Remetente\nNome / Razão Social\nComércio de Siqueira LTDA\nCNPJ / CPF\n74.156.118/8793-49\nEndereço\nAeroporto Gomes, 214\nBairro / Distrito\nAlta Tensão 2ª Seção\nCEP\n71957-367\nMunicípio\n3128303 - Guaranésia\nTelefone\n(41) 94395-3437\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU26406\nDescrição\nServiço de manutenção preventiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n8,0000\nValor(R$)\n3.163,20\nValor Unitário Comercial\n395,4000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n8,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n0,00\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n3.163,20\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n20,56 / 94,90\nInformações Adicionais\nDescrição\nRetenção de PIS/COFINS/CSLL conforme legislação vigente.\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nData Saída/Entrada\n17/11/2024\nValor Total da Nota\n2.556,64\nEmitente\nCNPJ\n51.602.993/4339-91\nNome / Razão Social\nIndústria e Comércio de Cavalcante LTDA\nInscrição Estadual\n003740119541\nUF\nMG\nDestinatário\nCNPJ\n74.156.118/8793-49\nNome / Razão Social\nComércio de Siqueira LTDA\nInscrição Estadual\n309990017057\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noM1E3wTOPOK50U24kFxdNDYR\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100243093268985\nData / Hora\n17/11/2024 às 11:03:07-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Cavalcante LTDA\nNome Fantasia\nDistribuidora de das Neves ME\nCNPJ\n51.602.993/4339-91\nEndereço\nTrevo Borges, 207\nBairro / Distrito\nVila Primeiro De Maio\nCEP\n03059-506\nMunicípio\n3144656 - Ninheira\nTelefone\n(48) 5315-3085\nUF\nMG\nInscrição Estadual\n003740119541\n\nDados do Destinatário / Remetente\nNome / Razão Social\nComércio de Siqueira LTDA\nCNPJ / CPF\n74.156.118/8793-49\nEndereço\nAeroporto Gomes, 214\nBairro / Distrito\nAlta Tensão 2ª Seção\nCEP\n71957-367\nMunicípio\n3128303 - Guaranésia\nTelefone\n(41) 94395-3437\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\n7868778\nDescrição\nServiço de instalação elétrica\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n4,0000\nValor(R$)\n2.556,64\nValor Unitário Comercial\n639,1600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n4,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n0,00\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n2.556,64\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n42,18 / 194,30\nInformações Adicionais\nDescrição\nValor aproximado dos tributos conforme Lei 12.741/2012.\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-16.029.934/3392-85-55-101-000.108.863-109.996.379-3\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nData Saída/Entrada\n17/11/2024\nValor Total da Nota\n3.163,20\nEmitente\nCNPJ\n16.029.934/3392-85\nNome / Razão Social\nIndústria e Comércio de Cavalcante EPP\nInscrição Estadual\n003740119541\nUF\nMG\nDestinatário\nCNPJ\n74.156.118/8793-49\nNome / Razão Social\nComércio de Siqueira LTDA\nInscrição Estadual\n309990017057\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de produção do estabelecimento\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noZyzGQ2boM1E3wTOPOK50U24\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100241016564027\nData / Hora\n17/11/2024 às 11:08:20-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Cavalcante EPP\nNome Fantasia\nServiços de das Neves LTDA\nCNPJ\n16.029.934/3392-85\nEndereço\nTrevo Borges, 207\nBairro / Distrito\nVila Primeiro De Maio\nCEP\n03059-506\nMunicípio\n3144656 - Ninheira\nTelefone\n(48) 5315-3085\nUF\nMG\nInscrição Estadual\n003740119541\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-51.602.993/4339-91-55-101-000.108.863-109.996.379-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n108863\nData de Emissão\n17/11/2024 11:00:57-03:00\nData Saída/Entrada\n17/11/2024\nValor Total da Nota\n2.556,64\nEmitente\nCNPJ\n51.602.993/4339-91\nNome / Razão Social\nIndústria e Comércio de Cavalcante LTDA\nInscrição Estadual\n003740119541\nUF\nMG\nDestinatário\nCNPJ\n74.156.118/8793-49\nNome / Razão Social\nComércio de Siqueira LTDA\nInscrição Estadual\n309990017057\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\noM1E3wTOPOK50U24kFxdNDYR\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100243093268985\nData / Hora\n17/11/2024 às 11:03:07-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Cavalcante LTDA\nNome Fantasia\nDistribuidora de das Neves ME\nCNPJ\n51.602.993/4339-91\nEndereço\nTrevo Borges, 207\nBairro / Distrito\nVila Primeiro De Maio\nCEP\n03059-506\nMunicípio\n3144656 - Ninheira\nTelefone\n(48) 5315-3085\nUF\nMG\nInscrição Estadual\n003740119541\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nComércio de Siqueira LTDA\nCNPJ / CPF\n74.156.118/8793-49\nEndereço\nAeroporto Gomes, 214\nBairro / Distrito\nAlta Tensão 2ª Seção\nCEP\n71957-367\nMunicípio\n3128303 - Guaranésia\nTelefone\n(41) 94395-3437\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU26406\nDescrição\nServiço de manutenção preventiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n8,0000\nValor(R$)\n3.163,20\nValor Unitário Comercial\n395,4000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n8,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n0,00\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n3.163,20\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n20,56 / 94,90\nInformações Adicionais\nDescrição\nRetenção de PIS/COFINS/CSLL conforme legislação vigente.\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nComércio de Siqueira LTDA\nCNPJ / CPF\n74.156.118/8793-49\nEndereço\nAeroporto Gomes, 214\nBairro / Distrito\nAlta Tensão 2ª Seção\nCEP\n71957-367\nMunicípio\n3128303 - Guaranésia\nTelefone\n(41) 94395-3437\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\n7868778\nDescrição\nServiço de instalação elétrica\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n4,0000\nValor(R$)\n2.556,64\nValor Unitário Comercial\n639,1600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n4,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n0,00\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n2.556,64\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n42,18 / 194,30\nInformações Adicionais\nDescrição\nValor aproximado dos tributos conforme Lei 12.741/2012.\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
     "fields_total": 43,
-    "fields_matched_to_bbox": 34,
-    "match_rate": 0.791
+    "fields_matched_to_bbox": 33,
+    "match_rate": 0.767
   },
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "16029934339285",
-        "raw_value": "16029934339285",
+        "value": "51602993433991",
+        "raw_value": "51602993433991",
         "bbox_ref": "e00028"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Indústria e Comércio de Cavalcante EPP",
-        "raw_value": "Indústria e Comércio de Cavalcante EPP",
+        "value": "Indústria e Comércio de Cavalcante LTDA",
+        "raw_value": "Indústria e Comércio de Cavalcante LTDA",
         "bbox_ref": "e00030"
       },
       "fantasy_name": {
-        "value": "Serviços de das Neves LTDA",
-        "raw_value": "Serviços de das Neves LTDA",
+        "value": "Distribuidora de das Neves ME",
+        "raw_value": "Distribuidora de das Neves ME",
         "bbox_ref": null
       },
       "state_registration": {
@@ -4292,8 +4290,8 @@
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00241116029934339285551010001088631099963793",
-        "raw_value": "00241116029934339285551010001088631099963793",
+        "value": "00241151602993433991551010001088631099963791",
+        "raw_value": "00241151602993433991551010001088631099963791",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -4302,20 +4300,24 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda de produção do estabelecimento",
-        "raw_value": "Venda de produção do estabelecimento",
+        "value": "Venda",
+        "raw_value": "Venda",
         "bbox_ref": "e00060"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100241016564027",
-        "raw_value": "100241016564027",
+        "value": "100243093268985",
+        "raw_value": "100243093268985",
         "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "3163.20",
-        "raw_value": 3163.2,
+        "value": "2556.64",
+        "raw_value": 2556.64,
         "bbox_ref": "e00025"
       },
       "products_value": {
@@ -4369,19 +4371,29 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "949.16",
-        "raw_value": 949.16,
+        "value": "287.61",
+        "raw_value": 287.61,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
-        "value": "3163.20",
-        "raw_value": 3163.2,
+        "value": "2556.64",
+        "raw_value": 2556.64,
         "bbox_ref": "e00025"
       },
       "iss_total": {
-        "value": "94.90",
-        "raw_value": 94.9,
-        "bbox_ref": "e00159"
+        "value": "51.13",
+        "raw_value": 51.13,
+        "bbox_ref": null
       }
     },
     "carrier": null,
@@ -4390,13 +4402,13 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU26406",
-          "raw_value": "SKU26406",
+          "value": "7868778",
+          "raw_value": "7868778",
           "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Serviço de manutenção preventiva",
-          "raw_value": "Serviço de manutenção preventiva",
+          "value": "Serviço de instalação elétrica",
+          "raw_value": "Serviço de instalação elétrica",
           "bbox_ref": "e00116"
         },
         "ncm": {
@@ -4420,18 +4432,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "8.0000",
-          "raw_value": 8.0,
+          "value": "4.0000",
+          "raw_value": 4.0,
           "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "395.4000000000",
-          "raw_value": 395.4,
+          "value": "639.1600000000",
+          "raw_value": 639.16,
           "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "3163.20",
-          "raw_value": 3163.2,
+          "value": "2556.64",
+          "raw_value": 2556.64,
           "bbox_ref": "e00025"
         },
         "icms_value": {
@@ -4444,7 +4456,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": null,
+        "gtin": null,
+        "additional_info": "Produto conforme especificação técnica 852759."
       }
     ]
   },

@@ -43,6 +43,20 @@ Opções úteis: `--seed` (mesma seed, mesmo lote), `--workers N`, `--cnpj-alnum
 
 Veja todos os leiautes e efeitos visualmente na **[galeria](examples/galeria.md)**.
 
+## NF-e: coerência fiscal
+
+Os itens da NF-e (`danfe` e `nfe_portal`) usam tabelas oficiais e regras fiscais reais, para que NCM, CFOP, CST e alíquotas façam sentido juntos:
+
+- **Mercadoria:** NCM vigente sorteado da tabela completa (~10,5 mil códigos), com descrição derivada do texto oficial, GTIN com DV válido e CEST quando o NCM está no Convênio ICMS 142/2018. Unidade e faixa de preço vêm do tipo de mercadoria (`mercadorias.csv`), e a quantidade é coerente com o preço: máquina pesada sai com 1 unidade, parafuso com centenas.
+- **Operação:** cada nota é venda de terceiros, venda de produção, transferência entre filiais, devolução de compra, devolução de venda (nota de **entrada**, `tpNF=0`), bonificação ou remessa para conserto. A operação define `natOp`, `finNFe`, `tpNF`, o destinatário, o CFOP (5/6 saída, 1/2 entrada) e o pagamento (fora de venda, sem duplicatas e `tPag=90`). Devoluções levam `NFref`.
+- **ICMS:** CST/CSOSN da matriz CFOP × regime. ST só para NCM com CEST, monofásico (CST 61, também no Simples) para combustível, isento/imune por NCM. Alíquota interna modal da UF **vigente na data de emissão** (histórico desde 2022, com FCP no RJ) ou interestadual de 4/7/12%.
+- **DIFAL:** parte das vendas a pessoa física vai para outra UF (CFOP 6107/6108), com o grupo de partilha `ICMSUFDest` no regime normal. O Simples está dispensado (ADI 5464).
+- **IPI e PIS/COFINS:** IPI pela TIPI, só na venda de produção do regime normal. PIS/COFINS monofásico, alíquota zero ou regime de apuração, conforme o NCM. Base sem o ICMS. `vTotTrib` é a soma dos tributos da nota.
+
+As tabelas ficam em `generator/data/`. NCM, TIPI e CEST são gerados das fontes oficiais (Siscomex, Receita Federal, Confaz) por `python tools/build_fiscal_tables.py`. CFOP, matriz CFOP × CST, alíquotas por UF e data, PIS/COFINS, *ad rem* de combustíveis e faixas de preço por mercadoria são curados à mão, com a base legal ou a categoria em cada linha, e merecem revisão de quem é da área. Os preços são referência aproximada de mercado, não cotação. O `validate` audita cada XML de NF-e contra essas regras.
+
+Fora do modelo: outras notas de entrada além da devolução de venda (compra de produtor rural, importação), DIFAL em operações com contribuinte, vendas ao exterior e reforma tributária além do IBS/CBS de teste.
+
 ## Saída
 
 Cada amostra gera, em `<out>/<doctype>/`:
@@ -73,12 +87,14 @@ Os splits são 80/10/10 (`train/val/test`). A seed de cada amostra deriva de `(s
 
 | Pasta | Função |
 |---|---|
-| `generator/` | dados falsos, XML, geradores por tipo e labels |
+| `generator/` | dados falsos, XML, geradores por tipo e labels; `fiscal_catalog.py` e `fiscal_rules.py` com as regras fiscais da NF-e |
+| `generator/data/` | tabelas fiscais (NCM, TIPI, CEST, CFOP, CST, ICMS por UF, PIS/COFINS) |
 | `renderers/` | PDFs (fpdf2) de cada tipo |
 | `htmlgen/` | HTML e Markdown de cada tipo |
 | `augmentation/` | degradações: carimbo, assinatura, POS, inclinação, scanner |
 | `pipeline/` | CLI e fluxo por amostra |
-| `export/`, `validation/`, `rasterization/` | escrita do lote, auditoria, PDF para imagem |
+| `export/`, `validation/`, `rasterization/` | escrita do lote, auditoria (inclusive fiscal da NF-e), PDF para imagem |
+| `tools/` | geração de tabelas a partir de fontes oficiais |
 
 Para gerar um PDF ou uma amostra direto em Python, veja `pipeline/single.py` (`generate_one`) e `pipeline/registry.py` (`DOCTYPES`).
 

@@ -18,7 +18,7 @@
   "template_id": "tpl_002",
   "profile": {
     "regime": "normal",
-    "dest_pj": true,
+    "dest_pj": false,
     "transporta": true,
     "veiculo": false,
     "cobr": false,
@@ -26,7 +26,6 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": false,
     "special_items": false,
     "issqn": false,
     "ibs_cbs": true,
@@ -37,7 +36,7 @@
     "landscape": false,
     "receipt_bottom": true,
     "font_courier": false,
-    "font_helvetica": true,
+    "font_helvetica": false,
     "font_big": false,
     "display_pis_cofins": false,
     "duplicates_only": false,
@@ -48,7 +47,7 @@
   },
   "render": {
     "receipt_pos": "bottom",
-    "font_type": "Helvetica",
+    "font_type": "Times",
     "font_size": "SMALL",
     "display_pis_cofins": false,
     "invoice_display": "full",
@@ -67,14 +66,14 @@
   },
   "doc_formats": {
     "emit": "cnpj_numeric",
-    "dest": "cnpj_alnum",
-    "transp": "cpf"
+    "dest": "cpf",
+    "transp": "cnpj_alnum"
   },
   "html": {
     "n_pages_html": 1,
-    "text_fidelity": 0.9913,
+    "text_fidelity": 1.0,
     "style": {
-      "font_type": "helvetica",
+      "font_type": "times",
       "big": false,
       "receipt_pos": "bottom",
       "landscape": false,
@@ -91,7 +90,8 @@
       "footer_right_text": "",
       "erp_style": "standard",
       "margin_mm": 5.0,
-      "md_style": "bullets"
+      "md_style": "bullets",
+      "vertical_block_labels": false
     },
     "occlusion": {
       "artifacts": [],

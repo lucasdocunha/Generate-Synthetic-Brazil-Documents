@@ -6,24 +6,24 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2302-55.220.270/8847-26-55-001-000.270.432-123.029.360-2 4.00
+00-2502-55.522.027/0884-78-55-010-000.883.401-191.094.286-6 4.00
 
 NF-e
 
-Dados da NF-e Número NF-e Data de Emissão 270432 06/02/2023 11:28:37-03:00
+Dados da NF-e Número NF-e Data de Emissão 883401 11/02/2025 13:01:50-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 270432 06/02/2023 11:28:37-03:00 06/02/2023 141.609,18
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 10 883401 11/02/2025 13:01:50-03:00 11/02/2025 88.936,63
 
-Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 55.220.270/8847-26 Distribuidora de Moreira LTDA 734225674944 RS
+Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 55.522.027/0884-78 Transportes Moreira S.A. 497337594351 RS
 
 - Destinatário
 - CNPJ
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- 67.568.361/8090-17
-- Comercial Pires ME
-- 443575522610
+- 78.675.683/6180-65
+- Serviços de Pires LTDA
+- 501927625471
 - RS
 - Destino da operação
 - Consumidor final
@@ -48,48 +48,48 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 55.220.270/8847-26 Di
 - Venda
 - 1 - Saída
 - 0 - À vista
-- 2nNqJH4uQegEJ4sR6pInzx5P
+- qmi2nNqJH4uQegEJ4sR6pInz
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100237754301232 06/02/2023 às 11:33:45-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100251463831124 11/02/2025 às 13:10:42-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
 - Nome Fantasia
-- Distribuidora de Moreira LTDA
-- Transportes Nascimento ME
+- Transportes Moreira S.A.
+- Distribuidora de Nascimento LTDA
 - CNPJ
 - Endereço
-- 55.220.270/8847-26
-- Praia Ana Cecília Leão, 1538
+- 55.522.027/0884-78
+- Praia Ana Cecília Leão, 673
 - Bairro / Distrito
 - CEP
 - Barão Homem De Melo 2ª Seção
-- 60264-525
+- 99400-259
 - Município
 - Telefone
-- 4312351 - Montauri
-- (48) 96158-1177
+- 4320677 - Sinimbu
+- (48) 4028-5799
 - UF
 - Inscrição Estadual
 - RS
-- 734225674944
+- 497337594351
 
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
-- Comercial Pires ME
-- 67.568.361/8090-17
+- Serviços de Pires LTDA
+- 78.675.683/6180-65
 - Endereço
 - Bairro / Distrito
-- Largo de Rios, 1982
+- Largo de Rios, 570
 - Bernadete
 - CEP
 - Município
-- 54845-704
-- 4304507 - Canguçu
+- 19183-990
+- 4316303 - Roque Gonzales
 - Telefone
 - UF
-- (11) 99012-6181
+- (31) 91759-2805
 - RS
 
 - Dados dos Produtos e Serviços
@@ -100,21 +100,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU22242
-- Cimento 50kg
-- 25238643
+- 5625803
+- Chapas e folhas, não armadas coradas na massa, opacificadas Tecvix
+- 70031200
 - 5102
-- LT
-- 52,0000
-- 113.298,12
+- M2
+- 1,8147
+- 261,72
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 2.178,8100
+- 144,2200
 - SEM GTIN
-- LT
-- 52,0000
+- M2
+- 1,8147
 - Item 2 - Cód.
 - Descrição
 - NCM
@@ -122,21 +122,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU28663
-- Serviço de manutenção preventiva
+- SER-168
+- Serviço de manutenção corretiva
 - 00
 - 5933
 - SV
-- 6,0000
-- 26.757,96
+- 4,0000
+- 12.774,48
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 4.459,6600
+- 3.193,6200
 - SEM GTIN
 - SV
-- 6,0000
+- 4,0000
 - Item 3 - Cód.
 - Descrição
 - NCM
@@ -144,36 +144,36 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- 5180029
-- Serviço de manutenção corretiva
-- 00
-- 5933
-- SV
-- 3,0000
-- 1.553,10
+- 7845897
+- Lã não cardada nem penteada carbonizada
+- 51013000
+- 5102
+- KG
+- 973,8316
+- 75.900,43
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 517,7000
+- 77,9400
 - SEM GTIN
-- SV
-- 3,0000
+- KG
+- 973,8316
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
 - Valor do ICMS
 - Base de Cálculo ICMS ST
 - Valor ICMS Substituição
-- 113.298,12
-- 7.930,87
+- 76.162,15
+- 12.947,56
 - 0,00
 - 0,00
 - Valor Total dos Produtos
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 113.298,12
+- 76.162,15
 - 0,00
 - 0,00
 - 0,00
@@ -182,11 +182,11 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
 - 0,00
-- 141.609,18
+- 88.936,63
 - 0,00
-- 2.336,56 / 10.762,30
+- 1.253,82 / 5.775,17
 
-Informações Adicionais Descrição Referente ao contrato 782874. Retenção de PIS/COFINS/CSLL conforme l
+Informações Adicionais Descrição Mercadoria entregue conforme pedido 384072. Vendedor: Gabriel Vascon
 
 - Voltar
 

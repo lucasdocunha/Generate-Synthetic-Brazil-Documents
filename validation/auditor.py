@@ -10,10 +10,32 @@ from pydantic import ValidationError
 from validation.schemas import LabelRecord
 
 
+FISCAL_DOCTYPES = ("danfe", "nfe_portal")
+
+
+def audit_fiscal(out_dir: Path, doctype: str) -> list:
+    """(xml, erro) para cada incoerência fiscal nos XMLs de NF-e do lote."""
+    from validation.fiscal_xml import audit_nfe_xml
+
+    errors = []
+    for xml_path in sorted((out_dir / doctype / "xml").glob("*/*.xml")):
+        for err in audit_nfe_xml(xml_path.read_bytes()):
+            errors.append((str(xml_path), err))
+    return errors
+
+
 def audit_doctype(out_dir: Path, doctype: str) -> dict:
     base = out_dir / doctype
     labels_dir = base / "labels"
-    results = {"total": 0, "valid": 0, "schema_errors": [], "missing_files": []}
+    results = {
+        "total": 0,
+        "valid": 0,
+        "schema_errors": [],
+        "missing_files": [],
+        "fiscal_errors": (
+            audit_fiscal(out_dir, doctype) if doctype in FISCAL_DOCTYPES else []
+        ),
+    }
 
     if not labels_dir.exists():
         return results

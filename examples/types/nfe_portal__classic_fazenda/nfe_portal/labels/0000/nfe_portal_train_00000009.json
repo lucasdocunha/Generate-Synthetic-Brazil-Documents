@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000009",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000009.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000009.pdf",
@@ -43,7 +43,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25/06/2024"
+      "text": "24/08/2023"
     },
     {
       "element_id": "e00001",
@@ -115,7 +115,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2"
+      "text": "00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0"
     },
     {
       "element_id": "e00006",
@@ -131,7 +131,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "120384"
+      "text": "691834"
     },
     {
       "element_id": "e00007",
@@ -269,11 +269,11 @@
       "bbox": {
         "x": 31.5,
         "y": 47.448,
-        "w": 1.471,
+        "w": 4.413,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "1"
+      "text": "101"
     },
     {
       "element_id": "e00017",
@@ -287,7 +287,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "120384"
+      "text": "691834"
     },
     {
       "element_id": "e00018",
@@ -301,7 +301,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "25/06/2024 11:50:43-03:00"
+      "text": "24/08/2023 20:35:12-03:00"
     },
     {
       "element_id": "e00019",
@@ -315,7 +315,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "25/06/2024 11:50:43-03:00"
+      "text": "24/08/2023 20:35:12-03:00"
     },
     {
       "element_id": "e00020",
@@ -331,7 +331,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "53.159,61"
+      "text": "13.247,64"
     },
     {
       "element_id": "e00021",
@@ -547,11 +547,11 @@
       "bbox": {
         "x": 13.501,
         "y": 93.651,
-        "w": 27.935,
+        "w": 23.683,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "CM.GXG.CMD/0003-87"
+      "text": "35.484.353/8589-86"
     },
     {
       "element_id": "e00036",
@@ -563,11 +563,11 @@
       "bbox": {
         "x": 55.499,
         "y": 93.651,
-        "w": 33.234,
+        "w": 30.292,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Distribuidora de Santos S.A."
+      "text": "Serviços de Santos LTDA"
     },
     {
       "element_id": "e00037",
@@ -583,7 +583,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "685049957786"
+      "text": "539692465812"
     },
     {
       "element_id": "e00038",
@@ -595,11 +595,11 @@
       "bbox": {
         "x": 181.501,
         "y": 93.651,
-        "w": 3.675,
+        "w": 4.117,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "GO"
     },
     {
       "element_id": "e00039",
@@ -877,11 +877,11 @@
       "bbox": {
         "x": 13.501,
         "y": 137.949,
-        "w": 46.77,
+        "w": 26.617,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Venda de produção do estabelecimento"
+      "text": "Venda de mercadorias"
     },
     {
       "element_id": "e00059",
@@ -1023,7 +1023,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "100247190949471"
+      "text": "100237190949471"
     },
     {
       "element_id": "e00069",
@@ -1037,7 +1037,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "25/06/2024 às 11:54:18-03:00"
+      "text": "24/08/2023 às 20:38:47-03:00"
     },
     {
       "element_id": "e00070",
@@ -1051,7 +1051,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "25/06/2024 às 11:54:18-03:00"
+      "text": "24/08/2023 às 20:38:47-03:00"
     },
     {
       "element_id": "e00071",
@@ -1086,11 +1086,11 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "25/06/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2\n120384\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n120384\n25/06/2024 11:50:43-03:00\n25/06/2024 11:50:43-03:00\n53.159,61\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n42.111.621/4149-17\nComércio de Cunha LTDA\n528211389370\nSP\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nCM.GXG.CMD/0003-87\nDistribuidora de Santos S.A.\n685049957786\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\noFCWOTEwJ/IZqs1fBPrs/pLM+v9=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100247190949471\n25/06/2024 às 11:54:18-03:00\n25/06/2024 às 11:54:18-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "24/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0\n691834\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n691834\n24/08/2023 20:35:12-03:00\n24/08/2023 20:35:12-03:00\n13.247,64\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n42.111.621/4149-17\nComércio de Cunha LTDA\n528211389370\nSP\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n35.484.353/8589-86\nServiços de Santos LTDA\n539692465812\nGO\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadorias\n1 - Saída\n0 - À vista\noFCWOTEwJ/IZqs1fBPrs/pLM+v9=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100237190949471\n24/08/2023 às 20:38:47-03:00\n24/08/2023 às 20:38:47-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "25/06/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2\n120384\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n120384\n25/06/2024 11:50:43-03:00\n25/06/2024 11:50:43-03:00\n53.159,61\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n42.111.621/4149-17\nComércio de Cunha LTDA\n528211389370\nSP\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nCM.GXG.CMD/0003-87\nDistribuidora de Santos S.A.\n685049957786\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de produção do estabelecimento\n1 - Saída\n0 - À vista\noFCWOTEwJ/IZqs1fBPrs/pLM+v9=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100247190949471\n25/06/2024 às 11:54:18-03:00\n25/06/2024 às 11:54:18-03:00\n"
+        "text": "24/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0\n691834\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n691834\n24/08/2023 20:35:12-03:00\n24/08/2023 20:35:12-03:00\n13.247,64\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n42.111.621/4149-17\nComércio de Cunha LTDA\n528211389370\nSP\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n35.484.353/8589-86\nServiços de Santos LTDA\n539692465812\nGO\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadorias\n1 - Saída\n0 - À vista\noFCWOTEwJ/IZqs1fBPrs/pLM+v9=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100237190949471\n24/08/2023 às 20:38:47-03:00\n24/08/2023 às 20:38:47-03:00\n"
       },
       {
         "page_number": 2,
@@ -1162,19 +1162,19 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "CMGXGCMD000387",
-        "raw_value": "CMGXGCMD000387",
+        "value": "35484353858986",
+        "raw_value": "35484353858986",
         "bbox_ref": "e00035"
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "Distribuidora de Santos S.A.",
-        "raw_value": "Distribuidora de Santos S.A.",
+        "value": "Serviços de Santos LTDA",
+        "raw_value": "Serviços de Santos LTDA",
         "bbox_ref": "e00036"
       },
       "state_registration": {
-        "value": "685049957786",
-        "raw_value": "685049957786",
+        "value": "539692465812",
+        "raw_value": "539692465812",
         "bbox_ref": "e00037"
       },
       "address": {
@@ -1184,8 +1184,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "782",
-          "raw_value": "782",
+          "value": "1586",
+          "raw_value": "1586",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -1194,18 +1194,18 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Sentinela do Sul",
-          "raw_value": "Sentinela do Sul",
+          "value": "Arenópolis",
+          "raw_value": "Arenópolis",
           "bbox_ref": null
         },
         "uf": {
-          "value": "RS",
-          "raw_value": "RS",
+          "value": "GO",
+          "raw_value": "GO",
           "bbox_ref": "e00038"
         },
         "cep": {
-          "value": "86592792",
-          "raw_value": "86592792",
+          "value": "33512535",
+          "raw_value": "33512535",
           "bbox_ref": null
         }
       }
@@ -1214,23 +1214,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "120384",
-        "raw_value": "120384",
+        "value": "691834",
+        "raw_value": "691834",
         "bbox_ref": "e00006"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "101",
+        "raw_value": "101",
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2024-06-25T11:50:43-03:00",
-        "raw_value": "2024-06-25T11:50:43-03:00",
+        "value": "2023-08-24T20:35:12-03:00",
+        "raw_value": "2023-08-24T20:35:12-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00240642111621414917550010001203841224854222",
-        "raw_value": "00240642111621414917550010001203841224854222",
+        "value": "00230842111621414917551010006918341567806690",
+        "raw_value": "00230842111621414917551010006918341567806690",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -1239,25 +1239,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda de produção do estabelecimento",
-        "raw_value": "Venda de produção do estabelecimento",
+        "value": "Venda de mercadorias",
+        "raw_value": "Venda de mercadorias",
         "bbox_ref": "e00058"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100247190949471",
-        "raw_value": "100247190949471",
+        "value": "100237190949471",
+        "raw_value": "100237190949471",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "53159.61",
-        "raw_value": 53159.61,
+        "value": "13247.64",
+        "raw_value": 13247.64,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "53159.61",
-        "raw_value": 53159.61,
+        "value": "13247.64",
+        "raw_value": 13247.64,
         "bbox_ref": null
       },
       "icms_base": {
@@ -1306,8 +1310,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "6496.65",
-        "raw_value": 6496.65,
+        "value": "826.65",
+        "raw_value": 826.65,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -1324,34 +1338,30 @@
     "carrier": {
       "freight_mode": "0",
       "tax_id": {
-        "value": "SJ1KJG0N000108",
-        "raw_value": "SJ1KJG0N000108",
+        "value": "05357434673",
+        "raw_value": "05357434673",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cpf",
       "name": {
-        "value": "Transportes Leão S.A.",
-        "raw_value": "Transportes Leão S.A.",
+        "value": "Luara Nascimento",
+        "raw_value": "Luara Nascimento",
         "bbox_ref": null
       },
-      "state_registration": {
-        "value": "273327671354",
-        "raw_value": "273327671354",
-        "bbox_ref": null
-      },
+      "state_registration": null,
       "address": {
-        "value": "Travessa Macedo, 836",
-        "raw_value": "Travessa Macedo, 836",
+        "value": "Conjunto Vasconcelos, 29",
+        "raw_value": "Conjunto Vasconcelos, 29",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "Coronel Xavier Chaves",
-        "raw_value": "Coronel Xavier Chaves",
+        "value": "Itaubal",
+        "raw_value": "Itaubal",
         "bbox_ref": null
       },
       "vehicle_plate": {
-        "value": "YRY8A93",
-        "raw_value": "YRY8A93",
+        "value": "YRA1W53",
+        "raw_value": "YRA1W53",
         "bbox_ref": null
       },
       "volumes": {
@@ -1366,40 +1376,40 @@
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "108.180",
-          "raw_value": "108.180",
+          "value": "5.828",
+          "raw_value": "5.828",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "105.559",
-          "raw_value": "105.559",
+          "value": "5.192",
+          "raw_value": "5.192",
           "bbox_ref": null
         }
       }
     },
     "billing": {
       "invoice_number": {
-        "value": "120384",
-        "raw_value": "120384",
+        "value": "691834",
+        "raw_value": "691834",
         "bbox_ref": null
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2024-07-02",
-          "value": "17719.87",
+          "due_date": "2023-08-31",
+          "value": "4415.88",
           "bbox_ref": null
         },
         {
           "number": "002",
-          "due_date": "2024-07-16",
-          "value": "17719.87",
+          "due_date": "2023-09-14",
+          "value": "4415.88",
           "bbox_ref": null
         },
         {
           "number": "003",
-          "due_date": "2024-07-30",
-          "value": "17719.87",
+          "due_date": "2023-09-28",
+          "value": "4415.88",
           "bbox_ref": null
         }
       ]
@@ -1408,18 +1418,18 @@
       {
         "index": 1,
         "code": {
-          "value": "3963858",
-          "raw_value": "3963858",
+          "value": "9165912",
+          "raw_value": "9165912",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de consultoria mensal",
-          "raw_value": "Serviço de consultoria mensal",
+          "value": "COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIVO",
+          "raw_value": "COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIVO",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "99994974",
-          "raw_value": "99994974",
+          "value": "84144010",
+          "raw_value": "84144010",
           "bbox_ref": null
         },
         "cfop": {
@@ -1428,8 +1438,8 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0300",
-          "raw_value": "0300",
+          "value": "0101",
+          "raw_value": "0101",
           "bbox_ref": null
         },
         "unit": {
@@ -1438,18 +1448,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "87.0000",
-          "raw_value": 87.0,
+          "value": "3.0000",
+          "raw_value": 3.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "611.0300000000",
-          "raw_value": 611.03,
+          "value": "4415.8800000000",
+          "raw_value": 4415.88,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "53159.61",
-          "raw_value": 53159.61,
+          "value": "13247.64",
+          "raw_value": 13247.64,
           "bbox_ref": null
         },
         "icms_value": {
@@ -1462,6 +1472,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": "7898039469980",
         "additional_info": null
       }
     ]

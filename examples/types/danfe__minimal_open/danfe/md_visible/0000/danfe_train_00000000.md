@@ -1,102 +1,102 @@
-# Serviços de Brito LTDA
-
-![]()
-
-Morro Thomas Santos, 330 Bloco B Liberdade Piçarra - PA 57568-825 Fone: (21) 96827-8027
-
-## DANFE
-
-DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA
-
-0-ENTRADA 1-SAÍDA1
-
-Nº 000.306.446
-
-SÉRIE 3
-
-FOLHA 1/1
-
-![]()
-
-- **CHAVE DE ACESSO:** 0023 0150 3156 7739 7057 5500 3000 3064 4615 2159 1490
-
-Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz autorizadora
-
-- **NATUREZA DA OPERAÇÃO:** Venda de produção do estabelecimento
-- **PROTOCOLO DE AUTORIZAÇÃO DE USO:**
-- **INSCRIÇÃO ESTADUAL:** 842260390262
-- **INSCRIÇÃO ESTADUAL DO SUBST. TRIB:**
-- **CNPJ / CPF:** 50.315.677/3970-57
-
-## Destinatário / Remetente
-
-- **NOME / RAZÃO SOCIAL:** Atacado de Porto LTDA
-- **CNPJ / CPF:** 8L.835.OHQ/0001-48
-- **DATA DA EMISSÃO:** 21/01/2023
-- **ENDEREÇO:** Conjunto de Montenegro, 1262
-- **BAIRRO / DISTRITO:** Vila São Gabriel
-- **CEP:** 62263-858
-- **DATA DA ENTRADA / SAÍDA:** 21/01/2023
-- **MUNICÍPIO:** Cumaru do Norte
-- **FONE / FAX:** (11) 92927-9975
-- **UF:** PA
-- **INSCRIÇÃO ESTADUAL:** 945011357320
-- **HORA DE ENTRADA / SAÍDA:** 21:15:07
-
-## Cálculo do imposto
-
-- **BASE DE CÁLCULO DO ICMS:** 46.663,42
-- **VALOR DO ICMS:** 8.866,05
-- **BASE DE CÁLCULO DO ICMS ST:** 0,00
-- **VALOR DO ICMS ST:** 0,00
-- **VALOR APROX. TRIBUTOS:** 21.256,78
-- **VALOR TOTAL DOS PRODUTOS:** 87.285,16
-- **VALOR DO FRETE:** 0,00
-- **VALOR DO SEGURO:** 0,00
-- **DESCONTO:** 0,00
-- **OUTRAS DESPESAS ACESSÓRIAS:** 0,00
-- **VALOR DO IPI:** 0,00
-- **VALOR TOTAL DA NOTA:** 87.285,16
-
-## Transportador / Volumes transportados
-
-- **NOME / RAZÃO SOCIAL:** Thiago Barbosa
-- **FRETE POR CONTA:** 0 - Remetente
-- **CÓDIGO ANTT:**
-- **PLACA DO VEÍCULO:**
-- **UF:**
-- **CNPJ / CPF:** 587.649.116-01
-- **ENDEREÇO:** Estação Lopes, 1893
-- **MUNICÍPIO:** Martinópole
-- **UF:** CE
-- **INSCRIÇÃO ESTADUAL:**
-- **QUANTIDADE:** 219
-- **ESPÉCIE:** CAIXA
-- **MARCA:**
-- **NUMERAÇÃO:** 569
-- **PESO BRUTO:** 16,262
-- **PESO LÍQUIDO:** 14,781
-
-## Dados do produto / serviço
-
-| CÓDIGO | DESCRIÇÃO DOS PRODUTOS / SERVIÇOS | NCM/SH | CST | CFOP | UN. | QTD. | V.UNIT. | V.TOTAL | BC.ICMS | V.ICMS | V.IPI | %ICMS | %IPI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4499647 | Notebook SSD 512GB Lote: 4012920 Qtd: 8,43 Fab: 13/10/2022 Val: 12/10/2025 Cor: Azul. Embalagem com 4 unidades. | 84710727 | 060 | 5102 | KG | 9,00 | 2.191,50 | 19.723,50 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| SKU51102 | Serviço de consultoria mensal | 99996870 | 000 | 5102 | LT | 44,47 | 1.049,34 | 46.663,42 | 46.663,42 | 8.866,05 | 0,00 | 19,00 | 0,00 |
-| 2871385 | Cadeira Escritório Lote de produção 455667. | 94017656 | 040 | 5102 | CX | 33,00 | 633,28 | 20.898,24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-
-## Dados adicionais
-
-- **INFORMAÇÕES COMPLEMENTARES:** Pedido de compra nº 913014. Não gera direito a crédito fiscal de IPI. Mercadoria entregue conforme pedido 928117. Vendedor: Srta. Maria Cecília Sá. Prazo para reclamação de avarias: 7 dias após o recebimento. Pedido de compra nº 259891. Vendedor: Sabrina Monteiro. Referente ao contrato 917341. Mercadoria entregue conforme pedido 262889. Prazo para reclamação de avarias: 7 dias após o recebimento. Mercadoria entregue conforme pedido 237340. Pedido de compra nº 6571. Valor aproximado dos tributos conforme Lei 12.741/2012. Referente ao contrato 745248. Documento emitido por: Caleb Gomes
-- **RESERVADO AO FISCO:**
-
-RECEBEMOS DE Serviços de Brito LTDA OS PRODUTOS/SERVIÇOS CONSTANTES DA NOTA FISCAL INDICADA ABAIXO. EMISSÃO: 21/01/2023 VALOR TOTAL: 87.285,16 DESTINATARIO: Atacado de Porto LTDA - Conjunto de Montenegro, 1262, Vila São Gabriel, Cumaru do Norte - PA, CNPJ: 8L.835.OHQ/0001-48
+RECEBEMOS DE Serviços de Brito ME OS PRODUTOS/SERVIÇOS CONSTANTES DA NOTA FISCAL INDICADA ABAIXO. EMISSÃO: 21/08/2024 VALOR TOTAL: 69.631,32 DESTINATARIO: Comércio de Porto EPP - Conjunto de Montenegro, 958, Vila São Gabriel, Santa Filomena - PI, CNPJ: 25.201.646/0563-87
 
 - **DATA DE RECEBIMENTO:**
 - **IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR:**
 
 NF-e
 
-Nº000.306.446
+Nº000.455.742
 
-SÉRIE 3
+SÉRIE 2
+
+# Serviços de Brito ME
+
+![]()
+
+Morro Thomas Santos, 1407 Liberdade Nossa Senhora das Graças - PR 22111-563 Fone: (21) 3706-8027
+
+## DANFE
+
+DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA
+
+0-ENTRADA 1-SAÍDA 1
+
+Nº 000.455.742
+
+SÉRIE 2
+
+FOLHA 1/1
+
+![]()
+
+- **CHAVE DE ACESSO:** 0024 08NL 0D4N QV00 0160 5500 2000 4557 4214 6548 5809
+
+Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz autorizadora
+
+- **NATUREZA DA OPERAÇÃO:** Venda de mercadoria
+- **PROTOCOLO DE AUTORIZAÇÃO DE USO:** 100248793931800 - 21/08/2024 16:55:23
+- **INSCRIÇÃO ESTADUAL:** 115132020857
+- **INSCRIÇÃO ESTADUAL DO SUBST. TRIB:**
+- **CNPJ / CPF:** NL.0D4.NQV/0001-60
+
+## Destinatário / Remetente
+
+- **NOME / RAZÃO SOCIAL:** Comércio de Porto EPP
+- **CNPJ / CPF:** 25.201.646/0563-87
+- **DATA DA EMISSÃO:** 21/08/2024
+- **ENDEREÇO:** Conjunto de Montenegro, 958 - Sala 12
+- **BAIRRO / DISTRITO:** Vila São Gabriel
+- **CEP:** 72223-737
+- **DATA DA ENTRADA / SAÍDA:** 21/08/2024
+- **MUNICÍPIO:** Santa Filomena
+- **FONE / FAX:** (47) 98966-1955
+- **UF:** PI
+- **INSCRIÇÃO ESTADUAL:** 675776239213
+- **HORA DE ENTRADA / SAÍDA:** 16:55:18
+
+## Cálculo do imposto
+
+- **BASE DE CÁLCULO DO ICMS:** 42.124,40
+- **VALOR DO ICMS:** 2.948,71
+- **BASE DE CÁLCULO DO ICMS ST:** 0,00
+- **VALOR DO ICMS ST:** 0,00
+- **VALOR APROX. TRIBUTOS:** 7.617,49
+- **VALOR TOTAL DOS PRODUTOS:** 69.631,32
+- **VALOR DO FRETE:** 0,00
+- **VALOR DO SEGURO:** 0,00
+- **DESCONTO:** 0,00
+- **OUTRAS DESPESAS ACESSÓRIAS:** 0,00
+- **VALOR DO IPI:** 0,00
+- **VALOR TOTAL DA NOTA:** 69.631,32
+
+## Transportador / Volumes transportados
+
+- **NOME / RAZÃO SOCIAL:** Transportes Rios LTDA
+- **FRETE POR CONTA:** 0 - Remetente
+- **CÓDIGO ANTT:**
+- **PLACA DO VEÍCULO:**
+- **UF:**
+- **CNPJ / CPF:** 11.612.648/6618-94
+- **ENDEREÇO:** Área Pereira, 169
+- **MUNICÍPIO:** Tomé-Açu
+- **UF:** PA
+- **INSCRIÇÃO ESTADUAL:** 296957246289
+- **QUANTIDADE:** 233
+- **ESPÉCIE:** FARDO
+- **MARCA:**
+- **NUMERAÇÃO:** 4812
+- **PESO BRUTO:** 1.984,586
+- **PESO LÍQUIDO:** 1.898,110
+
+## Dados do produto / serviço
+
+| CÓDIGO | DESCRIÇÃO DOS PRODUTOS / SERVIÇOS | NCM/SH | CST | CFOP | UN. | QTD. | V.UNIT. | V.TOTAL | BC.ICMS | V.ICMS | V.IPI | %ICMS | %IPI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2173378 | RESINAS UREICAS - ITAVIA | 39091000 | 000 | 6102 | KG | 513,2922 | 32,8100 | 16.841,12 | 16.841,12 | 1.178,88 | 0,00 | 7,00 | 0,00 |
+| SKU73781 | Cervejas de malte Marplas | 22030000 | 000 | 6102 | FD | 732,0000 | 34,5400 | 25.283,28 | 25.283,28 | 1.769,83 | 0,00 | 7,00 | 0,00 |
+| 4260058 | PORTAS E JANELAS, E SEUS CAIXILHOS, ALIZARES E SOLEIRAS | 73083000 | 060 | 6404 | UN | 7,0000 | 3.929,5600 | 27.506,92 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+
+## Dados adicionais
+
+- **INFORMAÇÕES COMPLEMENTARES:** Mercadoria entregue conforme pedido 948641. Valor aproximado dos tributos conforme Lei 12.741/2012. Mercadoria entregue conforme pedido 237340. Prazo para reclamação de avarias: 7 dias após o recebimento. Pedido de compra nº 732526. Referente ao contrato 344472.
+- **RESERVADO AO FISCO:**

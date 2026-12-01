@@ -1,9 +1,9 @@
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe>
-    <infNFe versao="4.00" Id="NFe002304O1Q955HDFYMY85550010007419611736102107">
+    <infNFe versao="4.00" Id="NFe002304O1Q955HDFYMY85550010007419611287960454">
         <ide>
             <cUF>29</cUF>
             <cNF>97395009</cNF>
-            <natOp>Venda</natOp>
+            <natOp>Venda de mercadorias</natOp>
             <mod>55</mod>
             <serie>1</serie>
             <nNF>741961</nNF>
@@ -14,10 +14,10 @@
             <cMunFG>2909703</cMunFG>
             <tpImp>1</tpImp>
             <tpEmis>1</tpEmis>
-            <cDV>7</cDV>
+            <cDV>4</cDV>
             <tpAmb>2</tpAmb>
             <finNFe>1</finNFe>
-            <indFinal>0</indFinal>
+            <indFinal>1</indFinal>
             <indPres>0</indPres>
             <procEmi>0</procEmi>
             <verProc>SYNTH-GEN 1.0</verProc>
@@ -64,67 +64,67 @@
         </dest>
         <det nItem="1">
             <prod>
-                <cProd>CIM-911</cProd>
+                <cProd>PAI-201</cProd>
                 <cEAN>SEM GTIN</cEAN>
-                <xProd>Cimento 25kg</xProd>
-                <NCM>25236310</NCM>
+                <xProd>PAINÇO P/ SEMEADURA - VERSAN</xProd>
+                <NCM>10082190</NCM>
                 <CFOP>5102</CFOP>
-                <uCom>M</uCom>
-                <qCom>75.0000</qCom>
-                <vUnCom>1764.5100000000</vUnCom>
-                <vProd>132338.25</vProd>
+                <uCom>SC</uCom>
+                <qCom>5.0000</qCom>
+                <vUnCom>245.4500000000</vUnCom>
+                <vProd>1227.25</vProd>
                 <cEANTrib>SEM GTIN</cEANTrib>
-                <uTrib>M</uTrib>
-                <qTrib>75.0000</qTrib>
-                <vUnTrib>1764.5100000000</vUnTrib>
+                <uTrib>SC</uTrib>
+                <qTrib>5.0000</qTrib>
+                <vUnTrib>245.4500000000</vUnTrib>
                 <indTot>1</indTot>
             </prod>
             <imposto>
-                <vTotTrib>22538.68</vTotTrib>
-            <ICMS><ICMSSN102><orig>0</orig><CSOSN>400</CSOSN></ICMSSN102></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
+                <vTotTrib>156.47</vTotTrib>
+            <ICMS><ICMSSN101><orig>0</orig><CSOSN>101</CSOSN><pCredSN>1.2500</pCredSN><vCredICMSSN>15.34</vCredICMSSN></ICMSSN101></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
             </det>
         <det nItem="2">
             <prod>
-                <cProd>5376405</cProd>
-                <cEAN>SEM GTIN</cEAN>
-                <xProd>Cimento 50kg</xProd>
-                <NCM>25236315</NCM>
+                <cProd>7394032</cProd>
+                <cEAN>7906190244039</cEAN>
+                <xProd>Colas</xProd>
+                <NCM>35052000</NCM>
                 <CFOP>5102</CFOP>
-                <uCom>M</uCom>
-                <qCom>81.0000</qCom>
-                <vUnCom>2551.6400000000</vUnCom>
-                <vProd>206682.84</vProd>
-                <cEANTrib>SEM GTIN</cEANTrib>
-                <uTrib>M</uTrib>
-                <qTrib>81.0000</qTrib>
-                <vUnTrib>2551.6400000000</vUnTrib>
+                <uCom>UN</uCom>
+                <qCom>36.0000</qCom>
+                <vUnCom>20.8500000000</vUnCom>
+                <vProd>750.60</vProd>
+                <cEANTrib>7906190244039</cEANTrib>
+                <uTrib>UN</uTrib>
+                <qTrib>36.0000</qTrib>
+                <vUnTrib>20.8500000000</vUnTrib>
                 <indTot>1</indTot>
             </prod>
             <imposto>
-                <vTotTrib>57077.59</vTotTrib>
-            <ICMS><ICMSSN102><orig>0</orig><CSOSN>103</CSOSN></ICMSSN102></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
-            <infAdProd>Cor: Cinza. Embalagem com 11 unidades.</infAdProd>
+                <vTotTrib>95.70</vTotTrib>
+            <ICMS><ICMSSN102><orig>0</orig><CSOSN>102</CSOSN></ICMSSN102></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
+            <infAdProd>Pedido 366704 item 21.</infAdProd>
         </det>
         <det nItem="3">
             <prod>
-                <cProd>4788246</cProd>
+                <cProd>LIS-650</cProd>
                 <cEAN>SEM GTIN</cEAN>
-                <xProd>Notebook 8GB RAM</xProd>
-                <NCM>84710446</NCM>
+                <xProd>LISINA E SEUS ESTERES - MARFAR</xProd>
+                <NCM>29224190</NCM>
                 <CFOP>5102</CFOP>
-                <uCom>M</uCom>
-                <qCom>32.0000</qCom>
-                <vUnCom>1553.1900000000</vUnCom>
-                <vProd>49702.08</vProd>
+                <uCom>KG</uCom>
+                <qCom>444.3412</qCom>
+                <vUnCom>102.9200000000</vUnCom>
+                <vProd>45731.60</vProd>
                 <cEANTrib>SEM GTIN</cEANTrib>
-                <uTrib>M</uTrib>
-                <qTrib>32.0000</qTrib>
-                <vUnTrib>1553.1900000000</vUnTrib>
+                <uTrib>KG</uTrib>
+                <qTrib>444.3412</qTrib>
+                <vUnTrib>102.9200000000</vUnTrib>
                 <indTot>1</indTot>
             </prod>
             <imposto>
-                <vTotTrib>7131.12</vTotTrib>
-            <ICMS><ICMSSN102><orig>0</orig><CSOSN>300</CSOSN></ICMSSN102></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
+                <vTotTrib>5830.78</vTotTrib>
+            <ICMS><ICMSSN101><orig>0</orig><CSOSN>101</CSOSN><pCredSN>3.9500</pCredSN><vCredICMSSN>1806.40</vCredICMSSN></ICMSSN101></ICMS><PIS><PISOutr><CST>99</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>99</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS></imposto>
             </det>
         <total>
             <ICMSTot>
@@ -136,7 +136,7 @@
                 <vST>0.00</vST>
                 <vFCPST>0.00</vFCPST>
                 <vFCPSTRet>0.00</vFCPSTRet>
-                <vProd>388723.17</vProd>
+                <vProd>47709.45</vProd>
                 <vFrete>0.00</vFrete>
                 <vSeg>0.00</vSeg>
                 <vDesc>0.00</vDesc>
@@ -146,8 +146,8 @@
                 <vPIS>0.00</vPIS>
                 <vCOFINS>0.00</vCOFINS>
                 <vOutro>0.00</vOutro>
-                <vNF>388723.17</vNF>
-                <vTotTrib>86747.39</vTotTrib>
+                <vNF>47709.45</vNF>
+                <vTotTrib>6082.95</vTotTrib>
             </ICMSTot>
             </total>
         <transp>
@@ -157,11 +157,12 @@
             <detPag>
                 <indPag>0</indPag>
                 <tPag>99</tPag>
-                <vPag>388723.17</vPag>
+                <vPag>47709.45</vPag>
             </detPag>
         </pag>
         <infAdic>
-            <infCpl>Documento emitido por ME ou EPP optante pelo Simples Nacional.</infCpl>
+            <infAdFisco>Documento emitido por: Caio da Mata</infAdFisco>
+            <infCpl>Não gera direito a crédito fiscal de IPI. Prazo para reclamação de avarias: 7 dias após o recebimento. Mercadoria entregue conforme pedido 134130. Prazo para reclamação de avarias: 7 dias após o recebimento. Vendedor: Asafe Gomes. Valor aproximado dos tributos conforme Lei 12.741/2012.</infCpl>
         </infAdic>
     </infNFe>
-</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>002304O1Q955HDFYMY85550010007419611736102107</chNFe><dhRecbto>2023-04-02T03:15:34-03:00</dhRecbto><nProt>100234766000146</nProt><digVal>08xXMOY7aQ/AiMuKWSzSQLSF+Qg=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
+</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>002304O1Q955HDFYMY85550010007419611287960454</chNFe><dhRecbto>2023-04-02T03:08:35-03:00</dhRecbto><nProt>100236459057810</nProt><digVal>SQLSF+QgIYTqhIVj79umMi/fsHL=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>

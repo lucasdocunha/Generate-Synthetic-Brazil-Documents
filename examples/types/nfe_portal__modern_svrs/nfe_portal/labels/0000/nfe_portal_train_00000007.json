@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000007",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000007.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000007.pdf",
@@ -113,7 +113,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2"
+      "text": "00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6"
     },
     {
       "element_id": "e00006",
@@ -174,7 +174,8 @@
     {
       "element_id": "e00010",
       "field_ids": [
-        "ident_numero"
+        "ident_numero",
+        "fatura_numero"
       ],
       "role": "content",
       "page": 1,
@@ -185,7 +186,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "448878"
+      "text": "893658"
     },
     {
       "element_id": "e00011",
@@ -213,7 +214,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/08/2023 06:33:53-03:00"
+      "text": "06/01/2023 10:08:09-03:00"
     },
     {
       "element_id": "e00013",
@@ -281,11 +282,11 @@
       "bbox": {
         "x": 39.0,
         "y": 75.087,
-        "w": 4.119,
+        "w": 1.373,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "101"
+      "text": "1"
     },
     {
       "element_id": "e00018",
@@ -313,7 +314,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "448878"
+      "text": "893658"
     },
     {
       "element_id": "e00020",
@@ -341,7 +342,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/08/2023 06:33:53-03:00"
+      "text": "06/01/2023 10:08:09-03:00"
     },
     {
       "element_id": "e00022",
@@ -371,7 +372,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/08/2023"
+      "text": "06/01/2023"
     },
     {
       "element_id": "e00024",
@@ -397,11 +398,11 @@
       "bbox": {
         "x": 170.998,
         "y": 75.087,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "148.464,53"
+      "text": "28.168,12"
     },
     {
       "element_id": "e00026",
@@ -524,7 +525,8 @@
     {
       "element_id": "e00034",
       "field_ids": [
-        "emit_endereco_uf"
+        "emit_endereco_uf",
+        "dest_endereco_uf"
       ],
       "role": "content",
       "page": 1,
@@ -579,7 +581,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "399.657.742-70"
+      "text": "996.577.429-38"
     },
     {
       "element_id": "e00038",
@@ -641,19 +643,17 @@
     },
     {
       "element_id": "e00042",
-      "field_ids": [
-        "dest_endereco_uf"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 178.999,
         "y": 118.087,
-        "w": 3.43,
+        "w": 3.294,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "BA"
     },
     {
       "element_id": "e00043",
@@ -889,11 +889,11 @@
       "bbox": {
         "x": 14.002,
         "y": 156.586,
-        "w": 7.139,
+        "w": 48.038,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Venda"
+      "text": "Venda de mercadoria adquirida de terceiros"
     },
     {
       "element_id": "e00060",
@@ -973,11 +973,11 @@
       "bbox": {
         "x": 157.0,
         "y": 156.586,
-        "w": 31.155,
+        "w": 32.528,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "IvxSu6J8z/emhjaO1j2H6uz7"
+      "text": "z/emhjaO1j2H6uz7b3CXKS9t"
     },
     {
       "element_id": "e00066",
@@ -1049,7 +1049,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "100236733351421"
+      "text": "100234620010026"
     },
     {
       "element_id": "e00071",
@@ -1077,7 +1077,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/08/2023 às 06:39:46-03:00"
+      "text": "06/01/2023 às 10:15:56-03:00"
     },
     {
       "element_id": "e00073",
@@ -1451,7 +1451,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "399.657.742-70"
+      "text": "996.577.429-38"
     },
     {
       "element_id": "e00099",
@@ -1481,7 +1481,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Loteamento de Gonçalves, 1403"
+      "text": "Loteamento de Gonçalves, 1340"
     },
     {
       "element_id": "e00101",
@@ -1541,7 +1541,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "86722-734"
+      "text": "45602-681"
     },
     {
       "element_id": "e00105",
@@ -1567,11 +1567,11 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 31.431,
+        "w": 26.761,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4312674 - Nicolau Vergueiro"
+      "text": "2910909 - Firmino Alves"
     },
     {
       "element_id": "e00107",
@@ -1597,11 +1597,11 @@
       "bbox": {
         "x": 14.002,
         "y": 48.085,
-        "w": 16.884,
+        "w": 18.257,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(61) 4727-1509"
+      "text": "(31) 97013-9302"
     },
     {
       "element_id": "e00109",
@@ -1625,11 +1625,11 @@
       "bbox": {
         "x": 105.999,
         "y": 48.085,
-        "w": 3.43,
+        "w": 3.294,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "BA"
     },
     {
       "element_id": "e00111",
@@ -1669,11 +1669,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 10.019,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SER-943"
+      "text": "6122302"
     },
     {
       "element_id": "e00114",
@@ -1692,19 +1692,18 @@
     {
       "element_id": "e00115",
       "field_ids": [
-        "item_1_descricao",
-        "item_3_descricao"
+        "item_1_descricao"
       ],
       "role": "content",
       "page": 2,
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 32.115,
+        "w": 60.111,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de consultoria avulso"
+      "text": "Sal sódico do poli(ácido acrilamídico), solúvel em água"
     },
     {
       "element_id": "e00116",
@@ -1734,7 +1733,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "99999350"
+      "text": "39069052"
     },
     {
       "element_id": "e00118",
@@ -1766,7 +1765,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6102"
+      "text": "5102"
     },
     {
       "element_id": "e00120",
@@ -1790,11 +1789,11 @@
       "bbox": {
         "x": 140.0,
         "y": 69.587,
-        "w": 3.566,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "UN"
+      "text": "KG"
     },
     {
       "element_id": "e00122",
@@ -1820,11 +1819,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "18,0000"
+      "text": "2.550,9119"
     },
     {
       "element_id": "e00124",
@@ -1854,7 +1853,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "31.419,72"
+      "text": "23.672,46"
     },
     {
       "element_id": "e00126",
@@ -1880,11 +1879,11 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 12.357,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.745,5400"
+      "text": "9,2800"
     },
     {
       "element_id": "e00128",
@@ -1936,11 +1935,11 @@
       "bbox": {
         "x": 103.999,
         "y": 78.086,
-        "w": 3.566,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "UN"
+      "text": "KG"
     },
     {
       "element_id": "e00132",
@@ -1964,11 +1963,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "18,0000"
+      "text": "2.550,9119"
     },
     {
       "element_id": "e00134",
@@ -1998,7 +1997,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6122302"
+      "text": "4422149"
     },
     {
       "element_id": "e00136",
@@ -2024,11 +2023,11 @@
       "bbox": {
         "x": 36.001,
         "y": 86.588,
-        "w": 17.699,
+        "w": 52.967,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Camiseta Dry-fit"
+      "text": "SERVIÇOS DE MESA, ARTIGOS DE COZINHA"
     },
     {
       "element_id": "e00138",
@@ -2058,7 +2057,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "61094284"
+      "text": "69119000"
     },
     {
       "element_id": "e00140",
@@ -2086,7 +2085,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6102"
+      "text": "5102"
     },
     {
       "element_id": "e00142",
@@ -2110,11 +2109,11 @@
       "bbox": {
         "x": 140.0,
         "y": 86.588,
-        "w": 3.292,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "DZ"
+      "text": "UN"
     },
     {
       "element_id": "e00144",
@@ -2144,7 +2143,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "21,0000"
+      "text": "11,0000"
     },
     {
       "element_id": "e00146",
@@ -2170,11 +2169,11 @@
       "bbox": {
         "x": 176.001,
         "y": 86.588,
-        "w": 10.984,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "19.348,77"
+      "text": "496,87"
     },
     {
       "element_id": "e00148",
@@ -2200,11 +2199,11 @@
       "bbox": {
         "x": 14.002,
         "y": 95.086,
-        "w": 10.298,
+        "w": 8.925,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "921,3700"
+      "text": "45,1700"
     },
     {
       "element_id": "e00150",
@@ -2256,11 +2255,11 @@
       "bbox": {
         "x": 103.999,
         "y": 95.086,
-        "w": 3.292,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "DZ"
+      "text": "UN"
     },
     {
       "element_id": "e00154",
@@ -2288,7 +2287,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "21,0000"
+      "text": "11,0000"
     },
     {
       "element_id": "e00156",
@@ -2314,11 +2313,11 @@
       "bbox": {
         "x": 14.002,
         "y": 103.588,
-        "w": 9.611,
+        "w": 11.942,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3186308"
+      "text": "SKU35687"
     },
     {
       "element_id": "e00158",
@@ -2336,17 +2335,19 @@
     },
     {
       "element_id": "e00159",
-      "field_ids": [],
-      "role": "unlabeled",
+      "field_ids": [
+        "item_3_descricao"
+      ],
+      "role": "content",
       "page": 2,
       "bbox": {
         "x": 36.001,
         "y": 103.588,
-        "w": 32.115,
+        "w": 62.581,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de consultoria avulso"
+      "text": "PELES COM PELO INTEIRAS DE VISONS - REF 48507"
     },
     {
       "element_id": "e00160",
@@ -2376,7 +2377,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "99993947"
+      "text": "43021100"
     },
     {
       "element_id": "e00162",
@@ -2404,7 +2405,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6102"
+      "text": "5102"
     },
     {
       "element_id": "e00164",
@@ -2428,11 +2429,11 @@
       "bbox": {
         "x": 140.0,
         "y": 103.588,
-        "w": 3.292,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "DZ"
+      "text": "UN"
     },
     {
       "element_id": "e00166",
@@ -2458,11 +2459,11 @@
       "bbox": {
         "x": 154.002,
         "y": 103.588,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53,0000"
+      "text": "1,0000"
     },
     {
       "element_id": "e00168",
@@ -2488,11 +2489,11 @@
       "bbox": {
         "x": 176.001,
         "y": 103.588,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "92.231,66"
+      "text": "3.515,87"
     },
     {
       "element_id": "e00170",
@@ -2522,7 +2523,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.740,2200"
+      "text": "3.515,8700"
     },
     {
       "element_id": "e00172",
@@ -2574,11 +2575,11 @@
       "bbox": {
         "x": 103.999,
         "y": 112.086,
-        "w": 3.292,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "DZ"
+      "text": "UN"
     },
     {
       "element_id": "e00176",
@@ -2602,11 +2603,11 @@
       "bbox": {
         "x": 148.999,
         "y": 112.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "53,0000"
+      "text": "1,0000"
     },
     {
       "element_id": "e00178",
@@ -2758,11 +2759,11 @@
       "bbox": {
         "x": 14.002,
         "y": 142.087,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "143.000,15"
+      "text": "27.685,20"
     },
     {
       "element_id": "e00189",
@@ -2788,11 +2789,11 @@
       "bbox": {
         "x": 60.0,
         "y": 142.087,
-        "w": 9.611,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5.464,38"
+      "text": "482,92"
     },
     {
       "element_id": "e00191",
@@ -2900,11 +2901,11 @@
       "bbox": {
         "x": 60.0,
         "y": 150.585,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "148.464,53"
+      "text": "28.168,12"
     },
     {
       "element_id": "e00199",
@@ -2998,11 +2999,11 @@
       "bbox": {
         "x": 14.002,
         "y": 172.087,
-        "w": 79.879,
+        "w": 72.056,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Prazo para reclamação de avarias: 7 dias após o recebimento. Documen"
+      "text": "Não gera direito a crédito fiscal de IPI. Valor aproximado dos tribu"
     },
     {
       "element_id": "e00206",
@@ -3035,7 +3036,7 @@
         "field_id": null,
         "text": [
           "LIQUIDADO",
-          "DATA: 15/08/2023"
+          "DATA: 06/01/2023"
         ]
       },
       {
@@ -3061,22 +3062,22 @@
     ]
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n448878\nData de Emissão\n15/08/2023 06:33:53-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n448878\nData de Emissão\n15/08/2023 06:33:53-03:00\nData Saída/Entrada\n15/08/2023\nValor Total da Nota\n148.464,53\nEmitente\nCNPJ\n09.617.777/8068-13\nNome / Razão Social\nAtacado de Novais ME\nInscrição Estadual\n250960083042\nUF\nBA\nDestinatário\nCPF\n399.657.742-70\nNome / Razão Social\nMaria Sophia da Paz\nInscrição Estadual\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nIvxSu6J8z/emhjaO1j2H6uz7\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100236733351421\nData / Hora\n15/08/2023 às 06:39:46-03:00\nDados do Emitente\nNome / Razão Social\nAtacado de Novais ME\nNome Fantasia\nDistribuidora de Gomes LTDA\nCNPJ\n09.617.777/8068-13\nEndereço\nRecanto de Pereira, 1946\nBairro / Distrito\nUniversitário\nCEP\n52766-668\nMunicípio\n2901700 - Antônio Cardoso\nTelefone\n(19) 5585-4512\nUF\nBA\nInscrição Estadual\n250960083042\n\nDados do Destinatário / Remetente\nNome / Razão Social\nMaria Sophia da Paz\nCNPJ / CPF\n399.657.742-70\nEndereço\nLoteamento de Gonçalves, 1403\nBairro / Distrito\nVila Antena Montanhês\nCEP\n86722-734\nMunicípio\n4312674 - Nicolau Vergueiro\nTelefone\n(61) 4727-1509\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSER-943\nDescrição\nServiço de consultoria avulso\nNCM\n99999350\nCFOP\n6102\nUnid.\nUN\nQtd.\n18,0000\nValor(R$)\n31.419,72\nValor Unitário Comercial\n1.745,5400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n18,0000\nItem 2 - Cód.\n6122302\nDescrição\nCamiseta Dry-fit\nNCM\n61094284\nCFOP\n6102\nUnid.\nDZ\nQtd.\n21,0000\nValor(R$)\n19.348,77\nValor Unitário Comercial\n921,3700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nDZ\nQuantidade Tributável\n21,0000\nItem 3 - Cód.\n3186308\nDescrição\nServiço de consultoria avulso\nNCM\n99993947\nCFOP\n6102\nUnid.\nDZ\nQtd.\n53,0000\nValor(R$)\n92.231,66\nValor Unitário Comercial\n1.740,2200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nDZ\nQuantidade Tributável\n53,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n143.000,15\nValor do Frete\n5.464,38\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n148.464,53\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nPrazo para reclamação de avarias: 7 dias após o recebimento. Documen\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n893658\nData de Emissão\n06/01/2023 10:08:09-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n893658\nData de Emissão\n06/01/2023 10:08:09-03:00\nData Saída/Entrada\n06/01/2023\nValor Total da Nota\n28.168,12\nEmitente\nCNPJ\n09.617.777/8068-13\nNome / Razão Social\nAtacado de Novais ME\nInscrição Estadual\n250960083042\nUF\nBA\nDestinatário\nCPF\n996.577.429-38\nNome / Razão Social\nMaria Sophia da Paz\nInscrição Estadual\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadoria adquirida de terceiros\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nz/emhjaO1j2H6uz7b3CXKS9t\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100234620010026\nData / Hora\n06/01/2023 às 10:15:56-03:00\nDados do Emitente\nNome / Razão Social\nAtacado de Novais ME\nNome Fantasia\nDistribuidora de Gomes LTDA\nCNPJ\n09.617.777/8068-13\nEndereço\nRecanto de Pereira, 1946\nBairro / Distrito\nUniversitário\nCEP\n52766-668\nMunicípio\n2901700 - Antônio Cardoso\nTelefone\n(19) 5585-4512\nUF\nBA\nInscrição Estadual\n250960083042\n\nDados do Destinatário / Remetente\nNome / Razão Social\nMaria Sophia da Paz\nCNPJ / CPF\n996.577.429-38\nEndereço\nLoteamento de Gonçalves, 1340\nBairro / Distrito\nVila Antena Montanhês\nCEP\n45602-681\nMunicípio\n2910909 - Firmino Alves\nTelefone\n(31) 97013-9302\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\n6122302\nDescrição\nSal sódico do poli(ácido acrilamídico), solúvel em água\nNCM\n39069052\nCFOP\n5102\nUnid.\nKG\nQtd.\n2.550,9119\nValor(R$)\n23.672,46\nValor Unitário Comercial\n9,2800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n2.550,9119\nItem 2 - Cód.\n4422149\nDescrição\nSERVIÇOS DE MESA, ARTIGOS DE COZINHA\nNCM\n69119000\nCFOP\n5102\nUnid.\nUN\nQtd.\n11,0000\nValor(R$)\n496,87\nValor Unitário Comercial\n45,1700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n11,0000\nItem 3 - Cód.\nSKU35687\nDescrição\nPELES COM PELO INTEIRAS DE VISONS - REF 48507\nNCM\n43021100\nCFOP\n5102\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n3.515,87\nValor Unitário Comercial\n3.515,8700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n27.685,20\nValor do Frete\n482,92\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n28.168,12\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Valor aproximado dos tribu\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n448878\nData de Emissão\n15/08/2023 06:33:53-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n448878\nData de Emissão\n15/08/2023 06:33:53-03:00\nData Saída/Entrada\n15/08/2023\nValor Total da Nota\n148.464,53\nEmitente\nCNPJ\n09.617.777/8068-13\nNome / Razão Social\nAtacado de Novais ME\nInscrição Estadual\n250960083042\nUF\nBA\nDestinatário\nCPF\n399.657.742-70\nNome / Razão Social\nMaria Sophia da Paz\nInscrição Estadual\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nIvxSu6J8z/emhjaO1j2H6uz7\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100236733351421\nData / Hora\n15/08/2023 às 06:39:46-03:00\nDados do Emitente\nNome / Razão Social\nAtacado de Novais ME\nNome Fantasia\nDistribuidora de Gomes LTDA\nCNPJ\n09.617.777/8068-13\nEndereço\nRecanto de Pereira, 1946\nBairro / Distrito\nUniversitário\nCEP\n52766-668\nMunicípio\n2901700 - Antônio Cardoso\nTelefone\n(19) 5585-4512\nUF\nBA\nInscrição Estadual\n250960083042\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n893658\nData de Emissão\n06/01/2023 10:08:09-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n893658\nData de Emissão\n06/01/2023 10:08:09-03:00\nData Saída/Entrada\n06/01/2023\nValor Total da Nota\n28.168,12\nEmitente\nCNPJ\n09.617.777/8068-13\nNome / Razão Social\nAtacado de Novais ME\nInscrição Estadual\n250960083042\nUF\nBA\nDestinatário\nCPF\n996.577.429-38\nNome / Razão Social\nMaria Sophia da Paz\nInscrição Estadual\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadoria adquirida de terceiros\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nz/emhjaO1j2H6uz7b3CXKS9t\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100234620010026\nData / Hora\n06/01/2023 às 10:15:56-03:00\nDados do Emitente\nNome / Razão Social\nAtacado de Novais ME\nNome Fantasia\nDistribuidora de Gomes LTDA\nCNPJ\n09.617.777/8068-13\nEndereço\nRecanto de Pereira, 1946\nBairro / Distrito\nUniversitário\nCEP\n52766-668\nMunicípio\n2901700 - Antônio Cardoso\nTelefone\n(19) 5585-4512\nUF\nBA\nInscrição Estadual\n250960083042\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nMaria Sophia da Paz\nCNPJ / CPF\n399.657.742-70\nEndereço\nLoteamento de Gonçalves, 1403\nBairro / Distrito\nVila Antena Montanhês\nCEP\n86722-734\nMunicípio\n4312674 - Nicolau Vergueiro\nTelefone\n(61) 4727-1509\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSER-943\nDescrição\nServiço de consultoria avulso\nNCM\n99999350\nCFOP\n6102\nUnid.\nUN\nQtd.\n18,0000\nValor(R$)\n31.419,72\nValor Unitário Comercial\n1.745,5400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n18,0000\nItem 2 - Cód.\n6122302\nDescrição\nCamiseta Dry-fit\nNCM\n61094284\nCFOP\n6102\nUnid.\nDZ\nQtd.\n21,0000\nValor(R$)\n19.348,77\nValor Unitário Comercial\n921,3700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nDZ\nQuantidade Tributável\n21,0000\nItem 3 - Cód.\n3186308\nDescrição\nServiço de consultoria avulso\nNCM\n99993947\nCFOP\n6102\nUnid.\nDZ\nQtd.\n53,0000\nValor(R$)\n92.231,66\nValor Unitário Comercial\n1.740,2200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nDZ\nQuantidade Tributável\n53,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n143.000,15\nValor do Frete\n5.464,38\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n148.464,53\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nPrazo para reclamação de avarias: 7 dias após o recebimento. Documen\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nMaria Sophia da Paz\nCNPJ / CPF\n996.577.429-38\nEndereço\nLoteamento de Gonçalves, 1340\nBairro / Distrito\nVila Antena Montanhês\nCEP\n45602-681\nMunicípio\n2910909 - Firmino Alves\nTelefone\n(31) 97013-9302\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\n6122302\nDescrição\nSal sódico do poli(ácido acrilamídico), solúvel em água\nNCM\n39069052\nCFOP\n5102\nUnid.\nKG\nQtd.\n2.550,9119\nValor(R$)\n23.672,46\nValor Unitário Comercial\n9,2800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n2.550,9119\nItem 2 - Cód.\n4422149\nDescrição\nSERVIÇOS DE MESA, ARTIGOS DE COZINHA\nNCM\n69119000\nCFOP\n5102\nUnid.\nUN\nQtd.\n11,0000\nValor(R$)\n496,87\nValor Unitário Comercial\n45,1700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n11,0000\nItem 3 - Cód.\nSKU35687\nDescrição\nPELES COM PELO INTEIRAS DE VISONS - REF 48507\nNCM\n43021100\nCFOP\n5102\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n3.515,87\nValor Unitário Comercial\n3.515,8700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n27.685,20\nValor do Frete\n482,92\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n28.168,12\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Valor aproximado dos tribu\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 56,
-    "fields_matched_to_bbox": 47,
-    "match_rate": 0.839
+    "fields_total": 54,
+    "fields_matched_to_bbox": 48,
+    "match_rate": 0.889
   },
   "kie": {
     "issuer": {
@@ -3137,8 +3138,8 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "39965774270",
-        "raw_value": "39965774270",
+        "value": "99657742938",
+        "raw_value": "99657742938",
         "bbox_ref": "e00037"
       },
       "tax_id_type": "cpf",
@@ -3155,8 +3156,8 @@
           "bbox_ref": "e00100"
         },
         "number": {
-          "value": "1403",
-          "raw_value": "1403",
+          "value": "1340",
+          "raw_value": "1340",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -3165,18 +3166,18 @@
           "bbox_ref": "e00102"
         },
         "municipality": {
-          "value": "Nicolau Vergueiro",
-          "raw_value": "Nicolau Vergueiro",
+          "value": "Firmino Alves",
+          "raw_value": "Firmino Alves",
           "bbox_ref": "e00106"
         },
         "uf": {
-          "value": "RS",
-          "raw_value": "RS",
-          "bbox_ref": "e00042"
+          "value": "BA",
+          "raw_value": "BA",
+          "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "86722734",
-          "raw_value": "86722734",
+          "value": "45602681",
+          "raw_value": "45602681",
           "bbox_ref": "e00104"
         }
       }
@@ -3185,23 +3186,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "448878",
-        "raw_value": "448878",
+        "value": "893658",
+        "raw_value": "893658",
         "bbox_ref": "e00010"
       },
       "series": {
-        "value": "101",
-        "raw_value": "101",
+        "value": "1",
+        "raw_value": "1",
         "bbox_ref": "e00017"
       },
       "issue_date": {
-        "value": "2023-08-15T06:33:53-03:00",
-        "raw_value": "2023-08-15T06:33:53-03:00",
+        "value": "2023-01-06T10:08:09-03:00",
+        "raw_value": "2023-01-06T10:08:09-03:00",
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00230809617777806813551010004488781086786252",
-        "raw_value": "00230809617777806813551010004488781086786252",
+        "value": "00230109617777806813550010008936581464916586",
+        "raw_value": "00230109617777806813550010008936581464916586",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -3210,25 +3211,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadoria adquirida de terceiros",
+        "raw_value": "Venda de mercadoria adquirida de terceiros",
         "bbox_ref": "e00059"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100236733351421",
-        "raw_value": "100236733351421",
+        "value": "100234620010026",
+        "raw_value": "100234620010026",
         "bbox_ref": "e00070"
       }
     },
     "totals": {
       "total_value": {
-        "value": "148464.53",
-        "raw_value": 148464.53,
+        "value": "28168.12",
+        "raw_value": 28168.12,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "143000.15",
-        "raw_value": 143000.15,
+        "value": "27685.20",
+        "raw_value": 27685.2,
         "bbox_ref": "e00188"
       },
       "icms_base": {
@@ -3262,8 +3267,8 @@
         "bbox_ref": null
       },
       "freight": {
-        "value": "5464.38",
-        "raw_value": 5464.38,
+        "value": "482.92",
+        "raw_value": 482.92,
         "bbox_ref": "e00190"
       },
       "insurance": {
@@ -3277,8 +3282,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "44723.85",
-        "raw_value": 44723.85,
+        "value": "3768.89",
+        "raw_value": 3768.89,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -3295,33 +3310,21 @@
     "carrier": null,
     "billing": {
       "invoice_number": {
-        "value": "448878/4",
-        "raw_value": "448878/4",
-        "bbox_ref": null
+        "value": "893658",
+        "raw_value": "893658",
+        "bbox_ref": "e00010"
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2023-09-14",
-          "value": "37116.13",
+          "due_date": "2023-02-05",
+          "value": "14084.06",
           "bbox_ref": null
         },
         {
           "number": "002",
-          "due_date": "2023-10-12",
-          "value": "37116.13",
-          "bbox_ref": null
-        },
-        {
-          "number": "003",
-          "due_date": "2023-11-09",
-          "value": "37116.13",
-          "bbox_ref": null
-        },
-        {
-          "number": "004",
-          "due_date": "2023-12-07",
-          "value": "37116.14",
+          "due_date": "2023-02-20",
+          "value": "14084.06",
           "bbox_ref": null
         }
       ]
@@ -3330,48 +3333,48 @@
       {
         "index": 1,
         "code": {
-          "value": "SER-943",
-          "raw_value": "SER-943",
+          "value": "6122302",
+          "raw_value": "6122302",
           "bbox_ref": "e00113"
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
+          "value": "Sal sódico do poli(ácido acrilamídico), solúvel em água",
+          "raw_value": "Sal sódico do poli(ácido acrilamídico), solúvel em água",
           "bbox_ref": "e00115"
         },
         "ncm": {
-          "value": "99999350",
-          "raw_value": "99999350",
+          "value": "39069052",
+          "raw_value": "39069052",
           "bbox_ref": "e00117"
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "UN",
-          "raw_value": "UN",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "18.0000",
-          "raw_value": 18.0,
+          "value": "2550.9119",
+          "raw_value": 2550.9119,
           "bbox_ref": "e00123"
         },
         "unit_price": {
-          "value": "1745.5400000000",
-          "raw_value": 1745.54,
+          "value": "9.2800000000",
+          "raw_value": 9.28,
           "bbox_ref": "e00127"
         },
         "total_price": {
-          "value": "31419.72",
-          "raw_value": 31419.72,
+          "value": "23672.46",
+          "raw_value": 23672.46,
           "bbox_ref": "e00125"
         },
         "icms_value": {
@@ -3384,53 +3387,55 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "6122302",
-          "raw_value": "6122302",
+          "value": "4422149",
+          "raw_value": "4422149",
           "bbox_ref": "e00135"
         },
         "description": {
-          "value": "Camiseta Dry-fit",
-          "raw_value": "Camiseta Dry-fit",
+          "value": "SERVIÇOS DE MESA, ARTIGOS DE COZINHA",
+          "raw_value": "SERVIÇOS DE MESA, ARTIGOS DE COZINHA",
           "bbox_ref": "e00137"
         },
         "ncm": {
-          "value": "61094284",
-          "raw_value": "61094284",
+          "value": "69119000",
+          "raw_value": "69119000",
           "bbox_ref": "e00139"
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "0500",
-          "raw_value": "0500",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "DZ",
-          "raw_value": "DZ",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "21.0000",
-          "raw_value": 21.0,
+          "value": "11.0000",
+          "raw_value": 11.0,
           "bbox_ref": "e00145"
         },
         "unit_price": {
-          "value": "921.3700000000",
-          "raw_value": 921.37,
+          "value": "45.1700000000",
+          "raw_value": 45.17,
           "bbox_ref": "e00149"
         },
         "total_price": {
-          "value": "19348.77",
-          "raw_value": 19348.77,
+          "value": "496.87",
+          "raw_value": 496.87,
           "bbox_ref": "e00147"
         },
         "icms_value": {
@@ -3443,53 +3448,55 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": null,
+        "gtin": "7902587066352",
+        "additional_info": "Pedido 384643 item 6."
       },
       {
         "index": 3,
         "code": {
-          "value": "3186308",
-          "raw_value": "3186308",
+          "value": "SKU35687",
+          "raw_value": "SKU35687",
           "bbox_ref": "e00157"
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
-          "bbox_ref": "e00115"
+          "value": "PELES COM PELO INTEIRAS DE VISONS - REF 48507",
+          "raw_value": "PELES COM PELO INTEIRAS DE VISONS - REF 48507",
+          "bbox_ref": "e00159"
         },
         "ncm": {
-          "value": "99993947",
-          "raw_value": "99993947",
+          "value": "43021100",
+          "raw_value": "43021100",
           "bbox_ref": "e00161"
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "DZ",
-          "raw_value": "DZ",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "53.0000",
-          "raw_value": 53.0,
+          "value": "1.0000",
+          "raw_value": 1.0,
           "bbox_ref": "e00167"
         },
         "unit_price": {
-          "value": "1740.2200000000",
-          "raw_value": 1740.22,
+          "value": "3515.8700000000",
+          "raw_value": 3515.87,
           "bbox_ref": "e00171"
         },
         "total_price": {
-          "value": "92231.66",
-          "raw_value": 92231.66,
+          "value": "3515.87",
+          "raw_value": 3515.87,
           "bbox_ref": "e00169"
         },
         "icms_value": {
@@ -3502,7 +3509,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Item sujeito a substituição tributária."
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

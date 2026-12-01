@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000007",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000007.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000007.pdf",
@@ -43,7 +43,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/08/2023"
+      "text": "06/01/2023"
     },
     {
       "element_id": "e00001",
@@ -115,7 +115,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2"
+      "text": "00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6"
     },
     {
       "element_id": "e00006",
@@ -131,7 +131,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "448878"
+      "text": "893658"
     },
     {
       "element_id": "e00007",
@@ -269,11 +269,11 @@
       "bbox": {
         "x": 31.5,
         "y": 47.448,
-        "w": 4.413,
+        "w": 1.471,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "101"
+      "text": "1"
     },
     {
       "element_id": "e00017",
@@ -287,7 +287,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "448878"
+      "text": "893658"
     },
     {
       "element_id": "e00018",
@@ -301,7 +301,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/08/2023 06:33:53-03:00"
+      "text": "06/01/2023 10:08:09-03:00"
     },
     {
       "element_id": "e00019",
@@ -315,7 +315,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/08/2023 06:33:53-03:00"
+      "text": "06/01/2023 10:08:09-03:00"
     },
     {
       "element_id": "e00020",
@@ -327,11 +327,11 @@
       "bbox": {
         "x": 162.5,
         "y": 47.448,
-        "w": 13.24,
+        "w": 11.769,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "148.464,53"
+      "text": "28.168,12"
     },
     {
       "element_id": "e00021",
@@ -454,7 +454,8 @@
     {
       "element_id": "e00029",
       "field_ids": [
-        "emit_endereco_uf"
+        "emit_endereco_uf",
+        "dest_endereco_uf"
       ],
       "role": "content",
       "page": 1,
@@ -551,7 +552,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "399.657.742-70"
+      "text": "996.577.429-38"
     },
     {
       "element_id": "e00036",
@@ -571,19 +572,17 @@
     },
     {
       "element_id": "e00037",
-      "field_ids": [
-        "dest_endereco_uf"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 181.501,
         "y": 93.651,
-        "w": 3.675,
+        "w": 3.53,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "RS"
+      "text": "BA"
     },
     {
       "element_id": "e00038",
@@ -861,11 +860,11 @@
       "bbox": {
         "x": 13.501,
         "y": 137.949,
-        "w": 7.649,
+        "w": 51.469,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Venda"
+      "text": "Venda de mercadoria adquirida de terceiros"
     },
     {
       "element_id": "e00058",
@@ -903,11 +902,11 @@
       "bbox": {
         "x": 143.499,
         "y": 137.949,
-        "w": 39.778,
+        "w": 41.103,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "IvxSu6J8z/emhjaO1j2H6uz7b3C="
+      "text": "z/emhjaO1j2H6uz7b3CXKS9tY9q="
     },
     {
       "element_id": "e00061",
@@ -1007,7 +1006,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "100236733351421"
+      "text": "100234620010026"
     },
     {
       "element_id": "e00068",
@@ -1021,7 +1020,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/08/2023 às 06:39:46-03:00"
+      "text": "06/01/2023 às 10:15:56-03:00"
     },
     {
       "element_id": "e00069",
@@ -1035,7 +1034,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/08/2023 às 06:39:46-03:00"
+      "text": "06/01/2023 às 10:15:56-03:00"
     },
     {
       "element_id": "e00070",
@@ -1082,7 +1081,7 @@
         "field_id": null,
         "text": [
           "LIQUIDADO",
-          "DATA: 15/08/2023"
+          "DATA: 06/01/2023"
         ]
       },
       {
@@ -1108,11 +1107,11 @@
     ]
   },
   "ocr": {
-    "full_text": "15/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2\n448878\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n448878\n15/08/2023 06:33:53-03:00\n15/08/2023 06:33:53-03:00\n148.464,53\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n09.617.777/8068-13\nAtacado de Novais ME\n250960083042\nBA\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n399.657.742-70\nMaria Sophia da Paz\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nIvxSu6J8z/emhjaO1j2H6uz7b3C=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100236733351421\n15/08/2023 às 06:39:46-03:00\n15/08/2023 às 06:39:46-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "06/01/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6\n893658\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n893658\n06/01/2023 10:08:09-03:00\n06/01/2023 10:08:09-03:00\n28.168,12\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n09.617.777/8068-13\nAtacado de Novais ME\n250960083042\nBA\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n996.577.429-38\nMaria Sophia da Paz\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria adquirida de terceiros\n1 - Saída\n0 - À vista\nz/emhjaO1j2H6uz7b3CXKS9tY9q=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100234620010026\n06/01/2023 às 10:15:56-03:00\n06/01/2023 às 10:15:56-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "15/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2\n448878\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n101\n448878\n15/08/2023 06:33:53-03:00\n15/08/2023 06:33:53-03:00\n148.464,53\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n09.617.777/8068-13\nAtacado de Novais ME\n250960083042\nBA\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n399.657.742-70\nMaria Sophia da Paz\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nIvxSu6J8z/emhjaO1j2H6uz7b3C=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100236733351421\n15/08/2023 às 06:39:46-03:00\n15/08/2023 às 06:39:46-03:00\n"
+        "text": "06/01/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6\n893658\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n893658\n06/01/2023 10:08:09-03:00\n06/01/2023 10:08:09-03:00\n28.168,12\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n09.617.777/8068-13\nAtacado de Novais ME\n250960083042\nBA\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n996.577.429-38\nMaria Sophia da Paz\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria adquirida de terceiros\n1 - Saída\n0 - À vista\nz/emhjaO1j2H6uz7b3CXKS9tY9q=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100234620010026\n06/01/2023 às 10:15:56-03:00\n06/01/2023 às 10:15:56-03:00\n"
       },
       {
         "page_number": 2,
@@ -1184,8 +1183,8 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "39965774270",
-        "raw_value": "39965774270",
+        "value": "99657742938",
+        "raw_value": "99657742938",
         "bbox_ref": "e00035"
       },
       "tax_id_type": "cpf",
@@ -1202,8 +1201,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1403",
-          "raw_value": "1403",
+          "value": "1340",
+          "raw_value": "1340",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -1212,18 +1211,18 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Nicolau Vergueiro",
-          "raw_value": "Nicolau Vergueiro",
+          "value": "Firmino Alves",
+          "raw_value": "Firmino Alves",
           "bbox_ref": null
         },
         "uf": {
-          "value": "RS",
-          "raw_value": "RS",
-          "bbox_ref": "e00037"
+          "value": "BA",
+          "raw_value": "BA",
+          "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "86722734",
-          "raw_value": "86722734",
+          "value": "45602681",
+          "raw_value": "45602681",
           "bbox_ref": null
         }
       }
@@ -1232,23 +1231,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "448878",
-        "raw_value": "448878",
+        "value": "893658",
+        "raw_value": "893658",
         "bbox_ref": "e00006"
       },
       "series": {
-        "value": "101",
-        "raw_value": "101",
+        "value": "1",
+        "raw_value": "1",
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2023-08-15T06:33:53-03:00",
-        "raw_value": "2023-08-15T06:33:53-03:00",
+        "value": "2023-01-06T10:08:09-03:00",
+        "raw_value": "2023-01-06T10:08:09-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00230809617777806813551010004488781086786252",
-        "raw_value": "00230809617777806813551010004488781086786252",
+        "value": "00230109617777806813550010008936581464916586",
+        "raw_value": "00230109617777806813550010008936581464916586",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -1257,25 +1256,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadoria adquirida de terceiros",
+        "raw_value": "Venda de mercadoria adquirida de terceiros",
         "bbox_ref": "e00057"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100236733351421",
-        "raw_value": "100236733351421",
+        "value": "100234620010026",
+        "raw_value": "100234620010026",
         "bbox_ref": "e00067"
       }
     },
     "totals": {
       "total_value": {
-        "value": "148464.53",
-        "raw_value": 148464.53,
+        "value": "28168.12",
+        "raw_value": 28168.12,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "143000.15",
-        "raw_value": 143000.15,
+        "value": "27685.20",
+        "raw_value": 27685.2,
         "bbox_ref": null
       },
       "icms_base": {
@@ -1309,8 +1312,8 @@
         "bbox_ref": null
       },
       "freight": {
-        "value": "5464.38",
-        "raw_value": 5464.38,
+        "value": "482.92",
+        "raw_value": 482.92,
         "bbox_ref": null
       },
       "insurance": {
@@ -1324,8 +1327,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "44723.85",
-        "raw_value": 44723.85,
+        "value": "3768.89",
+        "raw_value": 3768.89,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -1342,33 +1355,21 @@
     "carrier": null,
     "billing": {
       "invoice_number": {
-        "value": "448878/4",
-        "raw_value": "448878/4",
+        "value": "893658",
+        "raw_value": "893658",
         "bbox_ref": null
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2023-09-14",
-          "value": "37116.13",
+          "due_date": "2023-02-05",
+          "value": "14084.06",
           "bbox_ref": null
         },
         {
           "number": "002",
-          "due_date": "2023-10-12",
-          "value": "37116.13",
-          "bbox_ref": null
-        },
-        {
-          "number": "003",
-          "due_date": "2023-11-09",
-          "value": "37116.13",
-          "bbox_ref": null
-        },
-        {
-          "number": "004",
-          "due_date": "2023-12-07",
-          "value": "37116.14",
+          "due_date": "2023-02-20",
+          "value": "14084.06",
           "bbox_ref": null
         }
       ]
@@ -1377,28 +1378,89 @@
       {
         "index": 1,
         "code": {
-          "value": "SER-943",
-          "raw_value": "SER-943",
+          "value": "6122302",
+          "raw_value": "6122302",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
+          "value": "Sal sódico do poli(ácido acrilamídico), solúvel em água",
+          "raw_value": "Sal sódico do poli(ácido acrilamídico), solúvel em água",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "99999350",
-          "raw_value": "99999350",
+          "value": "39069052",
+          "raw_value": "39069052",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
+          "bbox_ref": null
+        },
+        "unit": {
+          "value": "KG",
+          "raw_value": "KG",
+          "bbox_ref": null
+        },
+        "quantity": {
+          "value": "2550.9119",
+          "raw_value": 2550.9119,
+          "bbox_ref": null
+        },
+        "unit_price": {
+          "value": "9.2800000000",
+          "raw_value": 9.28,
+          "bbox_ref": null
+        },
+        "total_price": {
+          "value": "23672.46",
+          "raw_value": 23672.46,
+          "bbox_ref": null
+        },
+        "icms_value": {
+          "value": "0.00",
+          "raw_value": 0.0,
+          "bbox_ref": null
+        },
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
+      },
+      {
+        "index": 2,
+        "code": {
+          "value": "4422149",
+          "raw_value": "4422149",
+          "bbox_ref": null
+        },
+        "description": {
+          "value": "SERVIÇOS DE MESA, ARTIGOS DE COZINHA",
+          "raw_value": "SERVIÇOS DE MESA, ARTIGOS DE COZINHA",
+          "bbox_ref": null
+        },
+        "ncm": {
+          "value": "69119000",
+          "raw_value": "69119000",
+          "bbox_ref": null
+        },
+        "cfop": {
+          "value": "5102",
+          "raw_value": "5102",
+          "bbox_ref": null
+        },
+        "cst_csosn": {
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
@@ -1407,18 +1469,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "18.0000",
-          "raw_value": 18.0,
+          "value": "11.0000",
+          "raw_value": 11.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1745.5400000000",
-          "raw_value": 1745.54,
+          "value": "45.1700000000",
+          "raw_value": 45.17,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "31419.72",
-          "raw_value": 31419.72,
+          "value": "496.87",
+          "raw_value": 496.87,
           "bbox_ref": null
         },
         "icms_value": {
@@ -1431,112 +1493,55 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
-      },
-      {
-        "index": 2,
-        "code": {
-          "value": "6122302",
-          "raw_value": "6122302",
-          "bbox_ref": null
-        },
-        "description": {
-          "value": "Camiseta Dry-fit",
-          "raw_value": "Camiseta Dry-fit",
-          "bbox_ref": null
-        },
-        "ncm": {
-          "value": "61094284",
-          "raw_value": "61094284",
-          "bbox_ref": null
-        },
-        "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
-          "bbox_ref": null
-        },
-        "cst_csosn": {
-          "value": "0500",
-          "raw_value": "0500",
-          "bbox_ref": null
-        },
-        "unit": {
-          "value": "DZ",
-          "raw_value": "DZ",
-          "bbox_ref": null
-        },
-        "quantity": {
-          "value": "21.0000",
-          "raw_value": 21.0,
-          "bbox_ref": null
-        },
-        "unit_price": {
-          "value": "921.3700000000",
-          "raw_value": 921.37,
-          "bbox_ref": null
-        },
-        "total_price": {
-          "value": "19348.77",
-          "raw_value": 19348.77,
-          "bbox_ref": null
-        },
-        "icms_value": {
-          "value": "0.00",
-          "raw_value": 0.0,
-          "bbox_ref": null
-        },
-        "ipi_value": {
-          "value": "0.00",
-          "raw_value": "0.00",
-          "bbox_ref": null
-        },
-        "additional_info": null
+        "cest": null,
+        "gtin": "7902587066352",
+        "additional_info": "Pedido 384643 item 6."
       },
       {
         "index": 3,
         "code": {
-          "value": "3186308",
-          "raw_value": "3186308",
+          "value": "SKU35687",
+          "raw_value": "SKU35687",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
+          "value": "PELES COM PELO INTEIRAS DE VISONS - REF 48507",
+          "raw_value": "PELES COM PELO INTEIRAS DE VISONS - REF 48507",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "99993947",
-          "raw_value": "99993947",
+          "value": "43021100",
+          "raw_value": "43021100",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "DZ",
-          "raw_value": "DZ",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "53.0000",
-          "raw_value": 53.0,
+          "value": "1.0000",
+          "raw_value": 1.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1740.2200000000",
-          "raw_value": 1740.22,
+          "value": "3515.8700000000",
+          "raw_value": 3515.87,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "92231.66",
-          "raw_value": 92231.66,
+          "value": "3515.87",
+          "raw_value": 3515.87,
           "bbox_ref": null
         },
         "icms_value": {
@@ -1549,7 +1554,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Item sujeito a substituição tributária."
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

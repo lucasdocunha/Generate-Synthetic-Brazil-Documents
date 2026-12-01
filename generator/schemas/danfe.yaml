@@ -25,8 +25,8 @@ repeatable:
   - name: det
     parent_path: infNFe
     item_tag: det
-    count_range: [1, 8]
-    generator: fake_data.product_line
+    count_range: "profiles.items (1 a 40, cauda longa)"
+    generator: "fiscal_catalog (NCM oficial, descrição, unidade, GTIN) + code_tables.SPECIAL_PRODUCT_CATEGORIES"
 
 consistency_groups:
   identificacao:
@@ -52,7 +52,6 @@ profiles:
   entrega: 0.15
   frete_seguro_outros: 0.35   # vFrete/vSeg/vOutro > 0 (rateado por item)
   desconto: 0.25
-  ipi_tributado: 0.40    # só regime normal
   special_items: 0.20    # chance de o doc ter itens ANP/ANVISA
   issqn: 0.05            # doc mistura itens de serviço (ISSQN) e ISSQNtot
   ibs_cbs: 0.20          # grupos IBSCBS/IBSCBSTot (reforma tributária; não aparece no DANFE)
@@ -82,3 +81,65 @@ profiles:
       galago: 0.15
       minimal_open: 0.15
       classic_landscape: 0.10
+  # Regras de ICMS (generator/fiscal_rules.py, tabelas em generator/data/).
+  icms:
+    operations:                # operação do documento (natOp, finNFe, CFOP)
+      venda_terceiros: 0.56
+      venda_producao: 0.20
+      transferencia: 0.06
+      devolucao_compra: 0.05
+      devolucao_venda: 0.04    # nota de ENTRADA (tpNF=0) emitida pelo vendedor
+      bonificacao: 0.05
+      remessa_conserto: 0.04
+    pf_interestadual: 0.25     # venda a PF de outra UF (CFOP 6107/6108, DIFAL)
+    st_ratio: 0.7              # chance de ST para mercadoria com CEST (Conv. ICMS 142/2018)
+    st_substituto_ratio: 0.3   # na venda de terceiros com ST: substituto (CST 10) vs substituído (CST 60)
+  # Catálogo de mercadorias (generator/fiscal_catalog.py, tabelas em
+  # generator/data/). Sorteio em dois passos: capítulo da NCM pelos pesos
+  # abaixo, depois um NCM vigente uniforme dentro do capítulo. Capítulos sem
+  # peso explícito usam `default`, então toda a tabela pode aparecer.
+  catalog:
+    gtin: 0.45                 # fração de itens de varejo (UN, CX, PCT...) com GTIN
+    chapter_weights:
+      default: 1.0
+      "84": 10.0   # máquinas e aparelhos mecânicos
+      "85": 10.0   # máquinas e materiais elétricos, eletrônicos
+      "39": 6.0    # plásticos e suas obras
+      "73": 6.0    # obras de ferro ou aço
+      "87": 5.0    # partes e acessórios de veículos
+      "94": 4.0    # móveis, colchões, iluminação
+      "40": 4.0    # borracha (pneus, correias)
+      "48": 4.0    # papel e cartão
+      "33": 4.0    # perfumaria e higiene
+      "34": 3.0    # sabões, detergentes
+      "22": 4.0    # bebidas
+      "21": 3.0    # preparações alimentícias diversas
+      "19": 3.0    # massas, biscoitos, panificação
+      "20": 2.0    # conservas de vegetais e frutas
+      "16": 2.0    # preparações de carne
+      "17": 2.0    # açúcares e confeitaria
+      "18": 2.0    # cacau e chocolates
+      "02": 2.0    # carnes
+      "04": 2.0    # laticínios e ovos
+      "09": 2.0    # café, chá, especiarias
+      "10": 2.0    # cereais
+      "61": 3.0    # vestuário de malha
+      "62": 3.0    # vestuário exceto malha
+      "63": 2.0    # outros artefatos têxteis
+      "64": 3.0    # calçados
+      "90": 3.0    # instrumentos de óptica, medida, médicos
+      "82": 3.0    # ferramentas e cutelaria
+      "83": 2.0    # obras diversas de metais comuns
+      "76": 2.0    # alumínio
+      "72": 2.0    # ferro fundido e aço
+      "68": 2.0    # obras de pedra, cimento, amianto
+      "69": 2.0    # produtos cerâmicos
+      "70": 2.0    # vidro
+      "44": 2.0    # madeira
+      "32": 2.0    # tintas, vernizes, pigmentos
+      "38": 2.0    # produtos químicos diversos
+      "95": 2.0    # brinquedos, jogos, esporte
+      "96": 2.0    # obras diversas (canetas, escovas)
+      "25": 2.0    # sal, pedras, cimento
+      "93": 0.2    # armas e munições (só munições e partes; armas excluídas)
+      "97": 0.2    # objetos de arte e antiguidades

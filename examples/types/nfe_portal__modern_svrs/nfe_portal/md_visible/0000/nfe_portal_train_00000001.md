@@ -6,23 +6,24 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1 4.00
+00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8 4.00
 
 NF-e
 
-Dados da NF-e Número NF-e Data de Emissão 403397 07/03/2024 20:14:13-03:00
+Dados da NF-e Número NF-e Data de Emissão 580272 02/07/2023 11:06:29-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 403397 07/03/2024 20:14:13-03:00 07/03/2024 37.332,62
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 3 580272 02/07/2023 11:06:29-03:00 02/07/2023 18.479,90
 
 Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 68.282.585/3952-00 Distribuidora de Nascimento ME 493383985352 MG
 
 - Destinatário
-- CPF
+- CNPJ
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- 256.124.879-86
-- João Guilherme da Luz
+- 68.282.585/0041-03
+- Distribuidora de Nascimento ME
+- 731610162799
 - MG
 - Destino da operação
 - Consumidor final
@@ -44,12 +45,12 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 68.282.585/3952-00 Di
 - Tipo da Operação
 - Forma de Pagamento
 - Digest Value da NF-e
-- Venda
+- Transferência entre filiais
 - 1 - Saída
 - 0 - À vista
-- YNtevqxzshjNUVhehSGBaWoL
+- tWgWVjjZWlOvMyYd6wgV7YNt
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100245026988538 07/03/2024 às 20:18:37-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100231214586314 02/07/2023 às 11:14:49-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
@@ -73,22 +74,26 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - MG
 - 493383985352
 
+![]()
+
+![]()
+
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
-- João Guilherme da Luz
-- 256.124.879-86
+- Distribuidora de Nascimento ME
+- 68.282.585/0041-03
 - Endereço
 - Bairro / Distrito
-- Avenida Moraes, 185
-- Pousada Santo Antonio
+- Ladeira da Luz, 164
+- Barão Homem De Melo 2ª Seção
 - CEP
 - Município
-- 31880-169
-- 3163102 - São José da Varginha
+- 86808-753
+- 3168705 - Timóteo
 - Telefone
 - UF
-- (85) 5065-6217
+- (19) 99238-5371
 - MG
 
 - Dados dos Produtos e Serviços
@@ -99,21 +104,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SER-359
-- Serviço de consultoria avulso
-- 99990090
-- 5102
+- FOR-860
+- Fornos de micro-ondas
+- 85165000
+- 5152
 - UN
-- 30,3203
-- 21.942,19
+- 1,0000
+- 2.548,35
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 723,6800
+- 2.548,3500
 - SEM GTIN
 - UN
-- 30,3203
+- 1,0000
 - Item 2 - Cód.
 - Descrição
 - NCM
@@ -121,21 +126,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU10409
-- Serviço de consultoria mensal
-- 99997256
-- 5102
+- VID-274
+- Vidros isolantes de paredes múltiplas REF 60757
+- 70080000
+- 5409
 - UN
-- 9,0000
-- 7.478,01
+- 1,0000
+- 968,10
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 830,8900
+- 968,1000
 - SEM GTIN
 - UN
-- 9,0000
+- 1,0000
 - Item 3 - Cód.
 - Descrição
 - NCM
@@ -143,36 +148,36 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU72517
-- Parafuso Aço carbono
-- 73186839
-- 5102
-- PC
-- 4,1130
-- 6.171,15
+- SKU51236
+- ZENER
+- 85411091
+- 5152
+- UN
+- 1.805,0000
+- 14.963,45
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.500,4000
+- 8,2900
 - SEM GTIN
-- PC
-- 4,1130
+- UN
+- 1.805,0000
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
 - Valor do ICMS
 - Base de Cálculo ICMS ST
 - Valor ICMS Substituição
-- 2.399,96
-- 288,00
+- 0,00
+- 0,00
 - 0,00
 - 0,00
 - Valor Total dos Produtos
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 35.591,35
+- 18.479,90
 - 0,00
 - 0,00
 - 0,00
@@ -180,15 +185,9 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total da NFe
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
-- 1.741,27
-- 37.332,62
 - 0,00
-- 587,26 / 2.704,95
-
-Informações Adicionais Descrição Local de entrega diferente do endereço do destinatário. Mercadoria e
+- 18.479,90
+- 0,00
+- 0,00 / 0,00
 
 - Voltar
-
-![]()
-
-![]()

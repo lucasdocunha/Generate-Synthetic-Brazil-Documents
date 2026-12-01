@@ -13,8 +13,6 @@ from pathlib import Path
 
 from faker import Faker
 
-from generator import code_tables
-
 _MUNICIPIOS_CSV = (
     Path(__file__).resolve().parent.parent
     / "renderers"
@@ -46,9 +44,6 @@ _SECTOR_PREFIXES = [
     "Transportes",
     "Comercial",
 ]
-
-_PRODUCT_CATEGORIES = code_tables.PRODUCT_CATEGORIES
-_CST_ICMS_PROFILES = code_tables.CST_ICMS_PROFILES
 
 
 def _corrupt_last_digit(digits: str) -> str:
@@ -115,6 +110,18 @@ def cnpj(rng: random.Random, alnum=None, alnum_ratio: float = DEFAULT_CNPJ_ALNUM
         base12 = _cnpj_base12_alnum(rng)
     else:
         base12 = "".join(str(rng.randint(0, 9)) for _ in range(12))
+    return _corrupt_last_digit(base12 + cnpj_valid_dv(base12))
+
+
+def cnpj_branch(rng: random.Random, cnpj_value: str) -> str:
+    """Outro estabelecimento do mesmo titular: mesma raiz (8 posições),
+    ordem (filial) diferente, DVs recalculados e o último corrompido."""
+    raiz, ordem = cnpj_value[:8], cnpj_value[8:12]
+    while True:
+        new_ordem = f"{rng.randint(1, 60):04d}"
+        if new_ordem != ordem:
+            break
+    base12 = raiz + new_ordem
     return _corrupt_last_digit(base12 + cnpj_valid_dv(base12))
 
 
@@ -247,62 +254,6 @@ def ie_stub(rng: random.Random) -> str:
     plausível, sem alegação de validade (PLANO_GERADOR.md 9.1, nota sobre IE).
     """
     return f"{rng.randint(0, 999999999999):012d}"
-
-
-def product_line(rng: random.Random) -> dict:
-    """Um item de linha de produto internamente consistente (PLANO_GERADOR.md 8.3).
-
-    vProd = qCom * vUnCom; vICMS = vBC * pICMS; vPIS/vCOFINS analogos.
-    """
-    categoria = rng.choice(list(_PRODUCT_CATEGORIES.keys()))
-    variantes, ncm_prefix, cfop = _PRODUCT_CATEGORIES[categoria]
-    variante = rng.choice(variantes)
-    descricao = f"{categoria} {variante}"
-    ncm = f"{ncm_prefix}{rng.randint(0, 9999):04d}"
-
-    qtd = round(rng.uniform(1, 50), 4)
-    preco_unit = round(rng.uniform(5, 3000), 2)
-    v_prod = round(qtd * preco_unit, 2)
-
-    perfil = rng.choice(_CST_ICMS_PROFILES)
-    p_red_bc = perfil["pRedBC"]
-    v_bc = round(v_prod * (1 - p_red_bc / 100), 2)
-    p_icms = rng.choice([0.0, 4.0, 7.0, 12.0, 18.0])
-    v_icms = round(v_bc * p_icms / 100, 2)
-
-    p_pis = 0.65
-    v_pis = round(v_prod * p_pis / 100, 2)
-    p_cofins = 3.0
-    v_cofins = round(v_prod * p_cofins / 100, 2)
-
-    return {
-        "cProd": f"SKU{rng.randint(1000, 9999)}",
-        "xProd": descricao,
-        "NCM": ncm,
-        "CFOP": cfop,
-        "uCom": "UN",
-        "qCom": f"{qtd:.4f}",
-        "vUnCom": f"{preco_unit:.10f}",
-        "vProd": f"{v_prod:.2f}",
-        "CST": perfil["cst"],
-        "pRedBC": f"{p_red_bc:.4f}",
-        "vBC": f"{v_bc:.2f}",
-        "pICMS": f"{p_icms:.4f}",
-        "vICMS": f"{v_icms:.2f}",
-        "vBC_pis_cofins": f"{v_prod:.2f}",
-        "pPIS": f"{p_pis:.4f}",
-        "vPIS": f"{v_pis:.2f}",
-        "pCOFINS": f"{p_cofins:.4f}",
-        "vCOFINS": f"{v_cofins:.2f}",
-        # valores numéricos para agregação/consistência (não escritos no XML)
-        "_qtd": qtd,
-        "_preco_unit": preco_unit,
-        "_v_prod": v_prod,
-        "_v_bc": v_bc,
-        "_v_icms": v_icms,
-        "_v_pis": v_pis,
-        "_v_cofins": v_cofins,
-    }
 
 
 def recent_datetime(rng: random.Random):

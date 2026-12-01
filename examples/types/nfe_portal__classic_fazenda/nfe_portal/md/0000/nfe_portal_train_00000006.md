@@ -3,7 +3,7 @@
 | Campo | Valor |
 | --- | --- |
 |  | Chave de Acesso Número NF-e Versão |
-|  | 00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7 |
+|  | 00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4 |
 |  | 741961 |
 |  | 4.00 |
 
@@ -18,7 +18,7 @@ Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor T
 |  | 741961 |
 |  | 02/04/2023 03:06:08-03:00 |
 |  | 02/04/2023 03:06:08-03:00 |
-|  | 388.723,17 |
+|  | 47.709,45 |
 
 Emitente
 
@@ -52,12 +52,12 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 | Campo | Valor |
 | --- | --- |
 |  | 0 - com aplicativo do Contribuinte |
-|  | Venda |
+|  | Venda de mercadorias |
 |  | 4.0.0 |
 |  | 1 - Saída |
 |  | 0 - À vista |
 |  | 1 - Normal |
-|  | 08xXMOY7aQ/AiMuKWSzSQLSF+Qg= |
+|  | SQLSF+QgIYTqhIVj79umMi/fsHL= |
 |  | 1 - Normal |
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -67,8 +67,8 @@ Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 | Campo | Valor |
 | --- | --- |
 |  | Autorização de Uso |
-|  | 100234766000146 |
-|  | 02/04/2023 às 03:15:34-03:00 |
-|  | 02/04/2023 às 03:15:34-03:00 |
+|  | 100236459057810 |
+|  | 02/04/2023 às 03:08:35-03:00 |
+|  | 02/04/2023 às 03:08:35-03:00 |
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

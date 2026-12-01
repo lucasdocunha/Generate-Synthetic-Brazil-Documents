@@ -6,13 +6,13 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7 4.00
+00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4 4.00
 
 NF-e
 
 Dados da NF-e Número NF-e Data de Emissão 741961 02/04/2023 03:06:08-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 741961 02/04/2023 03:06:08-03:00 02/04/2023 388.723,17
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 741961 02/04/2023 03:06:08-03:00 02/04/2023 47.709,45
 
 Emitente CNPJ Nome / Razão Social Inscrição Estadual UF O1.Q95.5HD/FYMY-85 Serviços de Pimenta ME 026573253054 BA
 
@@ -45,12 +45,12 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF O1.Q95.5HD/FYMY-85 Se
 - Tipo da Operação
 - Forma de Pagamento
 - Digest Value da NF-e
-- Venda
+- Venda de mercadorias
 - 1 - Saída
 - 0 - À vista
-- 08xXMOY7aQ/AiMuKWSzSQLSF
+- SQLSF+QgIYTqhIVj79umMi/f
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100234766000146 02/04/2023 às 03:15:34-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100236459057810 02/04/2023 às 03:08:35-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
@@ -104,21 +104,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- CIM-911
-- Cimento 25kg
-- 25236310
+- PAI-201
+- PAINÇO P/ SEMEADURA - VERSAN
+- 10082190
 - 5102
-- M
-- 75,0000
-- 132.338,25
+- SC
+- 5,0000
+- 1.227,25
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.764,5100
+- 245,4500
 - SEM GTIN
-- M
-- 75,0000
+- SC
+- 5,0000
 - Item 2 - Cód.
 - Descrição
 - NCM
@@ -126,21 +126,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- 5376405
-- Cimento 50kg
-- 25236315
+- 7394032
+- Colas
+- 35052000
 - 5102
-- M
-- 81,0000
-- 206.682,84
+- UN
+- 36,0000
+- 750,60
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 2.551,6400
+- 20,8500
 - SEM GTIN
-- M
-- 81,0000
+- UN
+- 36,0000
 - Item 3 - Cód.
 - Descrição
 - NCM
@@ -148,21 +148,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- 4788246
-- Notebook 8GB RAM
-- 84710446
+- LIS-650
+- LISINA E SEUS ESTERES - MARFAR
+- 29224190
 - 5102
-- M
-- 32,0000
-- 49.702,08
+- KG
+- 444,3412
+- 45.731,60
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.553,1900
+- 102,9200
 - SEM GTIN
-- M
-- 32,0000
+- KG
+- 444,3412
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
@@ -177,7 +177,7 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 388.723,17
+- 47.709,45
 - 0,00
 - 0,00
 - 0,00
@@ -186,11 +186,11 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
 - 0,00
-- 388.723,17
+- 47.709,45
 - 0,00
 - 0,00 / 0,00
 
-Informações Adicionais Descrição Documento emitido por ME ou EPP optante pelo Simples Nacional.
+Informações Adicionais Descrição Não gera direito a crédito fiscal de IPI. Prazo para reclamação de a
 
 | Campo | Valor |
 | --- | --- |

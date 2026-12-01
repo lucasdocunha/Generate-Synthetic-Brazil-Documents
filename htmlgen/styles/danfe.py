@@ -40,6 +40,16 @@ COL_LABELS = {
                         "VALOR IPI", "ALIQ. ICMS", "ALIQ. IPI"],
 }
 
+# Abreviações dos rótulos verticais (espelho de renderers/danfe/danfe_block.py).
+_VERTICAL_SHORT = {
+    "DESTINATÁRIO / REMETENTE": "DESTINATÁRIO",
+    "FATURA / DUPLICATAS": "FATURA",
+    "CÁLCULO DO IMPOSTO": "IMPOSTO",
+    "TRANSPORTADOR / VOLUMES TRANSPORTADOS": "TRANSPORTE",
+    "CÁLCULO DO ISSQN": "ISSQN",
+    "DADOS ADICIONAIS": "DADOS ADIC.",
+}
+
 _ERPS = ["standard", "linx_autosystem", "xpert", "galago", "minimal_open", "classic_landscape"]
 
 
@@ -63,10 +73,19 @@ class Style:
     erp_style: str = "standard"
     margin_mm: float = 5.0
     md_style: str = "table"  # formato do Markdown alvo: table | bullets
+    vertical_block_labels: bool = False  # rótulos de bloco na vertical, abreviados
 
     @property
     def f(self) -> float:
         return 1.35 if self.big else 1.0
+
+    def block_title(self, title: str) -> str:
+        """Título do bloco como a imagem mostra: no modo de rótulos verticais o
+        PDF abrevia (mesma regra de renderers/danfe/danfe_block.py)."""
+        if not self.vertical_block_labels:
+            return title
+        upper = title.upper()
+        return _VERTICAL_SHORT.get(upper, upper[:14])
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -96,6 +115,7 @@ def style_from_spec(spec: dict, rng: random.Random) -> Style:
         erp_style=erp,
         margin_mm=rng.choices([5.0, 4.0, 7.0, 10.0], weights=[80, 8, 8, 4])[0],
         md_style=rng.choice(["table", "bullets"]),
+        vertical_block_labels=bool(spec.get("vertical_block_labels")),
     )
 
 

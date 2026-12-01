@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000002",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000002.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000002.pdf",
@@ -102,18 +102,19 @@
     {
       "element_id": "e00005",
       "field_ids": [
-        "chave_acesso"
+        "chave_acesso",
+        "item_1_cst"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 11.0,
         "y": 26.948,
-        "w": 76.925,
+        "w": 79.857,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7"
+      "text": "00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4"
     },
     {
       "element_id": "e00006",
@@ -174,7 +175,8 @@
     {
       "element_id": "e00010",
       "field_ids": [
-        "ident_numero"
+        "ident_numero",
+        "fatura_numero"
       ],
       "role": "content",
       "page": 1,
@@ -404,7 +406,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00026",
@@ -444,11 +446,11 @@
       "bbox": {
         "x": 14.002,
         "y": 96.585,
-        "w": 22.104,
+        "w": 24.84,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "06.829.554/1367-53"
+      "text": "W5.0RX.8MN/0001-88"
     },
     {
       "element_id": "e00029",
@@ -474,11 +476,11 @@
       "bbox": {
         "x": 56.0,
         "y": 96.585,
-        "w": 30.194,
+        "w": 43.507,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviços de Azevedo LTDA"
+      "text": "Indústria e Comércio de Azevedo LTDA"
     },
     {
       "element_id": "e00031",
@@ -508,7 +510,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "537649973131"
+      "text": "511388378227"
     },
     {
       "element_id": "e00033",
@@ -527,18 +529,19 @@
     {
       "element_id": "e00034",
       "field_ids": [
-        "emit_endereco_uf"
+        "emit_endereco_uf",
+        "dest_endereco_uf"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 178.999,
         "y": 96.585,
-        "w": 3.566,
+        "w": 3.294,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RN"
+      "text": "SP"
     },
     {
       "element_id": "e00035",
@@ -582,7 +585,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "509.868.283-54"
+      "text": "550.986.828-71"
     },
     {
       "element_id": "e00038",
@@ -644,10 +647,8 @@
     },
     {
       "element_id": "e00042",
-      "field_ids": [
-        "dest_endereco_uf"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 178.999,
@@ -656,7 +657,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "BA"
+      "text": "SP"
     },
     {
       "element_id": "e00043",
@@ -976,11 +977,11 @@
       "bbox": {
         "x": 157.0,
         "y": 156.586,
-        "w": 33.757,
+        "w": 35.54,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "ZZteMEaIE9Cdh31vyyk1WRYi"
+      "text": "MEaIE9Cdh31vyyk1WRYiQGHc"
     },
     {
       "element_id": "e00066",
@@ -1052,7 +1053,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "100241689379849"
+      "text": "100242691335675"
     },
     {
       "element_id": "e00071",
@@ -1080,7 +1081,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15/11/2024 às 23:31:20-03:00"
+      "text": "15/11/2024 às 23:29:17-03:00"
     },
     {
       "element_id": "e00073",
@@ -1118,11 +1119,11 @@
       "bbox": {
         "x": 14.002,
         "y": 199.586,
-        "w": 30.194,
+        "w": 43.507,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviços de Azevedo LTDA"
+      "text": "Indústria e Comércio de Azevedo LTDA"
     },
     {
       "element_id": "e00076",
@@ -1146,11 +1147,11 @@
       "bbox": {
         "x": 105.999,
         "y": 199.586,
-        "w": 38.837,
+        "w": 22.509,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Indústria e Comércio de Rios LTDA"
+      "text": "Atacado de Rios ME"
     },
     {
       "element_id": "e00078",
@@ -1174,11 +1175,11 @@
       "bbox": {
         "x": 14.002,
         "y": 208.088,
-        "w": 22.104,
+        "w": 24.84,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "06.829.554/1367-53"
+      "text": "W5.0RX.8MN/0001-88"
     },
     {
       "element_id": "e00080",
@@ -1204,11 +1205,11 @@
       "bbox": {
         "x": 105.999,
         "y": 208.088,
-        "w": 27.863,
+        "w": 26.49,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Viela Kevin Gomes, 1490"
+      "text": "Viela Kevin Gomes, 319"
     },
     {
       "element_id": "e00082",
@@ -1268,7 +1269,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "62228-988"
+      "text": "19311-744"
     },
     {
       "element_id": "e00086",
@@ -1294,11 +1295,11 @@
       "bbox": {
         "x": 14.002,
         "y": 225.085,
-        "w": 30.614,
+        "w": 28.688,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2406304 - Lagoa de Pedras"
+      "text": "3543204 - Ribeirão do Sul"
     },
     {
       "element_id": "e00088",
@@ -1324,11 +1325,11 @@
       "bbox": {
         "x": 105.999,
         "y": 225.085,
-        "w": 18.257,
+        "w": 16.884,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(71) 95799-5438"
+      "text": "(81) 3080-0197"
     },
     {
       "element_id": "e00090",
@@ -1352,11 +1353,11 @@
       "bbox": {
         "x": 14.002,
         "y": 233.587,
-        "w": 3.566,
+        "w": 3.294,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "RN"
+      "text": "SP"
     },
     {
       "element_id": "e00092",
@@ -1384,7 +1385,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "537649973131"
+      "text": "511388378227"
     },
     {
       "element_id": "e00094",
@@ -1454,7 +1455,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "509.868.283-54"
+      "text": "550.986.828-71"
     },
     {
       "element_id": "e00099",
@@ -1480,11 +1481,11 @@
       "bbox": {
         "x": 14.002,
         "y": 31.085,
-        "w": 22.373,
+        "w": 21.0,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Recanto Pires, 1595"
+      "text": "Recanto Pires, 523"
     },
     {
       "element_id": "e00101",
@@ -1570,11 +1571,11 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 19.215,
+        "w": 19.768,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2922003 - Mucuri"
+      "text": "3503109 - Arandu"
     },
     {
       "element_id": "e00107",
@@ -1600,11 +1601,11 @@
       "bbox": {
         "x": 14.002,
         "y": 48.085,
-        "w": 16.884,
+        "w": 18.257,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(11) 3102-7476"
+      "text": "(81) 94288-1380"
     },
     {
       "element_id": "e00109",
@@ -1632,7 +1633,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "BA"
+      "text": "SP"
     },
     {
       "element_id": "e00111",
@@ -1672,11 +1673,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 11.942,
+        "w": 9.058,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU95646"
+      "text": "FIO-365"
     },
     {
       "element_id": "e00114",
@@ -1702,11 +1703,11 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 15.37,
+        "w": 40.077,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cimento CP II"
+      "text": "Fios de outras fibras têxteis vegetais"
     },
     {
       "element_id": "e00116",
@@ -1736,7 +1737,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25231796"
+      "text": "53089000"
     },
     {
       "element_id": "e00118",
@@ -1766,7 +1767,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6102"
+      "text": "5102"
     },
     {
       "element_id": "e00120",
@@ -1790,11 +1791,11 @@
       "bbox": {
         "x": 140.0,
         "y": 69.587,
-        "w": 3.566,
+        "w": 2.057,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "UN"
+      "text": "M"
     },
     {
       "element_id": "e00122",
@@ -1820,11 +1821,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "39,3653"
+      "text": "627,6852"
     },
     {
       "element_id": "e00124",
@@ -1852,7 +1853,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00126",
@@ -1878,11 +1879,11 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 12.357,
+        "w": 8.925,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.918,7300"
+      "text": "31,5700"
     },
     {
       "element_id": "e00128",
@@ -1934,11 +1935,11 @@
       "bbox": {
         "x": 103.999,
         "y": 78.086,
-        "w": 3.566,
+        "w": 2.057,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "UN"
+      "text": "M"
     },
     {
       "element_id": "e00132",
@@ -1962,11 +1963,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "39,3653"
+      "text": "627,6852"
     },
     {
       "element_id": "e00134",
@@ -2008,7 +2009,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00137",
@@ -2035,11 +2036,11 @@
       "bbox": {
         "x": 60.0,
         "y": 99.587,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "12.840,33"
+      "text": "3.566,88"
     },
     {
       "element_id": "e00139",
@@ -2057,10 +2058,8 @@
     },
     {
       "element_id": "e00140",
-      "field_ids": [
-        "item_1_cst"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 105.999,
@@ -2125,7 +2124,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00145",
@@ -2265,7 +2264,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00155",
@@ -2317,11 +2316,11 @@
       "bbox": {
         "x": 152.001,
         "y": 116.588,
-        "w": 19.222,
+        "w": 17.163,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "490,95 / 2.265,94"
+      "text": "105,62 / 487,47"
     },
     {
       "element_id": "e00159",
@@ -2359,11 +2358,11 @@
       "bbox": {
         "x": 14.002,
         "y": 138.086,
-        "w": 80.978,
+        "w": 78.096,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Retenção de PIS/COFINS/CSLL conforme legislação vigente. Não gera di"
+      "text": "Prazo para reclamação de avarias: 7 dias após o recebimento. Referen"
     },
     {
       "element_id": "e00162",
@@ -2384,44 +2383,44 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nDados Básicos\nModelo\n55\nSérie\n2\nNúmero\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nData Saída/Entrada\n15/11/2024\nValor Total da Nota\n75.531,38\nEmitente\nCNPJ\n06.829.554/1367-53\nNome / Razão Social\nServiços de Azevedo LTDA\nInscrição Estadual\n537649973131\nUF\nRN\nDestinatário\nCPF\n509.868.283-54\nNome / Razão Social\nZoe Fernandes\nInscrição Estadual\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nZZteMEaIE9Cdh31vyyk1WRYi\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100241689379849\nData / Hora\n15/11/2024 às 23:31:20-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Azevedo LTDA\nNome Fantasia\nIndústria e Comércio de Rios LTDA\nCNPJ\n06.829.554/1367-53\nEndereço\nViela Kevin Gomes, 1490\nBairro / Distrito\nSerra Verde\nCEP\n62228-988\nMunicípio\n2406304 - Lagoa de Pedras\nTelefone\n(71) 95799-5438\nUF\nRN\nInscrição Estadual\n537649973131\n\nDados do Destinatário / Remetente\nNome / Razão Social\nZoe Fernandes\nCNPJ / CPF\n509.868.283-54\nEndereço\nRecanto Pires, 1595\nBairro / Distrito\nAguas Claras\nCEP\n49342-716\nMunicípio\n2922003 - Mucuri\nTelefone\n(11) 3102-7476\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU95646\nDescrição\nCimento CP II\nNCM\n25231796\nCFOP\n6102\nUnid.\nUN\nQtd.\n39,3653\nValor(R$)\n75.531,38\nValor Unitário Comercial\n1.918,7300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n39,3653\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n75.531,38\nValor do ICMS\n12.840,33\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n75.531,38\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n75.531,38\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n490,95 / 2.265,94\nInformações Adicionais\nDescrição\nRetenção de PIS/COFINS/CSLL conforme legislação vigente. Não gera di\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nDados Básicos\nModelo\n55\nSérie\n2\nNúmero\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nData Saída/Entrada\n15/11/2024\nValor Total da Nota\n19.816,02\nEmitente\nCNPJ\nW5.0RX.8MN/0001-88\nNome / Razão Social\nIndústria e Comércio de Azevedo LTDA\nInscrição Estadual\n511388378227\nUF\nSP\nDestinatário\nCPF\n550.986.828-71\nNome / Razão Social\nZoe Fernandes\nInscrição Estadual\nUF\nSP\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nMEaIE9Cdh31vyyk1WRYiQGHc\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100242691335675\nData / Hora\n15/11/2024 às 23:29:17-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Azevedo LTDA\nNome Fantasia\nAtacado de Rios ME\nCNPJ\nW5.0RX.8MN/0001-88\nEndereço\nViela Kevin Gomes, 319\nBairro / Distrito\nSerra Verde\nCEP\n19311-744\nMunicípio\n3543204 - Ribeirão do Sul\nTelefone\n(81) 3080-0197\nUF\nSP\nInscrição Estadual\n511388378227\n\nDados do Destinatário / Remetente\nNome / Razão Social\nZoe Fernandes\nCNPJ / CPF\n550.986.828-71\nEndereço\nRecanto Pires, 523\nBairro / Distrito\nAguas Claras\nCEP\n49342-716\nMunicípio\n3503109 - Arandu\nTelefone\n(81) 94288-1380\nUF\nSP\nDados dos Produtos e Serviços\nItem 1 - Cód.\nFIO-365\nDescrição\nFios de outras fibras têxteis vegetais\nNCM\n53089000\nCFOP\n5102\nUnid.\nM\nQtd.\n627,6852\nValor(R$)\n19.816,02\nValor Unitário Comercial\n31,5700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n627,6852\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n19.816,02\nValor do ICMS\n3.566,88\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n19.816,02\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n19.816,02\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n105,62 / 487,47\nInformações Adicionais\nDescrição\nPrazo para reclamação de avarias: 7 dias após o recebimento. Referen\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nDados Básicos\nModelo\n55\nSérie\n2\nNúmero\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nData Saída/Entrada\n15/11/2024\nValor Total da Nota\n75.531,38\nEmitente\nCNPJ\n06.829.554/1367-53\nNome / Razão Social\nServiços de Azevedo LTDA\nInscrição Estadual\n537649973131\nUF\nRN\nDestinatário\nCPF\n509.868.283-54\nNome / Razão Social\nZoe Fernandes\nInscrição Estadual\nUF\nBA\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nZZteMEaIE9Cdh31vyyk1WRYi\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100241689379849\nData / Hora\n15/11/2024 às 23:31:20-03:00\nDados do Emitente\nNome / Razão Social\nServiços de Azevedo LTDA\nNome Fantasia\nIndústria e Comércio de Rios LTDA\nCNPJ\n06.829.554/1367-53\nEndereço\nViela Kevin Gomes, 1490\nBairro / Distrito\nSerra Verde\nCEP\n62228-988\nMunicípio\n2406304 - Lagoa de Pedras\nTelefone\n(71) 95799-5438\nUF\nRN\nInscrição Estadual\n537649973131\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nDados Básicos\nModelo\n55\nSérie\n2\nNúmero\n630014\nData de Emissão\n15/11/2024 23:23:10-03:00\nData Saída/Entrada\n15/11/2024\nValor Total da Nota\n19.816,02\nEmitente\nCNPJ\nW5.0RX.8MN/0001-88\nNome / Razão Social\nIndústria e Comércio de Azevedo LTDA\nInscrição Estadual\n511388378227\nUF\nSP\nDestinatário\nCPF\n550.986.828-71\nNome / Razão Social\nZoe Fernandes\nInscrição Estadual\nUF\nSP\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nMEaIE9Cdh31vyyk1WRYiQGHc\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100242691335675\nData / Hora\n15/11/2024 às 23:29:17-03:00\nDados do Emitente\nNome / Razão Social\nIndústria e Comércio de Azevedo LTDA\nNome Fantasia\nAtacado de Rios ME\nCNPJ\nW5.0RX.8MN/0001-88\nEndereço\nViela Kevin Gomes, 319\nBairro / Distrito\nSerra Verde\nCEP\n19311-744\nMunicípio\n3543204 - Ribeirão do Sul\nTelefone\n(81) 3080-0197\nUF\nSP\nInscrição Estadual\n511388378227\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nZoe Fernandes\nCNPJ / CPF\n509.868.283-54\nEndereço\nRecanto Pires, 1595\nBairro / Distrito\nAguas Claras\nCEP\n49342-716\nMunicípio\n2922003 - Mucuri\nTelefone\n(11) 3102-7476\nUF\nBA\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU95646\nDescrição\nCimento CP II\nNCM\n25231796\nCFOP\n6102\nUnid.\nUN\nQtd.\n39,3653\nValor(R$)\n75.531,38\nValor Unitário Comercial\n1.918,7300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n39,3653\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n75.531,38\nValor do ICMS\n12.840,33\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n75.531,38\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n75.531,38\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n490,95 / 2.265,94\nInformações Adicionais\nDescrição\nRetenção de PIS/COFINS/CSLL conforme legislação vigente. Não gera di\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nZoe Fernandes\nCNPJ / CPF\n550.986.828-71\nEndereço\nRecanto Pires, 523\nBairro / Distrito\nAguas Claras\nCEP\n49342-716\nMunicípio\n3503109 - Arandu\nTelefone\n(81) 94288-1380\nUF\nSP\nDados dos Produtos e Serviços\nItem 1 - Cód.\nFIO-365\nDescrição\nFios de outras fibras têxteis vegetais\nNCM\n53089000\nCFOP\n5102\nUnid.\nM\nQtd.\n627,6852\nValor(R$)\n19.816,02\nValor Unitário Comercial\n31,5700\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n627,6852\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n19.816,02\nValor do ICMS\n3.566,88\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n19.816,02\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n19.816,02\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n105,62 / 487,47\nInformações Adicionais\nDescrição\nPrazo para reclamação de avarias: 7 dias após o recebimento. Referen\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 49,
-    "fields_matched_to_bbox": 36,
-    "match_rate": 0.735
+    "fields_total": 50,
+    "fields_matched_to_bbox": 37,
+    "match_rate": 0.74
   },
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "06829554136753",
-        "raw_value": "06829554136753",
+        "value": "W50RX8MN000188",
+        "raw_value": "W50RX8MN000188",
         "bbox_ref": "e00028"
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Serviços de Azevedo LTDA",
-        "raw_value": "Serviços de Azevedo LTDA",
+        "value": "Indústria e Comércio de Azevedo LTDA",
+        "raw_value": "Indústria e Comércio de Azevedo LTDA",
         "bbox_ref": "e00030"
       },
       "fantasy_name": {
-        "value": "Indústria e Comércio de Rios LTDA",
-        "raw_value": "Indústria e Comércio de Rios LTDA",
+        "value": "Atacado de Rios ME",
+        "raw_value": "Atacado de Rios ME",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "537649973131",
-        "raw_value": "537649973131",
+        "value": "511388378227",
+        "raw_value": "511388378227",
         "bbox_ref": "e00032"
       },
       "tax_regime_crt": "normal",
@@ -2432,8 +2431,8 @@
           "bbox_ref": "e00081"
         },
         "number": {
-          "value": "1490",
-          "raw_value": "1490",
+          "value": "319",
+          "raw_value": "319",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2442,26 +2441,26 @@
           "bbox_ref": "e00083"
         },
         "municipality": {
-          "value": "Lagoa de Pedras",
-          "raw_value": "Lagoa de Pedras",
+          "value": "Ribeirão do Sul",
+          "raw_value": "Ribeirão do Sul",
           "bbox_ref": "e00087"
         },
         "uf": {
-          "value": "RN",
-          "raw_value": "RN",
+          "value": "SP",
+          "raw_value": "SP",
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "62228988",
-          "raw_value": "62228988",
+          "value": "19311744",
+          "raw_value": "19311744",
           "bbox_ref": "e00085"
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "50986828354",
-        "raw_value": "50986828354",
+        "value": "55098682871",
+        "raw_value": "55098682871",
         "bbox_ref": "e00037"
       },
       "tax_id_type": "cpf",
@@ -2478,8 +2477,8 @@
           "bbox_ref": "e00100"
         },
         "number": {
-          "value": "1595",
-          "raw_value": "1595",
+          "value": "523",
+          "raw_value": "523",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2488,14 +2487,14 @@
           "bbox_ref": "e00102"
         },
         "municipality": {
-          "value": "Mucuri",
-          "raw_value": "Mucuri",
+          "value": "Arandu",
+          "raw_value": "Arandu",
           "bbox_ref": "e00106"
         },
         "uf": {
-          "value": "BA",
-          "raw_value": "BA",
-          "bbox_ref": "e00042"
+          "value": "SP",
+          "raw_value": "SP",
+          "bbox_ref": "e00034"
         },
         "cep": {
           "value": "49342716",
@@ -2523,8 +2522,8 @@
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00241106829554136753550020006300141660827607",
-        "raw_value": "00241106829554136753550020006300141660827607",
+        "value": "002411W50RX8MN000188550020006300141492152044",
+        "raw_value": "002411W50RX8MN000188550020006300141492152044",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2537,31 +2536,35 @@
         "raw_value": "Venda",
         "bbox_ref": "e00059"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100241689379849",
-        "raw_value": "100241689379849",
+        "value": "100242691335675",
+        "raw_value": "100242691335675",
         "bbox_ref": "e00070"
       }
     },
     "totals": {
       "total_value": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": "e00025"
       },
       "icms_base": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": "e00025"
       },
       "icms_total": {
-        "value": "12840.33",
-        "raw_value": 12840.33,
+        "value": "3566.88",
+        "raw_value": 3566.88,
         "bbox_ref": "e00138"
       },
       "icms_st_base": {
@@ -2600,8 +2603,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "26259.96",
-        "raw_value": 26259.96,
+        "value": "4159.97",
+        "raw_value": 4159.97,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2616,38 +2629,38 @@
       }
     },
     "carrier": {
-      "freight_mode": "0",
+      "freight_mode": "1",
       "tax_id": {
-        "value": "61640033235824",
-        "raw_value": "61640033235824",
+        "value": "47696164003349",
+        "raw_value": "47696164003349",
         "bbox_ref": null
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Transportes Peixoto S.A.",
-        "raw_value": "Transportes Peixoto S.A.",
+        "value": "Transportes Pereira EIRELI",
+        "raw_value": "Transportes Pereira EIRELI",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "867823524494",
-        "raw_value": "867823524494",
+        "value": "707161581609",
+        "raw_value": "707161581609",
         "bbox_ref": null
       },
       "address": {
-        "value": "Travessa Cassiano, 1744",
-        "raw_value": "Travessa Cassiano, 1744",
+        "value": "Campo de Macedo, 725",
+        "raw_value": "Campo de Macedo, 725",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "São Miguel da Boa Vista",
-        "raw_value": "São Miguel da Boa Vista",
+        "value": "Capim Grosso",
+        "raw_value": "Capim Grosso",
         "bbox_ref": null
       },
       "vehicle_plate": null,
       "volumes": {
         "quantity": {
-          "value": "280",
-          "raw_value": "280",
+          "value": "225",
+          "raw_value": "225",
           "bbox_ref": null
         },
         "species": {
@@ -2656,28 +2669,34 @@
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "53.326",
-          "raw_value": "53.326",
+          "value": "968.517",
+          "raw_value": "968.517",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "51.715",
-          "raw_value": "51.715",
+          "value": "865.641",
+          "raw_value": "865.641",
           "bbox_ref": null
         }
       }
     },
     "billing": {
       "invoice_number": {
-        "value": "630014/8",
-        "raw_value": "630014/8",
-        "bbox_ref": null
+        "value": "630014",
+        "raw_value": "630014",
+        "bbox_ref": "e00010"
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2024-12-15",
-          "value": "75531.38",
+          "due_date": "2024-11-22",
+          "value": "9908.01",
+          "bbox_ref": null
+        },
+        {
+          "number": "002",
+          "due_date": "2024-12-22",
+          "value": "9908.01",
           "bbox_ref": null
         }
       ]
@@ -2686,53 +2705,53 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU95646",
-          "raw_value": "SKU95646",
+          "value": "FIO-365",
+          "raw_value": "FIO-365",
           "bbox_ref": "e00113"
         },
         "description": {
-          "value": "Cimento CP II",
-          "raw_value": "Cimento CP II",
+          "value": "Fios de outras fibras têxteis vegetais",
+          "raw_value": "Fios de outras fibras têxteis vegetais",
           "bbox_ref": "e00115"
         },
         "ncm": {
-          "value": "25231796",
-          "raw_value": "25231796",
+          "value": "53089000",
+          "raw_value": "53089000",
           "bbox_ref": "e00117"
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "000",
-          "raw_value": "000",
-          "bbox_ref": "e00140"
+          "value": "200",
+          "raw_value": "200",
+          "bbox_ref": "e00005"
         },
         "unit": {
-          "value": "UN",
-          "raw_value": "UN",
+          "value": "M",
+          "raw_value": "M",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "39.3653",
-          "raw_value": 39.3653,
+          "value": "627.6852",
+          "raw_value": 627.6852,
           "bbox_ref": "e00123"
         },
         "unit_price": {
-          "value": "1918.7300000000",
-          "raw_value": 1918.73,
+          "value": "31.5700000000",
+          "raw_value": 31.57,
           "bbox_ref": "e00127"
         },
         "total_price": {
-          "value": "75531.38",
-          "raw_value": 75531.38,
+          "value": "19816.02",
+          "raw_value": 19816.02,
           "bbox_ref": "e00025"
         },
         "icms_value": {
-          "value": "12840.33",
-          "raw_value": 12840.33,
+          "value": "3566.88",
+          "raw_value": 3566.88,
           "bbox_ref": "e00138"
         },
         "ipi_value": {
@@ -2740,6 +2759,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

@@ -6,13 +6,13 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2 4.00
+00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0 4.00
 
 NF-e
 
-Dados da NF-e Número NF-e Data de Emissão 120384 25/06/2024 11:50:43-03:00
+Dados da NF-e Número NF-e Data de Emissão 691834 24/08/2023 20:35:12-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 120384 25/06/2024 11:50:43-03:00 25/06/2024 53.159,61
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 101 691834 24/08/2023 20:35:12-03:00 24/08/2023 13.247,64
 
 Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 42.111.621/4149-17 Comércio de Cunha LTDA 528211389370 SP
 
@@ -21,10 +21,10 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 42.111.621/4149-17 Co
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- CM.GXG.CMD/0003-87
-- Distribuidora de Santos S.A.
-- 685049957786
-- RS
+- 35.484.353/8589-86
+- Serviços de Santos LTDA
+- 539692465812
+- GO
 - Destino da operação
 - Consumidor final
 - Presença do Comprador
@@ -45,12 +45,12 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 42.111.621/4149-17 Co
 - Tipo da Operação
 - Forma de Pagamento
 - Digest Value da NF-e
-- Venda de produção do estabelecimento
+- Venda de mercadorias
 - 1 - Saída
 - 0 - À vista
 - oFCWOTEwJ/IZqs1fBPrs/pLM
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100247190949471 25/06/2024 às 11:54:18-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100237190949471 24/08/2023 às 20:38:47-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
@@ -77,20 +77,20 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
-- Distribuidora de Santos S.A.
-- CM.GXG.CMD/0003-87
+- Serviços de Santos LTDA
+- 35.484.353/8589-86
 - Endereço
 - Bairro / Distrito
-- Estrada Costa, 782
+- Estrada Costa, 1586
 - São Bento
 - CEP
 - Município
-- 86592-792
-- 4320354 - Sentinela do Sul
+- 33512-535
+- 5202353 - Arenópolis
 - Telefone
 - UF
-- (21) 97743-2288
-- RS
+- (19) 96687-4334
+- GO
 
 - Dados dos Produtos e Serviços
 - Item 1 - Cód.
@@ -100,21 +100,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- 3963858
-- Serviço de consultoria mensal
-- 99994974
+- 9165912
+- COMPRESSORES DE AR MONTADOS SOBRE CHASSIS DE DESLOCAMENTO ALTERNATIV
+- 84144010
 - 6102
 - UN
-- 87,0000
-- 53.159,61
+- 3,0000
+- 13.247,64
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 611,0300
+- 4.415,8800
 - SEM GTIN
 - UN
-- 87,0000
+- 3,0000
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
@@ -129,7 +129,7 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 53.159,61
+- 13.247,64
 - 0,00
 - 0,00
 - 0,00
@@ -138,7 +138,7 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
 - 0,00
-- 53.159,61
+- 13.247,64
 - 0,00
 - 0,00 / 0,00
 

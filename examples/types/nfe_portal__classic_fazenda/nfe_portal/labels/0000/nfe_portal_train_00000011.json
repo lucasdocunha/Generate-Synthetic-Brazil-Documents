@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000011",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000011.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000011.pdf",
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "text": "02/06/2025"
+      "text": "24/12/2024"
     },
     {
       "element_id": "e00001",
@@ -201,8 +201,8 @@
       "bbox": {
         "x": 21.579,
         "y": 18.629,
-        "w": 78.606,
-        "h": 8.764,
+        "w": 76.998,
+        "h": 8.658,
         "unit": "mm",
         "obb_points": [
           [
@@ -210,12 +210,12 @@
             18.629
           ],
           [
-            100.185,
-            23.766
+            98.577,
+            23.661
           ],
           [
-            99.947,
-            27.393
+            98.339,
+            27.288
           ],
           [
             21.579,
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2506-BT.JBU.9XE/0001-51-55-001-000.091.892-103.466.352-3"
+      "text": "00-2412-17.297.427/2893-36-55-010-000.162.511-103.466.352-5"
     },
     {
       "element_id": "e00006",
@@ -235,8 +235,8 @@
       "bbox": {
         "x": 126.355,
         "y": 25.497,
-        "w": 7.577,
-        "h": 4.108,
+        "w": 9.046,
+        "h": 4.205,
         "unit": "mm",
         "obb_points": [
           [
@@ -244,12 +244,12 @@
             25.497
           ],
           [
-            133.932,
-            25.978
+            135.401,
+            26.074
           ],
           [
-            133.695,
-            29.605
+            135.163,
+            29.701
           ],
           [
             126.355,
@@ -257,7 +257,7 @@
           ]
         ]
       },
-      "text": "91892"
+      "text": "162511"
     },
     {
       "element_id": "e00007",
@@ -557,8 +557,8 @@
       "bbox": {
         "x": 38.029,
         "y": 42.857,
-        "w": 1.706,
-        "h": 3.723,
+        "w": 3.173,
+        "h": 3.82,
         "unit": "mm",
         "obb_points": [
           [
@@ -566,12 +566,12 @@
             42.857
           ],
           [
-            39.734,
-            42.953
+            41.202,
+            43.05
           ],
           [
-            39.497,
-            46.581
+            40.964,
+            46.677
           ],
           [
             38.029,
@@ -579,7 +579,7 @@
           ]
         ]
       },
-      "text": "1"
+      "text": "10"
     },
     {
       "element_id": "e00017",
@@ -589,8 +589,8 @@
       "bbox": {
         "x": 55.988,
         "y": 44.034,
-        "w": 7.577,
-        "h": 4.108,
+        "w": 9.045,
+        "h": 4.204,
         "unit": "mm",
         "obb_points": [
           [
@@ -598,12 +598,12 @@
             44.034
           ],
           [
-            63.565,
-            44.515
+            65.033,
+            44.612
           ],
           [
-            63.327,
-            48.143
+            64.795,
+            48.239
           ],
           [
             55.988,
@@ -611,7 +611,7 @@
           ]
         ]
       },
-      "text": "91892"
+      "text": "162511"
     },
     {
       "element_id": "e00018",
@@ -643,7 +643,7 @@
           ]
         ]
       },
-      "text": "02/06/2025 13:23:12-03:00"
+      "text": "24/12/2024 03:11:26-03:00"
     },
     {
       "element_id": "e00019",
@@ -675,7 +675,7 @@
           ]
         ]
       },
-      "text": "02/06/2025 13:23:12-03:00"
+      "text": "24/12/2024 03:11:26-03:00"
     },
     {
       "element_id": "e00020",
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "49.821,34"
+      "text": "37.112,05"
     },
     {
       "element_id": "e00021",
@@ -881,8 +881,8 @@
       "bbox": {
         "x": 18.557,
         "y": 64.734,
-        "w": 25.478,
-        "h": 5.282,
+        "w": 23.87,
+        "h": 5.176,
         "unit": "mm",
         "obb_points": [
           [
@@ -890,12 +890,12 @@
             64.734
           ],
           [
-            44.035,
-            66.388
+            42.427,
+            66.282
           ],
           [
-            43.797,
-            70.015
+            42.19,
+            69.91
           ],
           [
             18.557,
@@ -903,7 +903,7 @@
           ]
         ]
       },
-      "text": "BT.JBU.9XE/0001-51"
+      "text": "17.297.427/2893-36"
     },
     {
       "element_id": "e00027",
@@ -915,8 +915,8 @@
       "bbox": {
         "x": 60.465,
         "y": 67.48,
-        "w": 36.625,
-        "h": 6.012,
+        "w": 40.146,
+        "h": 6.243,
         "unit": "mm",
         "obb_points": [
           [
@@ -924,12 +924,12 @@
             67.48
           ],
           [
-            97.09,
-            69.865
+            100.611,
+            70.096
           ],
           [
-            96.852,
-            73.492
+            100.374,
+            73.723
           ],
           [
             60.465,
@@ -937,7 +937,7 @@
           ]
         ]
       },
-      "text": "Comércio de Cavalcante LTDA"
+      "text": "Distribuidora de Cavalcante LTDA"
     },
     {
       "element_id": "e00028",
@@ -971,7 +971,7 @@
           ]
         ]
       },
-      "text": "271793698929"
+      "text": "209252688028"
     },
     {
       "element_id": "e00029",
@@ -984,8 +984,8 @@
       "bbox": {
         "x": 186.198,
         "y": 75.721,
-        "w": 4.491,
-        "h": 3.906,
+        "w": 2.732,
+        "h": 3.791,
         "unit": "mm",
         "obb_points": [
           [
@@ -993,12 +993,12 @@
             75.721
           ],
           [
-            190.688,
-            76.0
+            188.93,
+            75.885
           ],
           [
-            190.45,
-            79.627
+            188.692,
+            79.512
           ],
           [
             186.198,
@@ -1006,7 +1006,7 @@
           ]
         ]
       },
-      "text": "MG"
+      "text": "PI"
     },
     {
       "element_id": "e00030",
@@ -1178,8 +1178,8 @@
       "bbox": {
         "x": 17.046,
         "y": 87.784,
-        "w": 25.625,
-        "h": 5.291,
+        "w": 26.212,
+        "h": 5.33,
         "unit": "mm",
         "obb_points": [
           [
@@ -1187,12 +1187,12 @@
             87.784
           ],
           [
-            42.672,
-            89.448
+            43.258,
+            89.486
           ],
           [
-            42.434,
-            93.075
+            43.021,
+            93.114
           ],
           [
             17.046,
@@ -1200,7 +1200,7 @@
           ]
         ]
       },
-      "text": "FP.PSJ.VLO/0002-36"
+      "text": "PS.JVL.OW4/0001-13"
     },
     {
       "element_id": "e00036",
@@ -1212,8 +1212,8 @@
       "bbox": {
         "x": 58.955,
         "y": 90.531,
-        "w": 30.465,
-        "h": 5.608,
+        "w": 28.261,
+        "h": 5.464,
         "unit": "mm",
         "obb_points": [
           [
@@ -1221,12 +1221,12 @@
             90.531
           ],
           [
-            89.419,
-            92.512
+            87.215,
+            92.368
           ],
           [
-            89.182,
-            96.139
+            86.977,
+            95.995
           ],
           [
             58.955,
@@ -1234,7 +1234,7 @@
           ]
         ]
       },
-      "text": "Transportes da Luz LTDA"
+      "text": "Comercial da Luz LTDA"
     },
     {
       "element_id": "e00037",
@@ -1268,7 +1268,7 @@
           ]
         ]
       },
-      "text": "375657497678"
+      "text": "353725041094"
     },
     {
       "element_id": "e00038",
@@ -1278,8 +1278,8 @@
       "bbox": {
         "x": 184.687,
         "y": 98.772,
-        "w": 4.491,
-        "h": 3.906,
+        "w": 2.732,
+        "h": 3.791,
         "unit": "mm",
         "obb_points": [
           [
@@ -1287,12 +1287,12 @@
             98.772
           ],
           [
-            189.177,
-            99.051
+            187.419,
+            98.935
           ],
           [
-            188.94,
-            102.678
+            187.181,
+            102.563
           ],
           [
             184.687,
@@ -1300,7 +1300,7 @@
           ]
         ]
       },
-      "text": "MG"
+      "text": "PI"
     },
     {
       "element_id": "e00039",
@@ -1920,8 +1920,8 @@
       "bbox": {
         "x": 14.149,
         "y": 131.987,
-        "w": 7.87,
-        "h": 4.127,
+        "w": 25.478,
+        "h": 5.282,
         "unit": "mm",
         "obb_points": [
           [
@@ -1929,12 +1929,12 @@
             131.987
           ],
           [
-            22.02,
-            132.487
+            39.627,
+            133.642
           ],
           [
-            21.782,
-            136.115
+            39.389,
+            137.269
           ],
           [
             14.149,
@@ -1942,7 +1942,7 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Venda de mercadoria"
     },
     {
       "element_id": "e00059",
@@ -2016,8 +2016,8 @@
       "bbox": {
         "x": 143.869,
         "y": 140.489,
-        "w": 43.083,
-        "h": 6.435,
+        "w": 44.252,
+        "h": 6.512,
         "unit": "mm",
         "obb_points": [
           [
@@ -2025,12 +2025,12 @@
             140.489
           ],
           [
-            186.952,
-            143.298
+            188.121,
+            143.374
           ],
           [
-            186.714,
-            146.925
+            187.883,
+            147.002
           ],
           [
             143.869,
@@ -2038,7 +2038,7 @@
           ]
         ]
       },
-      "text": "ovmoW0UrI+5vPhN9m7K3gtoVI2w="
+      "text": "3wiCRbovmoW0UrI+5vPhN9m7K3g="
     },
     {
       "element_id": "e00062",
@@ -2264,7 +2264,7 @@
           ]
         ]
       },
-      "text": "100253034175856"
+      "text": "100241828106420"
     },
     {
       "element_id": "e00069",
@@ -2296,7 +2296,7 @@
           ]
         ]
       },
-      "text": "02/06/2025 às 13:23:37-03:00"
+      "text": "24/12/2024 às 03:13:18-03:00"
     },
     {
       "element_id": "e00070",
@@ -2328,7 +2328,7 @@
           ]
         ]
       },
-      "text": "02/06/2025 às 13:23:37-03:00"
+      "text": "24/12/2024 às 03:13:18-03:00"
     },
     {
       "element_id": "e00071",
@@ -2363,11 +2363,11 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "02/06/2025\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2506-BT.JBU.9XE/0001-51-55-001-000.091.892-103.466.352-3\n91892\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n91892\n02/06/2025 13:23:12-03:00\n02/06/2025 13:23:12-03:00\n49.821,34\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nBT.JBU.9XE/0001-51\nComércio de Cavalcante LTDA\n271793698929\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nFP.PSJ.VLO/0002-36\nTransportes da Luz LTDA\n375657497678\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\novmoW0UrI+5vPhN9m7K3gtoVI2w=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100253034175856\n02/06/2025 às 13:23:37-03:00\n02/06/2025 às 13:23:37-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "24/12/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2412-17.297.427/2893-36-55-010-000.162.511-103.466.352-5\n162511\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n162511\n24/12/2024 03:11:26-03:00\n24/12/2024 03:11:26-03:00\n37.112,05\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n17.297.427/2893-36\nDistribuidora de Cavalcante LTDA\n209252688028\nPI\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nPS.JVL.OW4/0001-13\nComercial da Luz LTDA\n353725041094\nPI\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria\n1 - Saída\n0 - À vista\n3wiCRbovmoW0UrI+5vPhN9m7K3g=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241828106420\n24/12/2024 às 03:13:18-03:00\n24/12/2024 às 03:13:18-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "02/06/2025\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2506-BT.JBU.9XE/0001-51-55-001-000.091.892-103.466.352-3\n91892\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n91892\n02/06/2025 13:23:12-03:00\n02/06/2025 13:23:12-03:00\n49.821,34\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nBT.JBU.9XE/0001-51\nComércio de Cavalcante LTDA\n271793698929\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nFP.PSJ.VLO/0002-36\nTransportes da Luz LTDA\n375657497678\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\novmoW0UrI+5vPhN9m7K3gtoVI2w=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100253034175856\n02/06/2025 às 13:23:37-03:00\n02/06/2025 às 13:23:37-03:00\n"
+        "text": "24/12/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2412-17.297.427/2893-36-55-010-000.162.511-103.466.352-5\n162511\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n162511\n24/12/2024 03:11:26-03:00\n24/12/2024 03:11:26-03:00\n37.112,05\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n17.297.427/2893-36\nDistribuidora de Cavalcante LTDA\n209252688028\nPI\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nPS.JVL.OW4/0001-13\nComercial da Luz LTDA\n353725041094\nPI\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadoria\n1 - Saída\n0 - À vista\n3wiCRbovmoW0UrI+5vPhN9m7K3g=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241828106420\n24/12/2024 às 03:13:18-03:00\n24/12/2024 às 03:13:18-03:00\n"
       },
       {
         "page_number": 2,
@@ -2383,24 +2383,24 @@
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "BTJBU9XE000151",
-        "raw_value": "BTJBU9XE000151",
+        "value": "17297427289336",
+        "raw_value": "17297427289336",
         "bbox_ref": "e00026"
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "Comércio de Cavalcante LTDA",
-        "raw_value": "Comércio de Cavalcante LTDA",
+        "value": "Distribuidora de Cavalcante LTDA",
+        "raw_value": "Distribuidora de Cavalcante LTDA",
         "bbox_ref": "e00027"
       },
       "fantasy_name": {
-        "value": "Comercial Correia LTDA",
-        "raw_value": "Comercial Correia LTDA",
+        "value": "Comércio de Correia LTDA",
+        "raw_value": "Comércio de Correia LTDA",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "271793698929",
-        "raw_value": "271793698929",
+        "value": "209252688028",
+        "raw_value": "209252688028",
         "bbox_ref": "e00028"
       },
       "tax_regime_crt": "normal",
@@ -2411,8 +2411,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1505",
-          "raw_value": "1505",
+          "value": "971",
+          "raw_value": "971",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2421,37 +2421,37 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Cruzeiro da Fortaleza",
-          "raw_value": "Cruzeiro da Fortaleza",
+          "value": "Cocal",
+          "raw_value": "Cocal",
           "bbox_ref": null
         },
         "uf": {
-          "value": "MG",
-          "raw_value": "MG",
+          "value": "PI",
+          "raw_value": "PI",
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "95429194",
-          "raw_value": "95429194",
+          "value": "97303241",
+          "raw_value": "97303241",
           "bbox_ref": null
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "FPPSJVLO000236",
-        "raw_value": "FPPSJVLO000236",
+        "value": "PSJVLOW4000113",
+        "raw_value": "PSJVLOW4000113",
         "bbox_ref": "e00035"
       },
       "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Transportes da Luz LTDA",
-        "raw_value": "Transportes da Luz LTDA",
+        "value": "Comercial da Luz LTDA",
+        "raw_value": "Comercial da Luz LTDA",
         "bbox_ref": "e00036"
       },
       "state_registration": {
-        "value": "375657497678",
-        "raw_value": "375657497678",
+        "value": "353725041094",
+        "raw_value": "353725041094",
         "bbox_ref": "e00037"
       },
       "address": {
@@ -2461,8 +2461,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1327",
-          "raw_value": "1327",
+          "value": "801",
+          "raw_value": "801",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2471,18 +2471,18 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Sabará",
-          "raw_value": "Sabará",
+          "value": "São Gonçalo do Piauí",
+          "raw_value": "São Gonçalo do Piauí",
           "bbox_ref": null
         },
         "uf": {
-          "value": "MG",
-          "raw_value": "MG",
+          "value": "PI",
+          "raw_value": "PI",
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "43370323",
-          "raw_value": "43370323",
+          "value": "85346092",
+          "raw_value": "85346092",
           "bbox_ref": null
         }
       }
@@ -2491,23 +2491,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "91892",
-        "raw_value": "91892",
+        "value": "162511",
+        "raw_value": "162511",
         "bbox_ref": "e00006"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "10",
+        "raw_value": "10",
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2025-06-02T13:23:12-03:00",
-        "raw_value": "2025-06-02T13:23:12-03:00",
+        "value": "2024-12-24T03:11:26-03:00",
+        "raw_value": "2024-12-24T03:11:26-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "002506BTJBU9XE000151550010000918921034663523",
-        "raw_value": "002506BTJBU9XE000151550010000918921034663523",
+        "value": "00241217297427289336550100001625111034663525",
+        "raw_value": "00241217297427289336550100001625111034663525",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2516,50 +2516,54 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadoria",
+        "raw_value": "Venda de mercadoria",
         "bbox_ref": "e00058"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100253034175856",
-        "raw_value": "100253034175856",
+        "value": "100241828106420",
+        "raw_value": "100241828106420",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "49821.34",
-        "raw_value": 49821.34,
+        "value": "37112.05",
+        "raw_value": 37112.05,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "42746.73",
-        "raw_value": 42746.73,
+        "value": "34911.50",
+        "raw_value": 34911.5,
         "bbox_ref": null
       },
       "icms_base": {
-        "value": "42746.73",
-        "raw_value": 42746.73,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_total": {
-        "value": "8121.88",
-        "raw_value": 8121.88,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_st_base": {
-        "value": "59845.42",
-        "raw_value": 59845.42,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_st_total": {
-        "value": "2650.30",
-        "raw_value": 2650.3,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "ipi_total": {
-        "value": "2778.54",
-        "raw_value": 2778.54,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "discount": {
@@ -2568,13 +2572,13 @@
         "bbox_ref": null
       },
       "freight": {
-        "value": "1645.77",
-        "raw_value": 1645.77,
+        "value": "1883.01",
+        "raw_value": 1883.01,
         "bbox_ref": null
       },
       "insurance": {
-        "value": "0.00",
-        "raw_value": 0.0,
+        "value": "317.54",
+        "raw_value": 317.54,
         "bbox_ref": null
       },
       "other_expenses": {
@@ -2583,8 +2587,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "11550.92",
-        "raw_value": 11550.92,
+        "value": "8120.81",
+        "raw_value": 8120.81,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2601,15 +2615,21 @@
     "carrier": null,
     "billing": {
       "invoice_number": {
-        "value": "91892",
-        "raw_value": "91892",
+        "value": "162511",
+        "raw_value": "162511",
         "bbox_ref": null
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2025-06-02",
-          "value": "49821.34",
+          "due_date": "2025-01-07",
+          "value": "18556.03",
+          "bbox_ref": null
+        },
+        {
+          "number": "002",
+          "due_date": "2025-01-22",
+          "value": "18556.02",
           "bbox_ref": null
         }
       ]
@@ -2618,60 +2638,62 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU24949",
-          "raw_value": "SKU24949",
+          "value": "PAP-476",
+          "raw_value": "PAP-476",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cimento 25kg",
-          "raw_value": "Cimento 25kg",
+          "value": "PAPEL PARA CIGARROS EM CADERNOS OU EM TUBOS - BRAPLAS",
+          "raw_value": "PAPEL PARA CIGARROS EM CADERNOS OU EM TUBOS - BRAPLAS",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "25235456",
-          "raw_value": "25235456",
+          "value": "48131000",
+          "raw_value": "48131000",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "5405",
+          "raw_value": "5405",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "010",
-          "raw_value": "010",
+          "value": "060",
+          "raw_value": "060",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "CX",
+          "raw_value": "CX",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "39.0000",
-          "raw_value": 39.0,
+          "value": "82.0000",
+          "raw_value": 82.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1096.0700000000",
-          "raw_value": 1096.07,
+          "value": "425.7500000000",
+          "raw_value": 425.75,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "42746.73",
-          "raw_value": 42746.73,
+          "value": "34911.50",
+          "raw_value": 34911.5,
           "bbox_ref": null
         },
         "icms_value": {
-          "value": "8121.88",
-          "raw_value": 8121.88,
+          "value": "0.00",
+          "raw_value": 0.0,
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "2778.54",
-          "raw_value": "2778.54",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": "1401300",
+        "gtin": "7905336491467",
         "additional_info": null
       }
     ]

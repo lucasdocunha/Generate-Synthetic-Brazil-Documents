@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000003",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000003.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000003.pdf",
@@ -102,19 +102,18 @@
     {
       "element_id": "e00005",
       "field_ids": [
-        "chave_acesso",
-        "fatura_numero"
+        "chave_acesso"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 11.0,
         "y": 26.948,
-        "w": 77.507,
+        "w": 76.184,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2509-8Z.NZ2.IXV/0001-10-55-101-000.458.105-119.244.919-8"
+      "text": "00-2511-I5.8ZN.Z2I/0001-90-55-003-000.791.399-109.754.742-1"
     },
     {
       "element_id": "e00006",
@@ -186,7 +185,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "458105"
+      "text": "791399"
     },
     {
       "element_id": "e00011",
@@ -214,7 +213,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "27/09/2025 20:07:07-03:00"
+      "text": "19/11/2025 17:47:14-03:00"
     },
     {
       "element_id": "e00013",
@@ -282,11 +281,11 @@
       "bbox": {
         "x": 39.0,
         "y": 75.087,
-        "w": 4.119,
+        "w": 1.373,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "101"
+      "text": "3"
     },
     {
       "element_id": "e00018",
@@ -314,7 +313,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "458105"
+      "text": "791399"
     },
     {
       "element_id": "e00020",
@@ -342,7 +341,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "27/09/2025 20:07:07-03:00"
+      "text": "19/11/2025 17:47:14-03:00"
     },
     {
       "element_id": "e00022",
@@ -372,7 +371,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "27/09/2025"
+      "text": "19/11/2025"
     },
     {
       "element_id": "e00024",
@@ -392,6 +391,7 @@
       "element_id": "e00025",
       "field_ids": [
         "total_vnf",
+        "total_vbc",
         "total_vprod",
         "item_1_vtotal"
       ],
@@ -400,11 +400,11 @@
       "bbox": {
         "x": 170.998,
         "y": 75.087,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "89.324,02"
+      "text": "1.494,30"
     },
     {
       "element_id": "e00026",
@@ -444,11 +444,11 @@
       "bbox": {
         "x": 14.002,
         "y": 96.585,
-        "w": 22.647,
+        "w": 21.413,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "8Z.NZ2.IXV/0001-10"
+      "text": "I5.8ZN.Z2I/0001-90"
     },
     {
       "element_id": "e00029",
@@ -467,18 +467,19 @@
     {
       "element_id": "e00030",
       "field_ids": [
-        "emit_xNome"
+        "emit_xNome",
+        "dest_xNome"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 56.0,
         "y": 96.585,
-        "w": 28.404,
+        "w": 28.132,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Comercial Correia EIRELI"
+      "text": "Comércio de Correia S.A."
     },
     {
       "element_id": "e00031",
@@ -535,11 +536,11 @@
       "bbox": {
         "x": 178.999,
         "y": 96.585,
-        "w": 3.294,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "ES"
+      "text": "MT"
     },
     {
       "element_id": "e00035",
@@ -563,11 +564,11 @@
       "bbox": {
         "x": 14.002,
         "y": 114.404,
-        "w": 4.798,
+        "w": 6.398,
         "h": 3.303,
         "unit": "mm"
       },
-      "text": "CPF"
+      "text": "CNPJ"
     },
     {
       "element_id": "e00037",
@@ -579,11 +580,11 @@
       "bbox": {
         "x": 14.002,
         "y": 118.087,
-        "w": 17.298,
+        "w": 21.413,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "686.113.216-03"
+      "text": "I5.8ZN.Z2I/0035-39"
     },
     {
       "element_id": "e00038",
@@ -601,19 +602,17 @@
     },
     {
       "element_id": "e00039",
-      "field_ids": [
-        "dest_xNome"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 56.0,
         "y": 118.087,
-        "w": 20.721,
+        "w": 28.132,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Sra. Carolina Pires"
+      "text": "Comércio de Correia S.A."
     },
     {
       "element_id": "e00040",
@@ -631,6 +630,22 @@
     },
     {
       "element_id": "e00041",
+      "field_ids": [
+        "dest_IE"
+      ],
+      "role": "content",
+      "page": 1,
+      "bbox": {
+        "x": 141.002,
+        "y": 118.087,
+        "w": 16.476,
+        "h": 3.393,
+        "unit": "mm"
+      },
+      "text": "117776546751"
+    },
+    {
+      "element_id": "e00042",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -644,21 +659,21 @@
       "text": "UF"
     },
     {
-      "element_id": "e00042",
+      "element_id": "e00043",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 178.999,
         "y": 118.087,
-        "w": 3.294,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "ES"
+      "text": "MT"
     },
     {
-      "element_id": "e00043",
+      "element_id": "e00044",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -672,7 +687,7 @@
       "text": "Destino da operação"
     },
     {
-      "element_id": "e00044",
+      "element_id": "e00045",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -686,7 +701,7 @@
       "text": "1 - Operação Interna"
     },
     {
-      "element_id": "e00045",
+      "element_id": "e00046",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -700,7 +715,7 @@
       "text": "Consumidor final"
     },
     {
-      "element_id": "e00046",
+      "element_id": "e00047",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -714,7 +729,7 @@
       "text": "1 - Sim"
     },
     {
-      "element_id": "e00047",
+      "element_id": "e00048",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -728,7 +743,7 @@
       "text": "Presença do Comprador"
     },
     {
-      "element_id": "e00048",
+      "element_id": "e00049",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -742,7 +757,7 @@
       "text": "1 - Operação presencial"
     },
     {
-      "element_id": "e00049",
+      "element_id": "e00050",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -756,7 +771,7 @@
       "text": "Emissão"
     },
     {
-      "element_id": "e00050",
+      "element_id": "e00051",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -770,7 +785,7 @@
       "text": "Processo"
     },
     {
-      "element_id": "e00051",
+      "element_id": "e00052",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -784,7 +799,7 @@
       "text": "0 - Emissão de NF-e com aplicativo do Contribuinte"
     },
     {
-      "element_id": "e00052",
+      "element_id": "e00053",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -798,7 +813,7 @@
       "text": "Versão do Processo"
     },
     {
-      "element_id": "e00053",
+      "element_id": "e00054",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -812,7 +827,7 @@
       "text": "4.01"
     },
     {
-      "element_id": "e00054",
+      "element_id": "e00055",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -826,7 +841,7 @@
       "text": "Tipo Emissão"
     },
     {
-      "element_id": "e00055",
+      "element_id": "e00056",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -840,7 +855,7 @@
       "text": "1 - Normal"
     },
     {
-      "element_id": "e00056",
+      "element_id": "e00057",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -854,7 +869,7 @@
       "text": "Finalidade"
     },
     {
-      "element_id": "e00057",
+      "element_id": "e00058",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -868,7 +883,7 @@
       "text": "1 - NF-e normal"
     },
     {
-      "element_id": "e00058",
+      "element_id": "e00059",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -882,7 +897,7 @@
       "text": "Natureza da Operação"
     },
     {
-      "element_id": "e00059",
+      "element_id": "e00060",
       "field_ids": [
         "natureza_operacao"
       ],
@@ -891,14 +906,14 @@
       "bbox": {
         "x": 14.002,
         "y": 156.586,
-        "w": 7.139,
+        "w": 27.584,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Venda"
+      "text": "Transferência entre filiais"
     },
     {
-      "element_id": "e00060",
+      "element_id": "e00061",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -912,7 +927,7 @@
       "text": "Tipo da Operação"
     },
     {
-      "element_id": "e00061",
+      "element_id": "e00062",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -926,7 +941,7 @@
       "text": "1 - Saída"
     },
     {
-      "element_id": "e00062",
+      "element_id": "e00063",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -940,7 +955,7 @@
       "text": "Forma de Pagamento"
     },
     {
-      "element_id": "e00063",
+      "element_id": "e00064",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -954,7 +969,7 @@
       "text": "0 - À vista"
     },
     {
-      "element_id": "e00064",
+      "element_id": "e00065",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -968,21 +983,21 @@
       "text": "Digest Value da NF-e"
     },
     {
-      "element_id": "e00065",
+      "element_id": "e00066",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 157.0,
         "y": 156.586,
-        "w": 34.444,
+        "w": 35.538,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "H9JPZ9rHrMCUQnu2bp6Z3fde"
+      "text": "KwsxH9JPZ9rHrMCUQnu2bp6Z"
     },
     {
-      "element_id": "e00066",
+      "element_id": "e00067",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -996,7 +1011,7 @@
       "text": "Situação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]"
     },
     {
-      "element_id": "e00067",
+      "element_id": "e00068",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1010,7 +1025,7 @@
       "text": "Eventos da NF-e"
     },
     {
-      "element_id": "e00068",
+      "element_id": "e00069",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1024,7 +1039,7 @@
       "text": "Autorizado o uso da NF-e"
     },
     {
-      "element_id": "e00069",
+      "element_id": "e00070",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1038,7 +1053,7 @@
       "text": "Protocolo"
     },
     {
-      "element_id": "e00070",
+      "element_id": "e00071",
       "field_ids": [
         "protocolo_autorizacao"
       ],
@@ -1051,10 +1066,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "100255801946811"
+      "text": "100257912484737"
     },
     {
-      "element_id": "e00071",
+      "element_id": "e00072",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1068,7 +1083,7 @@
       "text": "Data / Hora"
     },
     {
-      "element_id": "e00072",
+      "element_id": "e00073",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1079,10 +1094,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "27/09/2025 às 20:13:38-03:00"
+      "text": "19/11/2025 às 17:48:27-03:00"
     },
     {
-      "element_id": "e00073",
+      "element_id": "e00074",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1096,7 +1111,7 @@
       "text": "Dados do Emitente"
     },
     {
-      "element_id": "e00074",
+      "element_id": "e00075",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1110,21 +1125,21 @@
       "text": "Nome / Razão Social"
     },
     {
-      "element_id": "e00075",
+      "element_id": "e00076",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 14.002,
         "y": 199.586,
-        "w": 28.404,
+        "w": 28.132,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Comercial Correia EIRELI"
+      "text": "Comércio de Correia S.A."
     },
     {
-      "element_id": "e00076",
+      "element_id": "e00077",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1138,21 +1153,21 @@
       "text": "Nome Fantasia"
     },
     {
-      "element_id": "e00077",
+      "element_id": "e00078",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 105.999,
         "y": 199.586,
-        "w": 25.388,
+        "w": 27.176,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Comercial Aragão EPP"
+      "text": "Transportes Aragão S.A."
     },
     {
-      "element_id": "e00078",
+      "element_id": "e00079",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1166,21 +1181,21 @@
       "text": "CNPJ"
     },
     {
-      "element_id": "e00079",
+      "element_id": "e00080",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 14.002,
         "y": 208.088,
-        "w": 22.647,
+        "w": 21.413,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "8Z.NZ2.IXV/0001-10"
+      "text": "I5.8ZN.Z2I/0001-90"
     },
     {
-      "element_id": "e00080",
+      "element_id": "e00081",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1194,7 +1209,7 @@
       "text": "Endereço"
     },
     {
-      "element_id": "e00081",
+      "element_id": "e00082",
       "field_ids": [
         "emit_endereco_logradouro"
       ],
@@ -1203,14 +1218,14 @@
       "bbox": {
         "x": 105.999,
         "y": 208.088,
-        "w": 24.156,
+        "w": 22.783,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Jardim da Rosa, 1933"
+      "text": "Jardim da Rosa, 775"
     },
     {
-      "element_id": "e00082",
+      "element_id": "e00083",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1224,7 +1239,7 @@
       "text": "Bairro / Distrito"
     },
     {
-      "element_id": "e00083",
+      "element_id": "e00084",
       "field_ids": [
         "emit_endereco_bairro"
       ],
@@ -1240,7 +1255,7 @@
       "text": "Braúnas"
     },
     {
-      "element_id": "e00084",
+      "element_id": "e00085",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1254,7 +1269,7 @@
       "text": "CEP"
     },
     {
-      "element_id": "e00085",
+      "element_id": "e00086",
       "field_ids": [
         "emit_endereco_cep"
       ],
@@ -1270,7 +1285,7 @@
       "text": "68719-139"
     },
     {
-      "element_id": "e00086",
+      "element_id": "e00087",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1284,7 +1299,7 @@
       "text": "Município"
     },
     {
-      "element_id": "e00087",
+      "element_id": "e00088",
       "field_ids": [
         "emit_endereco_municipio"
       ],
@@ -1293,14 +1308,14 @@
       "bbox": {
         "x": 14.002,
         "y": 225.085,
-        "w": 34.18,
+        "w": 26.633,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3200169 - Água Doce do Norte"
+      "text": "5107263 - Santo Afonso"
     },
     {
-      "element_id": "e00088",
+      "element_id": "e00089",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1314,7 +1329,7 @@
       "text": "Telefone"
     },
     {
-      "element_id": "e00089",
+      "element_id": "e00090",
       "field_ids": [
         "emit_fone"
       ],
@@ -1330,7 +1345,7 @@
       "text": "(81) 94433-0904"
     },
     {
-      "element_id": "e00090",
+      "element_id": "e00091",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1344,21 +1359,21 @@
       "text": "UF"
     },
     {
-      "element_id": "e00091",
+      "element_id": "e00092",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 14.002,
         "y": 233.587,
-        "w": 3.294,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "ES"
+      "text": "MT"
     },
     {
-      "element_id": "e00092",
+      "element_id": "e00093",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1372,7 +1387,7 @@
       "text": "Inscrição Estadual"
     },
     {
-      "element_id": "e00093",
+      "element_id": "e00094",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1386,7 +1401,7 @@
       "text": "494472114236"
     },
     {
-      "element_id": "e00094",
+      "element_id": "e00095",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1400,7 +1415,7 @@
       "text": "Dados do Destinatário / Remetente"
     },
     {
-      "element_id": "e00095",
+      "element_id": "e00096",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1414,21 +1429,21 @@
       "text": "Nome / Razão Social"
     },
     {
-      "element_id": "e00096",
+      "element_id": "e00097",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 22.587,
-        "w": 20.721,
+        "w": 28.132,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Sra. Carolina Pires"
+      "text": "Comércio de Correia S.A."
     },
     {
-      "element_id": "e00097",
+      "element_id": "e00098",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1442,21 +1457,21 @@
       "text": "CNPJ / CPF"
     },
     {
-      "element_id": "e00098",
+      "element_id": "e00099",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 105.999,
         "y": 22.587,
-        "w": 17.298,
+        "w": 21.413,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "686.113.216-03"
+      "text": "I5.8ZN.Z2I/0035-39"
     },
     {
-      "element_id": "e00099",
+      "element_id": "e00100",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1470,7 +1485,7 @@
       "text": "Endereço"
     },
     {
-      "element_id": "e00100",
+      "element_id": "e00101",
       "field_ids": [
         "dest_endereco_logradouro"
       ],
@@ -1479,14 +1494,14 @@
       "bbox": {
         "x": 14.002,
         "y": 31.085,
-        "w": 19.765,
+        "w": 23.746,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Setor Vieira, 1398"
+      "text": "Largo de Ramos, 469"
     },
     {
-      "element_id": "e00101",
+      "element_id": "e00102",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1500,7 +1515,7 @@
       "text": "Bairro / Distrito"
     },
     {
-      "element_id": "e00102",
+      "element_id": "e00103",
       "field_ids": [
         "dest_endereco_bairro"
       ],
@@ -1509,14 +1524,14 @@
       "bbox": {
         "x": 105.999,
         "y": 31.085,
-        "w": 22.19,
+        "w": 11.668,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Boa União 1ª Seção"
+      "text": "Esplanada"
     },
     {
-      "element_id": "e00103",
+      "element_id": "e00104",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1530,7 +1545,7 @@
       "text": "CEP"
     },
     {
-      "element_id": "e00104",
+      "element_id": "e00105",
       "field_ids": [
         "dest_endereco_cep"
       ],
@@ -1543,10 +1558,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "74826-970"
+      "text": "15319-395"
     },
     {
-      "element_id": "e00105",
+      "element_id": "e00106",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1560,7 +1575,7 @@
       "text": "Município"
     },
     {
-      "element_id": "e00106",
+      "element_id": "e00107",
       "field_ids": [
         "dest_endereco_municipio"
       ],
@@ -1569,14 +1584,14 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 31.703,
+        "w": 25.67,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3201902 - Domingos Martins"
+      "text": "5107578 - Rondolândia"
     },
     {
-      "element_id": "e00107",
+      "element_id": "e00108",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1590,7 +1605,7 @@
       "text": "Telefone"
     },
     {
-      "element_id": "e00108",
+      "element_id": "e00109",
       "field_ids": [
         "dest_fone"
       ],
@@ -1599,14 +1614,14 @@
       "bbox": {
         "x": 14.002,
         "y": 48.085,
-        "w": 16.884,
+        "w": 18.257,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(21) 3444-9161"
+      "text": "(61) 92884-4060"
     },
     {
-      "element_id": "e00109",
+      "element_id": "e00110",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1620,21 +1635,21 @@
       "text": "UF"
     },
     {
-      "element_id": "e00110",
+      "element_id": "e00111",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 105.999,
         "y": 48.085,
-        "w": 3.294,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "ES"
+      "text": "MT"
     },
     {
-      "element_id": "e00111",
+      "element_id": "e00112",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1648,7 +1663,7 @@
       "text": "Dados dos Produtos e Serviços"
     },
     {
-      "element_id": "e00112",
+      "element_id": "e00113",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1662,7 +1677,7 @@
       "text": "Item 1 - Cód."
     },
     {
-      "element_id": "e00113",
+      "element_id": "e00114",
       "field_ids": [
         "item_1_codigo"
       ],
@@ -1671,14 +1686,14 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 10.019,
+        "w": 11.942,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "PAR-783"
+      "text": "SKU85611"
     },
     {
-      "element_id": "e00114",
+      "element_id": "e00115",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1692,7 +1707,7 @@
       "text": "Descrição"
     },
     {
-      "element_id": "e00115",
+      "element_id": "e00116",
       "field_ids": [
         "item_1_descricao"
       ],
@@ -1701,14 +1716,14 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 16.748,
+        "w": 101.403,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Parafuso Latão"
+      "text": "PRODUTOS CERÂMICOS REFRATÁRIOS (POR EXEMPLO DE CARBONETO DE SILÍCIO"
     },
     {
-      "element_id": "e00116",
+      "element_id": "e00117",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1722,7 +1737,7 @@
       "text": "NCM"
     },
     {
-      "element_id": "e00117",
+      "element_id": "e00118",
       "field_ids": [
         "item_1_ncm"
       ],
@@ -1735,10 +1750,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "73184234"
+      "text": "69039091"
     },
     {
-      "element_id": "e00118",
+      "element_id": "e00119",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1752,7 +1767,7 @@
       "text": "CFOP"
     },
     {
-      "element_id": "e00119",
+      "element_id": "e00120",
       "field_ids": [
         "item_1_cfop"
       ],
@@ -1765,10 +1780,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5102"
+      "text": "5152"
     },
     {
-      "element_id": "e00120",
+      "element_id": "e00121",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1782,21 +1797,21 @@
       "text": "Unid."
     },
     {
-      "element_id": "e00121",
+      "element_id": "e00122",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 140.0,
         "y": 69.587,
-        "w": 2.057,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "UN"
     },
     {
-      "element_id": "e00122",
+      "element_id": "e00123",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1810,7 +1825,7 @@
       "text": "Qtd."
     },
     {
-      "element_id": "e00123",
+      "element_id": "e00124",
       "field_ids": [
         "item_1_qtd"
       ],
@@ -1819,14 +1834,14 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "62,0000"
+      "text": "255,0000"
     },
     {
-      "element_id": "e00124",
+      "element_id": "e00125",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1840,21 +1855,21 @@
       "text": "Valor(R$)"
     },
     {
-      "element_id": "e00125",
+      "element_id": "e00126",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 176.001,
         "y": 69.587,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "89.324,02"
+      "text": "1.494,30"
     },
     {
-      "element_id": "e00126",
+      "element_id": "e00127",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1868,7 +1883,7 @@
       "text": "Valor Unitário Comercial"
     },
     {
-      "element_id": "e00127",
+      "element_id": "e00128",
       "field_ids": [
         "item_1_vunit"
       ],
@@ -1877,14 +1892,14 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 12.357,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.440,7100"
+      "text": "5,8600"
     },
     {
-      "element_id": "e00128",
+      "element_id": "e00129",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1898,7 +1913,7 @@
       "text": "Código EAN Comercial"
     },
     {
-      "element_id": "e00129",
+      "element_id": "e00130",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1912,7 +1927,7 @@
       "text": "SEM GTIN"
     },
     {
-      "element_id": "e00130",
+      "element_id": "e00131",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1926,21 +1941,21 @@
       "text": "Unidade Tributável"
     },
     {
-      "element_id": "e00131",
+      "element_id": "e00132",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 103.999,
         "y": 78.086,
-        "w": 2.057,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "M"
+      "text": "UN"
     },
     {
-      "element_id": "e00132",
+      "element_id": "e00133",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1954,21 +1969,21 @@
       "text": "Quantidade Tributável"
     },
     {
-      "element_id": "e00133",
+      "element_id": "e00134",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "62,0000"
+      "text": "255,0000"
     },
     {
-      "element_id": "e00134",
+      "element_id": "e00135",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1982,7 +1997,7 @@
       "text": "Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)"
     },
     {
-      "element_id": "e00135",
+      "element_id": "e00136",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -1996,23 +2011,21 @@
       "text": "Base de Cálculo ICMS"
     },
     {
-      "element_id": "e00136",
-      "field_ids": [
-        "total_vbc"
-      ],
-      "role": "content",
+      "element_id": "e00137",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 99.587,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "34.738,11"
+      "text": "1.494,30"
     },
     {
-      "element_id": "e00137",
+      "element_id": "e00138",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2026,9 +2039,11 @@
       "text": "Valor do ICMS"
     },
     {
-      "element_id": "e00138",
+      "element_id": "e00139",
       "field_ids": [
         "total_vicms",
+        "total_vtottrib",
+        "vol_qvol",
         "item_1_vicms"
       ],
       "role": "content",
@@ -2036,14 +2051,14 @@
       "bbox": {
         "x": 60.0,
         "y": 99.587,
-        "w": 9.611,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5.905,48"
+      "text": "254,03"
     },
     {
-      "element_id": "e00139",
+      "element_id": "e00140",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2057,9 +2072,11 @@
       "text": "Base de Cálculo ICMS ST"
     },
     {
-      "element_id": "e00140",
-      "field_ids": [],
-      "role": "unlabeled",
+      "element_id": "e00141",
+      "field_ids": [
+        "item_1_cst"
+      ],
+      "role": "content",
       "page": 2,
       "bbox": {
         "x": 105.999,
@@ -2071,7 +2088,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00141",
+      "element_id": "e00142",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2085,7 +2102,7 @@
       "text": "Valor ICMS Substituição"
     },
     {
-      "element_id": "e00142",
+      "element_id": "e00143",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2099,7 +2116,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00143",
+      "element_id": "e00144",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2113,21 +2130,21 @@
       "text": "Valor Total dos Produtos"
     },
     {
-      "element_id": "e00144",
+      "element_id": "e00145",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 108.086,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "89.324,02"
+      "text": "1.494,30"
     },
     {
-      "element_id": "e00145",
+      "element_id": "e00146",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2141,7 +2158,7 @@
       "text": "Valor do Frete"
     },
     {
-      "element_id": "e00146",
+      "element_id": "e00147",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2155,7 +2172,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00147",
+      "element_id": "e00148",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2169,7 +2186,7 @@
       "text": "Valor do Seguro"
     },
     {
-      "element_id": "e00148",
+      "element_id": "e00149",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2183,7 +2200,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00149",
+      "element_id": "e00150",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2197,7 +2214,7 @@
       "text": "Outras Despesas"
     },
     {
-      "element_id": "e00150",
+      "element_id": "e00151",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2211,7 +2228,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00151",
+      "element_id": "e00152",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2225,7 +2242,7 @@
       "text": "Valor Total do IPI"
     },
     {
-      "element_id": "e00152",
+      "element_id": "e00153",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2239,7 +2256,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00153",
+      "element_id": "e00154",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2253,21 +2270,21 @@
       "text": "Valor Total da NFe"
     },
     {
-      "element_id": "e00154",
+      "element_id": "e00155",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 60.0,
         "y": 116.588,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "89.324,02"
+      "text": "1.494,30"
     },
     {
-      "element_id": "e00155",
+      "element_id": "e00156",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2281,7 +2298,7 @@
       "text": "Valor Total dos Descontos"
     },
     {
-      "element_id": "e00156",
+      "element_id": "e00157",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2295,7 +2312,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00157",
+      "element_id": "e00158",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2309,21 +2326,21 @@
       "text": "Valor do PIS / COFINS"
     },
     {
-      "element_id": "e00158",
+      "element_id": "e00159",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 152.001,
         "y": 116.588,
-        "w": 19.222,
+        "w": 11.671,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "580,61 / 2.679,72"
+      "text": "0,00 / 0,00"
     },
     {
-      "element_id": "e00159",
+      "element_id": "e00160",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2337,7 +2354,7 @@
       "text": "Informações Adicionais"
     },
     {
-      "element_id": "e00160",
+      "element_id": "e00161",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2351,21 +2368,21 @@
       "text": "Descrição"
     },
     {
-      "element_id": "e00161",
+      "element_id": "e00162",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 138.086,
-        "w": 72.056,
+        "w": 77.14,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Não gera direito a crédito fiscal de IPI. Valor aproximado dos tribu"
+      "text": "Referente ao contrato 631524. Prazo para reclamação de avarias: 7 di"
     },
     {
-      "element_id": "e00162",
+      "element_id": "e00163",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2383,39 +2400,39 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2509-8Z.NZ2.IXV/0001-10-55-101-000.458.105-119.244.919-8\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n458105\nData de Emissão\n27/09/2025 20:07:07-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n458105\nData de Emissão\n27/09/2025 20:07:07-03:00\nData Saída/Entrada\n27/09/2025\nValor Total da Nota\n89.324,02\nEmitente\nCNPJ\n8Z.NZ2.IXV/0001-10\nNome / Razão Social\nComercial Correia EIRELI\nInscrição Estadual\n494472114236\nUF\nES\nDestinatário\nCPF\n686.113.216-03\nNome / Razão Social\nSra. Carolina Pires\nInscrição Estadual\nUF\nES\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nH9JPZ9rHrMCUQnu2bp6Z3fde\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100255801946811\nData / Hora\n27/09/2025 às 20:13:38-03:00\nDados do Emitente\nNome / Razão Social\nComercial Correia EIRELI\nNome Fantasia\nComercial Aragão EPP\nCNPJ\n8Z.NZ2.IXV/0001-10\nEndereço\nJardim da Rosa, 1933\nBairro / Distrito\nBraúnas\nCEP\n68719-139\nMunicípio\n3200169 - Água Doce do Norte\nTelefone\n(81) 94433-0904\nUF\nES\nInscrição Estadual\n494472114236\n\nDados do Destinatário / Remetente\nNome / Razão Social\nSra. Carolina Pires\nCNPJ / CPF\n686.113.216-03\nEndereço\nSetor Vieira, 1398\nBairro / Distrito\nBoa União 1ª Seção\nCEP\n74826-970\nMunicípio\n3201902 - Domingos Martins\nTelefone\n(21) 3444-9161\nUF\nES\nDados dos Produtos e Serviços\nItem 1 - Cód.\nPAR-783\nDescrição\nParafuso Latão\nNCM\n73184234\nCFOP\n5102\nUnid.\nM\nQtd.\n62,0000\nValor(R$)\n89.324,02\nValor Unitário Comercial\n1.440,7100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n62,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n34.738,11\nValor do ICMS\n5.905,48\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n89.324,02\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n89.324,02\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n580,61 / 2.679,72\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Valor aproximado dos tribu\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2511-I5.8ZN.Z2I/0001-90-55-003-000.791.399-109.754.742-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n791399\nData de Emissão\n19/11/2025 17:47:14-03:00\nDados Básicos\nModelo\n55\nSérie\n3\nNúmero\n791399\nData de Emissão\n19/11/2025 17:47:14-03:00\nData Saída/Entrada\n19/11/2025\nValor Total da Nota\n1.494,30\nEmitente\nCNPJ\nI5.8ZN.Z2I/0001-90\nNome / Razão Social\nComércio de Correia S.A.\nInscrição Estadual\n494472114236\nUF\nMT\nDestinatário\nCNPJ\nI5.8ZN.Z2I/0035-39\nNome / Razão Social\nComércio de Correia S.A.\nInscrição Estadual\n117776546751\nUF\nMT\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nTransferência entre filiais\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nKwsxH9JPZ9rHrMCUQnu2bp6Z\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100257912484737\nData / Hora\n19/11/2025 às 17:48:27-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Correia S.A.\nNome Fantasia\nTransportes Aragão S.A.\nCNPJ\nI5.8ZN.Z2I/0001-90\nEndereço\nJardim da Rosa, 775\nBairro / Distrito\nBraúnas\nCEP\n68719-139\nMunicípio\n5107263 - Santo Afonso\nTelefone\n(81) 94433-0904\nUF\nMT\nInscrição Estadual\n494472114236\n\nDados do Destinatário / Remetente\nNome / Razão Social\nComércio de Correia S.A.\nCNPJ / CPF\nI5.8ZN.Z2I/0035-39\nEndereço\nLargo de Ramos, 469\nBairro / Distrito\nEsplanada\nCEP\n15319-395\nMunicípio\n5107578 - Rondolândia\nTelefone\n(61) 92884-4060\nUF\nMT\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU85611\nDescrição\nPRODUTOS CERÂMICOS REFRATÁRIOS (POR EXEMPLO DE CARBONETO DE SILÍCIO\nNCM\n69039091\nCFOP\n5152\nUnid.\nUN\nQtd.\n255,0000\nValor(R$)\n1.494,30\nValor Unitário Comercial\n5,8600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n255,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n1.494,30\nValor do ICMS\n254,03\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n1.494,30\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n1.494,30\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nReferente ao contrato 631524. Prazo para reclamação de avarias: 7 di\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2509-8Z.NZ2.IXV/0001-10-55-101-000.458.105-119.244.919-8\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n458105\nData de Emissão\n27/09/2025 20:07:07-03:00\nDados Básicos\nModelo\n55\nSérie\n101\nNúmero\n458105\nData de Emissão\n27/09/2025 20:07:07-03:00\nData Saída/Entrada\n27/09/2025\nValor Total da Nota\n89.324,02\nEmitente\nCNPJ\n8Z.NZ2.IXV/0001-10\nNome / Razão Social\nComercial Correia EIRELI\nInscrição Estadual\n494472114236\nUF\nES\nDestinatário\nCPF\n686.113.216-03\nNome / Razão Social\nSra. Carolina Pires\nInscrição Estadual\nUF\nES\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nH9JPZ9rHrMCUQnu2bp6Z3fde\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100255801946811\nData / Hora\n27/09/2025 às 20:13:38-03:00\nDados do Emitente\nNome / Razão Social\nComercial Correia EIRELI\nNome Fantasia\nComercial Aragão EPP\nCNPJ\n8Z.NZ2.IXV/0001-10\nEndereço\nJardim da Rosa, 1933\nBairro / Distrito\nBraúnas\nCEP\n68719-139\nMunicípio\n3200169 - Água Doce do Norte\nTelefone\n(81) 94433-0904\nUF\nES\nInscrição Estadual\n494472114236\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2511-I5.8ZN.Z2I/0001-90-55-003-000.791.399-109.754.742-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n791399\nData de Emissão\n19/11/2025 17:47:14-03:00\nDados Básicos\nModelo\n55\nSérie\n3\nNúmero\n791399\nData de Emissão\n19/11/2025 17:47:14-03:00\nData Saída/Entrada\n19/11/2025\nValor Total da Nota\n1.494,30\nEmitente\nCNPJ\nI5.8ZN.Z2I/0001-90\nNome / Razão Social\nComércio de Correia S.A.\nInscrição Estadual\n494472114236\nUF\nMT\nDestinatário\nCNPJ\nI5.8ZN.Z2I/0035-39\nNome / Razão Social\nComércio de Correia S.A.\nInscrição Estadual\n117776546751\nUF\nMT\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nTransferência entre filiais\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nKwsxH9JPZ9rHrMCUQnu2bp6Z\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100257912484737\nData / Hora\n19/11/2025 às 17:48:27-03:00\nDados do Emitente\nNome / Razão Social\nComércio de Correia S.A.\nNome Fantasia\nTransportes Aragão S.A.\nCNPJ\nI5.8ZN.Z2I/0001-90\nEndereço\nJardim da Rosa, 775\nBairro / Distrito\nBraúnas\nCEP\n68719-139\nMunicípio\n5107263 - Santo Afonso\nTelefone\n(81) 94433-0904\nUF\nMT\nInscrição Estadual\n494472114236\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nSra. Carolina Pires\nCNPJ / CPF\n686.113.216-03\nEndereço\nSetor Vieira, 1398\nBairro / Distrito\nBoa União 1ª Seção\nCEP\n74826-970\nMunicípio\n3201902 - Domingos Martins\nTelefone\n(21) 3444-9161\nUF\nES\nDados dos Produtos e Serviços\nItem 1 - Cód.\nPAR-783\nDescrição\nParafuso Latão\nNCM\n73184234\nCFOP\n5102\nUnid.\nM\nQtd.\n62,0000\nValor(R$)\n89.324,02\nValor Unitário Comercial\n1.440,7100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM\nQuantidade Tributável\n62,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n34.738,11\nValor do ICMS\n5.905,48\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n89.324,02\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n89.324,02\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n580,61 / 2.679,72\nInformações Adicionais\nDescrição\nNão gera direito a crédito fiscal de IPI. Valor aproximado dos tribu\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nComércio de Correia S.A.\nCNPJ / CPF\nI5.8ZN.Z2I/0035-39\nEndereço\nLargo de Ramos, 469\nBairro / Distrito\nEsplanada\nCEP\n15319-395\nMunicípio\n5107578 - Rondolândia\nTelefone\n(61) 92884-4060\nUF\nMT\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU85611\nDescrição\nPRODUTOS CERÂMICOS REFRATÁRIOS (POR EXEMPLO DE CARBONETO DE SILÍCIO\nNCM\n69039091\nCFOP\n5152\nUnid.\nUN\nQtd.\n255,0000\nValor(R$)\n1.494,30\nValor Unitário Comercial\n5,8600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n255,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n1.494,30\nValor do ICMS\n254,03\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n1.494,30\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n1.494,30\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nReferente ao contrato 631524. Prazo para reclamação de avarias: 7 di\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 53,
-    "fields_matched_to_bbox": 36,
-    "match_rate": 0.679
+    "fields_total": 50,
+    "fields_matched_to_bbox": 39,
+    "match_rate": 0.78
   },
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "8ZNZ2IXV000110",
-        "raw_value": "8ZNZ2IXV000110",
+        "value": "I58ZNZ2I000190",
+        "raw_value": "I58ZNZ2I000190",
         "bbox_ref": "e00028"
       },
       "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Comercial Correia EIRELI",
-        "raw_value": "Comercial Correia EIRELI",
+        "value": "Comércio de Correia S.A.",
+        "raw_value": "Comércio de Correia S.A.",
         "bbox_ref": "e00030"
       },
       "fantasy_name": {
-        "value": "Comercial Aragão EPP",
-        "raw_value": "Comercial Aragão EPP",
+        "value": "Transportes Aragão S.A.",
+        "raw_value": "Transportes Aragão S.A.",
         "bbox_ref": null
       },
       "state_registration": {
@@ -2428,78 +2445,82 @@
         "street": {
           "value": "Jardim da Rosa",
           "raw_value": "Jardim da Rosa",
-          "bbox_ref": "e00081"
+          "bbox_ref": "e00082"
         },
         "number": {
-          "value": "1933",
-          "raw_value": "1933",
+          "value": "775",
+          "raw_value": "775",
           "bbox_ref": null
         },
         "neighborhood": {
           "value": "Braúnas",
           "raw_value": "Braúnas",
-          "bbox_ref": "e00083"
+          "bbox_ref": "e00084"
         },
         "municipality": {
-          "value": "Água Doce do Norte",
-          "raw_value": "Água Doce do Norte",
-          "bbox_ref": "e00087"
+          "value": "Santo Afonso",
+          "raw_value": "Santo Afonso",
+          "bbox_ref": "e00088"
         },
         "uf": {
-          "value": "ES",
-          "raw_value": "ES",
+          "value": "MT",
+          "raw_value": "MT",
           "bbox_ref": "e00034"
         },
         "cep": {
           "value": "68719139",
           "raw_value": "68719139",
-          "bbox_ref": "e00085"
+          "bbox_ref": "e00086"
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "68611321603",
-        "raw_value": "68611321603",
+        "value": "I58ZNZ2I003539",
+        "raw_value": "I58ZNZ2I003539",
         "bbox_ref": "e00037"
       },
-      "tax_id_type": "cpf",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Sra. Carolina Pires",
-        "raw_value": "Sra. Carolina Pires",
-        "bbox_ref": "e00039"
+        "value": "Comércio de Correia S.A.",
+        "raw_value": "Comércio de Correia S.A.",
+        "bbox_ref": "e00030"
       },
-      "state_registration": null,
+      "state_registration": {
+        "value": "117776546751",
+        "raw_value": "117776546751",
+        "bbox_ref": "e00041"
+      },
       "address": {
         "street": {
-          "value": "Setor Vieira",
-          "raw_value": "Setor Vieira",
-          "bbox_ref": "e00100"
+          "value": "Largo de Ramos",
+          "raw_value": "Largo de Ramos",
+          "bbox_ref": "e00101"
         },
         "number": {
-          "value": "1398",
-          "raw_value": "1398",
+          "value": "469",
+          "raw_value": "469",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Boa União 1ª Seção",
-          "raw_value": "Boa União 1ª Seção",
-          "bbox_ref": "e00102"
+          "value": "Esplanada",
+          "raw_value": "Esplanada",
+          "bbox_ref": "e00103"
         },
         "municipality": {
-          "value": "Domingos Martins",
-          "raw_value": "Domingos Martins",
-          "bbox_ref": "e00106"
+          "value": "Rondolândia",
+          "raw_value": "Rondolândia",
+          "bbox_ref": "e00107"
         },
         "uf": {
-          "value": "ES",
-          "raw_value": "ES",
+          "value": "MT",
+          "raw_value": "MT",
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "74826970",
-          "raw_value": "74826970",
-          "bbox_ref": "e00104"
+          "value": "15319395",
+          "raw_value": "15319395",
+          "bbox_ref": "e00105"
         }
       }
     },
@@ -2507,23 +2528,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "458105",
-        "raw_value": "458105",
+        "value": "791399",
+        "raw_value": "791399",
         "bbox_ref": "e00010"
       },
       "series": {
-        "value": "101",
-        "raw_value": "101",
+        "value": "3",
+        "raw_value": "3",
         "bbox_ref": "e00017"
       },
       "issue_date": {
-        "value": "2025-09-27T20:07:07-03:00",
-        "raw_value": "2025-09-27T20:07:07-03:00",
+        "value": "2025-11-19T17:47:14-03:00",
+        "raw_value": "2025-11-19T17:47:14-03:00",
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "0025098ZNZ2IXV000110551010004581051192449198",
-        "raw_value": "0025098ZNZ2IXV000110551010004581051192449198",
+        "value": "002511I58ZNZ2I000190550030007913991097547421",
+        "raw_value": "002511I58ZNZ2I000190550030007913991097547421",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2532,36 +2553,40 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
-        "bbox_ref": "e00059"
+        "value": "Transferência entre filiais",
+        "raw_value": "Transferência entre filiais",
+        "bbox_ref": "e00060"
       },
+      "operation": "transferencia",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100255801946811",
-        "raw_value": "100255801946811",
-        "bbox_ref": "e00070"
+        "value": "100257912484737",
+        "raw_value": "100257912484737",
+        "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "89324.02",
-        "raw_value": 89324.02,
+        "value": "1494.30",
+        "raw_value": 1494.3,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "89324.02",
-        "raw_value": 89324.02,
+        "value": "1494.30",
+        "raw_value": 1494.3,
         "bbox_ref": "e00025"
       },
       "icms_base": {
-        "value": "34738.11",
-        "raw_value": 34738.11,
-        "bbox_ref": "e00136"
+        "value": "1494.30",
+        "raw_value": 1494.3,
+        "bbox_ref": "e00025"
       },
       "icms_total": {
-        "value": "5905.48",
-        "raw_value": 5905.48,
-        "bbox_ref": "e00138"
+        "value": "254.03",
+        "raw_value": 254.03,
+        "bbox_ref": "e00139"
       },
       "icms_st_base": {
         "value": "0.00",
@@ -2599,8 +2624,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "32067.55",
-        "raw_value": 32067.55,
+        "value": "254.03",
+        "raw_value": 254.03,
+        "bbox_ref": "e00139"
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2617,144 +2652,120 @@
     "carrier": {
       "freight_mode": "0",
       "tax_id": {
-        "value": "LOOWKQY3000233",
-        "raw_value": "LOOWKQY3000233",
+        "value": "43566856809634",
+        "raw_value": "43566856809634",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj_alnum",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "Transportes Rocha ME",
-        "raw_value": "Transportes Rocha ME",
+        "value": "Transportes Freitas EIRELI",
+        "raw_value": "Transportes Freitas EIRELI",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "153258690466",
-        "raw_value": "153258690466",
+        "value": "070929294172",
+        "raw_value": "070929294172",
         "bbox_ref": null
       },
       "address": {
-        "value": "Condomínio de da Mata, 132",
-        "raw_value": "Condomínio de da Mata, 132",
+        "value": "Parque de Teixeira, 1265",
+        "raw_value": "Parque de Teixeira, 1265",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "Ribeirão Claro",
-        "raw_value": "Ribeirão Claro",
+        "value": "Seropédica",
+        "raw_value": "Seropédica",
         "bbox_ref": null
       },
       "vehicle_plate": {
-        "value": "QBC6I94",
-        "raw_value": "QBC6I94",
+        "value": "CMI6Q51",
+        "raw_value": "CMI6Q51",
         "bbox_ref": null
       },
       "volumes": {
         "quantity": {
-          "value": "107",
-          "raw_value": "107",
-          "bbox_ref": null
+          "value": "25",
+          "raw_value": "25",
+          "bbox_ref": "e00139"
         },
         "species": {
-          "value": "CAIXA",
-          "raw_value": "CAIXA",
+          "value": "PACOTE",
+          "raw_value": "PACOTE",
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "108.136",
-          "raw_value": "108.136",
+          "value": "637.205",
+          "raw_value": "637.205",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "101.977",
-          "raw_value": "101.977",
+          "value": "560.246",
+          "raw_value": "560.246",
           "bbox_ref": null
         }
       }
     },
-    "billing": {
-      "invoice_number": {
-        "value": "458105/1",
-        "raw_value": "458105/1",
-        "bbox_ref": "e00005"
-      },
-      "installments": [
-        {
-          "number": "001",
-          "due_date": "2025-10-27",
-          "value": "29774.67",
-          "bbox_ref": null
-        },
-        {
-          "number": "002",
-          "due_date": "2025-11-11",
-          "value": "29774.67",
-          "bbox_ref": null
-        },
-        {
-          "number": "003",
-          "due_date": "2025-11-26",
-          "value": "29774.68",
-          "bbox_ref": null
-        }
-      ]
-    },
+    "billing": null,
     "items": [
       {
         "index": 1,
         "code": {
-          "value": "PAR-783",
-          "raw_value": "PAR-783",
-          "bbox_ref": "e00113"
+          "value": "SKU85611",
+          "raw_value": "SKU85611",
+          "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Parafuso Latão",
-          "raw_value": "Parafuso Latão",
-          "bbox_ref": "e00115"
+          "value": "PRODUTOS CERÂMICOS REFRATÁRIOS (POR EXEMPLO DE CARBONETO DE SILÍCIO",
+          "raw_value": "PRODUTOS CERÂMICOS REFRATÁRIOS (POR EXEMPLO DE CARBONETO DE SILÍCIO",
+          "bbox_ref": "e00116"
         },
         "ncm": {
-          "value": "73184234",
-          "raw_value": "73184234",
-          "bbox_ref": "e00117"
+          "value": "69039091",
+          "raw_value": "69039091",
+          "bbox_ref": "e00118"
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": "e00119"
+          "value": "5152",
+          "raw_value": "5152",
+          "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "020",
-          "raw_value": "020",
-          "bbox_ref": null
+          "value": "000",
+          "raw_value": "000",
+          "bbox_ref": "e00141"
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "62.0000",
-          "raw_value": 62.0,
-          "bbox_ref": "e00123"
+          "value": "255.0000",
+          "raw_value": 255.0,
+          "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "1440.7100000000",
-          "raw_value": 1440.71,
-          "bbox_ref": "e00127"
+          "value": "5.8600000000",
+          "raw_value": 5.86,
+          "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "89324.02",
-          "raw_value": 89324.02,
+          "value": "1494.30",
+          "raw_value": 1494.3,
           "bbox_ref": "e00025"
         },
         "icms_value": {
-          "value": "5905.48",
-          "raw_value": 5905.48,
-          "bbox_ref": "e00138"
+          "value": "254.03",
+          "raw_value": 254.03,
+          "bbox_ref": "e00139"
         },
         "ipi_value": {
           "value": "0.00",
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

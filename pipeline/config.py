@@ -5,11 +5,16 @@ gerar nesta rodada")."""
 from dataclasses import dataclass, field
 
 
+def _all_doctypes() -> list:
+    # registro único de tipos: um tipo novo entra no --all automaticamente
+    from pipeline.registry import DOCTYPES
+
+    return list(DOCTYPES)
+
+
 @dataclass
 class RunConfig:
-    doctypes: list = field(
-        default_factory=lambda: ["danfe", "dacte", "damdfe", "danfse", "dacce", "nfe_portal"]
-    )
+    doctypes: list = field(default_factory=_all_doctypes)
     count: int = 100
     seed: int = 42
     workers: int = 4
