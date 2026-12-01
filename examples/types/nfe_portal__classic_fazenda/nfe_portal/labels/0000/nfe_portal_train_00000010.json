@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000010",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000010.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000010.pdf",
@@ -43,7 +43,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "08/08/2023"
+      "text": "25/03/2025"
     },
     {
       "element_id": "e00001",
@@ -115,7 +115,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2308-12.417.969/7804-84-55-010-000.763.061-127.068.074-5"
+      "text": "00-2503-91.241.796/9780-68-55-010-000.744.545-123.810.612-3"
     },
     {
       "element_id": "e00006",
@@ -131,7 +131,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "763061"
+      "text": "744545"
     },
     {
       "element_id": "e00007",
@@ -287,7 +287,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "763061"
+      "text": "744545"
     },
     {
       "element_id": "e00018",
@@ -301,7 +301,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "08/08/2023 21:43:08-03:00"
+      "text": "25/03/2025 06:12:06-03:00"
     },
     {
       "element_id": "e00019",
@@ -315,7 +315,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "08/08/2023 21:43:08-03:00"
+      "text": "25/03/2025 06:12:06-03:00"
     },
     {
       "element_id": "e00020",
@@ -327,11 +327,11 @@
       "bbox": {
         "x": 162.5,
         "y": 47.448,
-        "w": 13.24,
+        "w": 11.769,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "202.558,35"
+      "text": "48.879,12"
     },
     {
       "element_id": "e00021",
@@ -417,23 +417,24 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "12.417.969/7804-84"
+      "text": "91.241.796/9780-68"
     },
     {
       "element_id": "e00027",
       "field_ids": [
-        "emit_xNome"
+        "emit_xNome",
+        "dest_xNome"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 55.499,
         "y": 70.551,
-        "w": 34.999,
+        "w": 36.468,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Transportes Montenegro EPP"
+      "text": "Transportes Montenegro LTDA"
     },
     {
       "element_id": "e00028",
@@ -454,19 +455,18 @@
     {
       "element_id": "e00029",
       "field_ids": [
-        "emit_endereco_uf",
-        "dest_endereco_uf"
+        "emit_endereco_uf"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 181.501,
         "y": 70.551,
-        "w": 3.969,
+        "w": 4.262,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "MA"
+      "text": "MG"
     },
     {
       "element_id": "e00030",
@@ -552,23 +552,21 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "89.366.218/1661-42"
+      "text": "91.241.796/0035-72"
     },
     {
       "element_id": "e00036",
-      "field_ids": [
-        "dest_xNome"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 55.499,
         "y": 93.651,
-        "w": 32.205,
+        "w": 36.468,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Atacado de Carvalho LTDA"
+      "text": "Transportes Montenegro LTDA"
     },
     {
       "element_id": "e00037",
@@ -584,21 +582,23 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "458316187713"
+      "text": "887941993384"
     },
     {
       "element_id": "e00038",
-      "field_ids": [],
-      "role": "unlabeled",
+      "field_ids": [
+        "dest_endereco_uf"
+      ],
+      "role": "content",
       "page": 1,
       "bbox": {
         "x": 181.501,
         "y": 93.651,
-        "w": 3.969,
+        "w": 3.675,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "MA"
+      "text": "RS"
     },
     {
       "element_id": "e00039",
@@ -876,11 +876,11 @@
       "bbox": {
         "x": 13.501,
         "y": 137.949,
-        "w": 24.119,
+        "w": 29.554,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Devolução de venda"
+      "text": "Transferência entre filiais"
     },
     {
       "element_id": "e00059",
@@ -918,11 +918,11 @@
       "bbox": {
         "x": 143.499,
         "y": 137.949,
-        "w": 41.677,
+        "w": 41.463,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "NvenzikfkcDb6gWFi1wRMZ0actm="
+      "text": "DgX/6m+ObNvenzikfkcDb6gWFi1="
     },
     {
       "element_id": "e00062",
@@ -1022,7 +1022,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "100230481266782"
+      "text": "100250339893424"
     },
     {
       "element_id": "e00069",
@@ -1036,7 +1036,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "08/08/2023 às 21:51:31-03:00"
+      "text": "25/03/2025 às 06:14:37-03:00"
     },
     {
       "element_id": "e00070",
@@ -1050,7 +1050,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "08/08/2023 às 21:51:31-03:00"
+      "text": "25/03/2025 às 06:14:37-03:00"
     },
     {
       "element_id": "e00071",
@@ -1097,7 +1097,7 @@
         "field_id": null,
         "text": [
           "LIQUIDADO",
-          "DATA: 08/08/2023"
+          "DATA: 25/03/2025"
         ]
       },
       {
@@ -1113,21 +1113,21 @@
         },
         "field_id": "emit_cnpj_cpf",
         "text": [
-          "[12.417.969/7804-84]",
-          "TRANSPORTES MONTENEGRO EPP",
-          "TREVO MACEDO, 1316",
+          "[91.241.796/9780-68]",
+          "TRANSPORTES MONTENEGRO LTDA",
+          "TREVO MACEDO, 123",
           "MARILANDIA - CEP 33398-539",
-          "BURITI BRAVO - MA"
+          "TRÊS CORAÇÕES - MG"
         ]
       }
     ]
   },
   "ocr": {
-    "full_text": "08/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-12.417.969/7804-84-55-010-000.763.061-127.068.074-5\n763061\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n763061\n08/08/2023 21:43:08-03:00\n08/08/2023 21:43:08-03:00\n202.558,35\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n12.417.969/7804-84\nTransportes Montenegro EPP\n662529743400\nMA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n89.366.218/1661-42\nAtacado de Carvalho LTDA\n458316187713\nMA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nDevolução de venda\n1 - Saída\n0 - À vista\nNvenzikfkcDb6gWFi1wRMZ0actm=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100230481266782\n08/08/2023 às 21:51:31-03:00\n08/08/2023 às 21:51:31-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "25/03/2025\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2503-91.241.796/9780-68-55-010-000.744.545-123.810.612-3\n744545\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n744545\n25/03/2025 06:12:06-03:00\n25/03/2025 06:12:06-03:00\n48.879,12\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n91.241.796/9780-68\nTransportes Montenegro LTDA\n662529743400\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n91.241.796/0035-72\nTransportes Montenegro LTDA\n887941993384\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nTransferência entre filiais\n1 - Saída\n0 - À vista\nDgX/6m+ObNvenzikfkcDb6gWFi1=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100250339893424\n25/03/2025 às 06:14:37-03:00\n25/03/2025 às 06:14:37-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "08/08/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2308-12.417.969/7804-84-55-010-000.763.061-127.068.074-5\n763061\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n763061\n08/08/2023 21:43:08-03:00\n08/08/2023 21:43:08-03:00\n202.558,35\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n12.417.969/7804-84\nTransportes Montenegro EPP\n662529743400\nMA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n89.366.218/1661-42\nAtacado de Carvalho LTDA\n458316187713\nMA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nDevolução de venda\n1 - Saída\n0 - À vista\nNvenzikfkcDb6gWFi1wRMZ0actm=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100230481266782\n08/08/2023 às 21:51:31-03:00\n08/08/2023 às 21:51:31-03:00\n"
+        "text": "25/03/2025\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2503-91.241.796/9780-68-55-010-000.744.545-123.810.612-3\n744545\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n10\n744545\n25/03/2025 06:12:06-03:00\n25/03/2025 06:12:06-03:00\n48.879,12\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n91.241.796/9780-68\nTransportes Montenegro LTDA\n662529743400\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n91.241.796/0035-72\nTransportes Montenegro LTDA\n887941993384\nRS\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nTransferência entre filiais\n1 - Saída\n0 - À vista\nDgX/6m+ObNvenzikfkcDb6gWFi1=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100250339893424\n25/03/2025 às 06:14:37-03:00\n25/03/2025 às 06:14:37-03:00\n"
       },
       {
         "page_number": 2,
@@ -1143,19 +1143,19 @@
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "12417969780484",
-        "raw_value": "12417969780484",
+        "value": "91241796978068",
+        "raw_value": "91241796978068",
         "bbox_ref": "e00026"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Transportes Montenegro EPP",
-        "raw_value": "Transportes Montenegro EPP",
+        "value": "Transportes Montenegro LTDA",
+        "raw_value": "Transportes Montenegro LTDA",
         "bbox_ref": "e00027"
       },
       "fantasy_name": {
-        "value": "Transportes Peixoto LTDA",
-        "raw_value": "Transportes Peixoto LTDA",
+        "value": "Atacado de Peixoto EIRELI",
+        "raw_value": "Atacado de Peixoto EIRELI",
         "bbox_ref": null
       },
       "state_registration": {
@@ -1171,8 +1171,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1316",
-          "raw_value": "1316",
+          "value": "123",
+          "raw_value": "123",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -1181,13 +1181,13 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Buriti Bravo",
-          "raw_value": "Buriti Bravo",
+          "value": "Três Corações",
+          "raw_value": "Três Corações",
           "bbox_ref": null
         },
         "uf": {
-          "value": "MA",
-          "raw_value": "MA",
+          "value": "MG",
+          "raw_value": "MG",
           "bbox_ref": "e00029"
         },
         "cep": {
@@ -1199,50 +1199,50 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "89366218166142",
-        "raw_value": "89366218166142",
+        "value": "91241796003572",
+        "raw_value": "91241796003572",
         "bbox_ref": "e00035"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Atacado de Carvalho LTDA",
-        "raw_value": "Atacado de Carvalho LTDA",
-        "bbox_ref": "e00036"
+        "value": "Transportes Montenegro LTDA",
+        "raw_value": "Transportes Montenegro LTDA",
+        "bbox_ref": "e00027"
       },
       "state_registration": {
-        "value": "458316187713",
-        "raw_value": "458316187713",
+        "value": "887941993384",
+        "raw_value": "887941993384",
         "bbox_ref": "e00037"
       },
       "address": {
         "street": {
-          "value": "Feira de Dias",
-          "raw_value": "Feira de Dias",
+          "value": "Trecho da Cruz",
+          "raw_value": "Trecho da Cruz",
           "bbox_ref": null
         },
         "number": {
-          "value": "1928",
-          "raw_value": "1928",
+          "value": "1547",
+          "raw_value": "1547",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Jardim Dos Comerciarios",
-          "raw_value": "Jardim Dos Comerciarios",
+          "value": "Juliana",
+          "raw_value": "Juliana",
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Codó",
-          "raw_value": "Codó",
+          "value": "Vacaria",
+          "raw_value": "Vacaria",
           "bbox_ref": null
         },
         "uf": {
-          "value": "MA",
-          "raw_value": "MA",
-          "bbox_ref": "e00029"
+          "value": "RS",
+          "raw_value": "RS",
+          "bbox_ref": "e00038"
         },
         "cep": {
-          "value": "24252951",
-          "raw_value": "24252951",
+          "value": "56016394",
+          "raw_value": "56016394",
           "bbox_ref": null
         }
       }
@@ -1251,8 +1251,8 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "763061",
-        "raw_value": "763061",
+        "value": "744545",
+        "raw_value": "744545",
         "bbox_ref": "e00006"
       },
       "series": {
@@ -1261,13 +1261,13 @@
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2023-08-08T21:43:08-03:00",
-        "raw_value": "2023-08-08T21:43:08-03:00",
+        "value": "2025-03-25T06:12:06-03:00",
+        "raw_value": "2025-03-25T06:12:06-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00230812417969780484550100007630611270680745",
-        "raw_value": "00230812417969780484550100007630611270680745",
+        "value": "00250391241796978068550100007445451238106123",
+        "raw_value": "00250391241796978068550100007445451238106123",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -1276,35 +1276,39 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Devolução de venda",
-        "raw_value": "Devolução de venda",
+        "value": "Transferência entre filiais",
+        "raw_value": "Transferência entre filiais",
         "bbox_ref": "e00058"
       },
+      "operation": "transferencia",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100230481266782",
-        "raw_value": "100230481266782",
+        "value": "100250339893424",
+        "raw_value": "100250339893424",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "202558.35",
-        "raw_value": 202558.35,
+        "value": "48879.12",
+        "raw_value": 48879.12,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "195533.10",
-        "raw_value": 195533.1,
+        "value": "48879.12",
+        "raw_value": 48879.12,
         "bbox_ref": null
       },
       "icms_base": {
-        "value": "187249.50",
-        "raw_value": 187249.5,
+        "value": "42628.64",
+        "raw_value": 42628.64,
         "bbox_ref": null
       },
       "icms_total": {
-        "value": "7769.58",
-        "raw_value": 7769.58,
+        "value": "5115.44",
+        "raw_value": 5115.44,
         "bbox_ref": null
       },
       "icms_st_base": {
@@ -1318,8 +1322,8 @@
         "bbox_ref": null
       },
       "ipi_total": {
-        "value": "7025.25",
-        "raw_value": 7025.25,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "discount": {
@@ -1343,8 +1347,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "40910.84",
-        "raw_value": 40910.84,
+        "value": "5493.22",
+        "raw_value": 5493.22,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -1359,172 +1373,28 @@
       }
     },
     "carrier": null,
-    "billing": {
-      "invoice_number": {
-        "value": "763061",
-        "raw_value": "763061",
-        "bbox_ref": null
-      },
-      "installments": [
-        {
-          "number": "001",
-          "due_date": "2023-09-05",
-          "value": "67519.45",
-          "bbox_ref": null
-        },
-        {
-          "number": "002",
-          "due_date": "2023-10-03",
-          "value": "67519.45",
-          "bbox_ref": null
-        },
-        {
-          "number": "003",
-          "due_date": "2023-10-31",
-          "value": "67519.45",
-          "bbox_ref": null
-        }
-      ]
-    },
+    "billing": null,
     "items": [
       {
         "index": 1,
         "code": {
-          "value": "SKU47581",
-          "raw_value": "SKU47581",
+          "value": "3296426",
+          "raw_value": "3296426",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cadeira Gamer",
-          "raw_value": "Cadeira Gamer",
+          "value": "TELAS RADIOLÓGICAS REF 78288",
+          "raw_value": "TELAS RADIOLÓGICAS REF 78288",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "94012036",
-          "raw_value": "94012036",
+          "value": "90229020",
+          "raw_value": "90229020",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": null
-        },
-        "cst_csosn": {
-          "value": "090",
-          "raw_value": "090",
-          "bbox_ref": null
-        },
-        "unit": {
-          "value": "LT",
-          "raw_value": "LT",
-          "bbox_ref": null
-        },
-        "quantity": {
-          "value": "81.0000",
-          "raw_value": 81.0,
-          "bbox_ref": null
-        },
-        "unit_price": {
-          "value": "2196.6600000000",
-          "raw_value": 2196.66,
-          "bbox_ref": null
-        },
-        "total_price": {
-          "value": "177929.46",
-          "raw_value": 177929.46,
-          "bbox_ref": null
-        },
-        "icms_value": {
-          "value": "7117.18",
-          "raw_value": 7117.18,
-          "bbox_ref": null
-        },
-        "ipi_value": {
-          "value": "5782.71",
-          "raw_value": "5782.71",
-          "bbox_ref": null
-        },
-        "additional_info": null
-      },
-      {
-        "index": 2,
-        "code": {
-          "value": "CAD-755",
-          "raw_value": "CAD-755",
-          "bbox_ref": null
-        },
-        "description": {
-          "value": "Cadeira Plástica",
-          "raw_value": "Cadeira Plástica",
-          "bbox_ref": null
-        },
-        "ncm": {
-          "value": "94010094",
-          "raw_value": "94010094",
-          "bbox_ref": null
-        },
-        "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": null
-        },
-        "cst_csosn": {
-          "value": "060",
-          "raw_value": "060",
-          "bbox_ref": null
-        },
-        "unit": {
-          "value": "KG",
-          "raw_value": "KG",
-          "bbox_ref": null
-        },
-        "quantity": {
-          "value": "5.9468",
-          "raw_value": 5.9468,
-          "bbox_ref": null
-        },
-        "unit_price": {
-          "value": "1392.9500000000",
-          "raw_value": 1392.95,
-          "bbox_ref": null
-        },
-        "total_price": {
-          "value": "8283.60",
-          "raw_value": 8283.6,
-          "bbox_ref": null
-        },
-        "icms_value": {
-          "value": "0.00",
-          "raw_value": 0.0,
-          "bbox_ref": null
-        },
-        "ipi_value": {
-          "value": "1242.54",
-          "raw_value": "1242.54",
-          "bbox_ref": null
-        },
-        "additional_info": null
-      },
-      {
-        "index": 3,
-        "code": {
-          "value": "3804615",
-          "raw_value": "3804615",
-          "bbox_ref": null
-        },
-        "description": {
-          "value": "Cimento CP II",
-          "raw_value": "Cimento CP II",
-          "bbox_ref": null
-        },
-        "ncm": {
-          "value": "25235396",
-          "raw_value": "25235396",
-          "bbox_ref": null
-        },
-        "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "6152",
+          "raw_value": "6152",
           "bbox_ref": null
         },
         "cst_csosn": {
@@ -1538,23 +1408,23 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "6.0000",
-          "raw_value": 6.0,
+          "value": "1.0000",
+          "raw_value": 1.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1553.3400000000",
-          "raw_value": 1553.34,
+          "value": "42628.6400000000",
+          "raw_value": 42628.64,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "9320.04",
-          "raw_value": 9320.04,
+          "value": "42628.64",
+          "raw_value": 42628.64,
           "bbox_ref": null
         },
         "icms_value": {
-          "value": "652.40",
-          "raw_value": 652.4,
+          "value": "5115.44",
+          "raw_value": 5115.44,
           "bbox_ref": null
         },
         "ipi_value": {
@@ -1562,7 +1432,131 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Pedido 136944 item 21."
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
+      },
+      {
+        "index": 2,
+        "code": {
+          "value": "8998113",
+          "raw_value": "8998113",
+          "bbox_ref": null
+        },
+        "description": {
+          "value": "FECHADURAS",
+          "raw_value": "FECHADURAS",
+          "bbox_ref": null
+        },
+        "ncm": {
+          "value": "83014000",
+          "raw_value": "83014000",
+          "bbox_ref": null
+        },
+        "cfop": {
+          "value": "6409",
+          "raw_value": "6409",
+          "bbox_ref": null
+        },
+        "cst_csosn": {
+          "value": "060",
+          "raw_value": "060",
+          "bbox_ref": null
+        },
+        "unit": {
+          "value": "UN",
+          "raw_value": "UN",
+          "bbox_ref": null
+        },
+        "quantity": {
+          "value": "29.0000",
+          "raw_value": 29.0,
+          "bbox_ref": null
+        },
+        "unit_price": {
+          "value": "153.0500000000",
+          "raw_value": 153.05,
+          "bbox_ref": null
+        },
+        "total_price": {
+          "value": "4438.45",
+          "raw_value": 4438.45,
+          "bbox_ref": null
+        },
+        "icms_value": {
+          "value": "0.00",
+          "raw_value": 0.0,
+          "bbox_ref": null
+        },
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": "1007500",
+        "gtin": null,
+        "additional_info": "Garantia de 12 meses contra defeitos de fabricação."
+      },
+      {
+        "index": 3,
+        "code": {
+          "value": "SEM-317",
+          "raw_value": "SEM-317",
+          "bbox_ref": null
+        },
+        "description": {
+          "value": "SEMENTES DE COMINHO NÃO TRITURADAS NEM EM PÓ - MOD X168",
+          "raw_value": "SEMENTES DE COMINHO NÃO TRITURADAS NEM EM PÓ - MOD X168",
+          "bbox_ref": null
+        },
+        "ncm": {
+          "value": "09093100",
+          "raw_value": "09093100",
+          "bbox_ref": null
+        },
+        "cfop": {
+          "value": "6152",
+          "raw_value": "6152",
+          "bbox_ref": null
+        },
+        "cst_csosn": {
+          "value": "041",
+          "raw_value": "041",
+          "bbox_ref": null
+        },
+        "unit": {
+          "value": "PCT",
+          "raw_value": "PCT",
+          "bbox_ref": null
+        },
+        "quantity": {
+          "value": "323.0000",
+          "raw_value": 323.0,
+          "bbox_ref": null
+        },
+        "unit_price": {
+          "value": "5.6100000000",
+          "raw_value": 5.61,
+          "bbox_ref": null
+        },
+        "total_price": {
+          "value": "1812.03",
+          "raw_value": 1812.03,
+          "bbox_ref": null
+        },
+        "icms_value": {
+          "value": "0.00",
+          "raw_value": 0.0,
+          "bbox_ref": null
+        },
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

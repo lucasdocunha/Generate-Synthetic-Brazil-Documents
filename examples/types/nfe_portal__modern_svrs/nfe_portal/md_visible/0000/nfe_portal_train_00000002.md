@@ -6,24 +6,24 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7 4.00
+00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4 4.00
 
 NF-e
 
 Dados da NF-e Número NF-e Data de Emissão 630014 15/11/2024 23:23:10-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 2 630014 15/11/2024 23:23:10-03:00 15/11/2024 75.531,38
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 2 630014 15/11/2024 23:23:10-03:00 15/11/2024 19.816,02
 
-Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 06.829.554/1367-53 Serviços de Azevedo LTDA 537649973131 RN
+Emitente CNPJ Nome / Razão Social Inscrição Estadual UF W5.0RX.8MN/0001-88 Indústria e Comércio de Azevedo LTDA 511388378227 SP
 
 - Destinatário
 - CPF
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- 509.868.283-54
+- 550.986.828-71
 - Zoe Fernandes
-- BA
+- SP
 - Destino da operação
 - Consumidor final
 - Presença do Comprador
@@ -47,49 +47,49 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 06.829.554/1367-53 Se
 - Venda
 - 1 - Saída
 - 0 - À vista
-- ZZteMEaIE9Cdh31vyyk1WRYi
+- MEaIE9Cdh31vyyk1WRYiQGHc
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100241689379849 15/11/2024 às 23:31:20-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100242691335675 15/11/2024 às 23:29:17-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
 - Nome Fantasia
-- Serviços de Azevedo LTDA
-- Indústria e Comércio de Rios LTDA
+- Indústria e Comércio de Azevedo LTDA
+- Atacado de Rios ME
 - CNPJ
 - Endereço
-- 06.829.554/1367-53
-- Viela Kevin Gomes, 1490
+- W5.0RX.8MN/0001-88
+- Viela Kevin Gomes, 319
 - Bairro / Distrito
 - CEP
 - Serra Verde
-- 62228-988
+- 19311-744
 - Município
 - Telefone
-- 2406304 - Lagoa de Pedras
-- (71) 95799-5438
+- 3543204 - Ribeirão do Sul
+- (81) 3080-0197
 - UF
 - Inscrição Estadual
-- RN
-- 537649973131
+- SP
+- 511388378227
 
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
 - Zoe Fernandes
-- 509.868.283-54
+- 550.986.828-71
 - Endereço
 - Bairro / Distrito
-- Recanto Pires, 1595
+- Recanto Pires, 523
 - Aguas Claras
 - CEP
 - Município
 - 49342-716
-- 2922003 - Mucuri
+- 3503109 - Arandu
 - Telefone
 - UF
-- (11) 3102-7476
-- BA
+- (81) 94288-1380
+- SP
 
 - Dados dos Produtos e Serviços
 - Item 1 - Cód.
@@ -99,36 +99,36 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU95646
-- Cimento CP II
-- 25231796
-- 6102
-- UN
-- 39,3653
-- 75.531,38
+- FIO-365
+- Fios de outras fibras têxteis vegetais
+- 53089000
+- 5102
+- M
+- 627,6852
+- 19.816,02
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.918,7300
+- 31,5700
 - SEM GTIN
-- UN
-- 39,3653
+- M
+- 627,6852
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
 - Valor do ICMS
 - Base de Cálculo ICMS ST
 - Valor ICMS Substituição
-- 75.531,38
-- 12.840,33
+- 19.816,02
+- 3.566,88
 - 0,00
 - 0,00
 - Valor Total dos Produtos
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 75.531,38
+- 19.816,02
 - 0,00
 - 0,00
 - 0,00
@@ -137,12 +137,13 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
 - 0,00
-- 75.531,38
+- 19.816,02
 - 0,00
-- 490,95 / 2.265,94
+- 105,62 / 487,47
 
-Informações Adicionais Descrição Retenção de PIS/COFINS/CSLL conforme legislação vigente. Não gera di
+Informações Adicionais Descrição
 
 | Campo | Valor |
 | --- | --- |
+| Prazo para reclamação de avarias: | 7 dias após o recebimento. Referen |
 |  | Voltar |

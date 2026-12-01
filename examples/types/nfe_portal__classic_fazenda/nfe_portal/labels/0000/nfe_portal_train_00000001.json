@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000001",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000001.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000001.pdf",
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "text": "07/03/2024"
+      "text": "02/07/2023"
     },
     {
       "element_id": "e00001",
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1"
+      "text": "00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8"
     },
     {
       "element_id": "e00006",
@@ -257,7 +257,7 @@
           ]
         ]
       },
-      "text": "403397"
+      "text": "580272"
     },
     {
       "element_id": "e00007",
@@ -579,7 +579,7 @@
           ]
         ]
       },
-      "text": "1"
+      "text": "3"
     },
     {
       "element_id": "e00017",
@@ -611,7 +611,7 @@
           ]
         ]
       },
-      "text": "403397"
+      "text": "580272"
     },
     {
       "element_id": "e00018",
@@ -643,7 +643,7 @@
           ]
         ]
       },
-      "text": "07/03/2024 20:14:13-03:00"
+      "text": "02/07/2023 11:06:29-03:00"
     },
     {
       "element_id": "e00019",
@@ -675,7 +675,7 @@
           ]
         ]
       },
-      "text": "07/03/2024 20:14:13-03:00"
+      "text": "02/07/2023 11:06:29-03:00"
     },
     {
       "element_id": "e00020",
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "37.332,62"
+      "text": "18.479,90"
     },
     {
       "element_id": "e00021",
@@ -908,7 +908,8 @@
     {
       "element_id": "e00027",
       "field_ids": [
-        "emit_xNome"
+        "emit_xNome",
+        "dest_xNome"
       ],
       "role": "content",
       "page": 1,
@@ -1048,8 +1049,8 @@
       "bbox": {
         "x": 15.717,
         "y": 83.911,
-        "w": 5.117,
-        "h": 3.658,
+        "w": 6.624,
+        "h": 3.741,
         "unit": "mm",
         "obb_points": [
           [
@@ -1057,12 +1058,12 @@
             83.911
           ],
           [
-            20.835,
-            84.181
+            22.341,
+            84.264
           ],
           [
-            20.649,
-            87.569
+            22.156,
+            87.652
           ],
           [
             15.717,
@@ -1070,7 +1071,7 @@
           ]
         ]
       },
-      "text": "CPF"
+      "text": "CNPJ"
     },
     {
       "element_id": "e00032",
@@ -1178,8 +1179,8 @@
       "bbox": {
         "x": 16.444,
         "y": 88.721,
-        "w": 18.705,
-        "h": 4.645,
+        "w": 23.847,
+        "h": 4.927,
         "unit": "mm",
         "obb_points": [
           [
@@ -1187,12 +1188,12 @@
             88.721
           ],
           [
-            35.149,
-            89.737
+            40.29,
+            90.019
           ],
           [
-            34.95,
-            93.366
+            40.091,
+            93.648
           ],
           [
             16.444,
@@ -1200,20 +1201,18 @@
           ]
         ]
       },
-      "text": "256.124.879-86"
+      "text": "68.282.585/0041-03"
     },
     {
       "element_id": "e00036",
-      "field_ids": [
-        "dest_xNome"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 58.379,
         "y": 91.022,
-        "w": 27.511,
-        "h": 5.128,
+        "w": 38.075,
+        "h": 5.707,
         "unit": "mm",
         "obb_points": [
           [
@@ -1221,12 +1220,12 @@
             91.022
           ],
           [
-            85.89,
-            92.52
+            96.454,
+            93.1
           ],
           [
-            85.691,
-            96.15
+            96.255,
+            96.729
           ],
           [
             58.379,
@@ -1234,10 +1233,44 @@
           ]
         ]
       },
-      "text": "João Guilherme da Luz"
+      "text": "Distribuidora de Nascimento ME"
     },
     {
       "element_id": "e00037",
+      "field_ids": [
+        "dest_IE"
+      ],
+      "role": "content",
+      "page": 1,
+      "bbox": {
+        "x": 146.246,
+        "y": 95.842,
+        "w": 17.826,
+        "h": 4.597,
+        "unit": "mm",
+        "obb_points": [
+          [
+            146.446,
+            95.842
+          ],
+          [
+            164.072,
+            96.809
+          ],
+          [
+            163.873,
+            100.439
+          ],
+          [
+            146.246,
+            99.472
+          ]
+        ]
+      },
+      "text": "731610162799"
+    },
+    {
+      "element_id": "e00038",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1269,7 +1302,7 @@
       "text": "MG"
     },
     {
-      "element_id": "e00038",
+      "element_id": "e00039",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1301,7 +1334,7 @@
       "text": "Destino da operação"
     },
     {
-      "element_id": "e00039",
+      "element_id": "e00040",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1333,7 +1366,7 @@
       "text": "Consumidor final"
     },
     {
-      "element_id": "e00040",
+      "element_id": "e00041",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1365,7 +1398,7 @@
       "text": "Presença do Comprador"
     },
     {
-      "element_id": "e00041",
+      "element_id": "e00042",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1397,7 +1430,7 @@
       "text": "1 - Operação Interna"
     },
     {
-      "element_id": "e00042",
+      "element_id": "e00043",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1429,7 +1462,7 @@
       "text": "1 - Consumidor final"
     },
     {
-      "element_id": "e00043",
+      "element_id": "e00044",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1461,7 +1494,7 @@
       "text": "1 - Operação presencial"
     },
     {
-      "element_id": "e00044",
+      "element_id": "e00045",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1493,7 +1526,7 @@
       "text": "Emissão"
     },
     {
-      "element_id": "e00045",
+      "element_id": "e00046",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1525,7 +1558,7 @@
       "text": "Processo"
     },
     {
-      "element_id": "e00046",
+      "element_id": "e00047",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1557,7 +1590,7 @@
       "text": "Versão do Processo"
     },
     {
-      "element_id": "e00047",
+      "element_id": "e00048",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1589,7 +1622,7 @@
       "text": "Tipo de Emissão"
     },
     {
-      "element_id": "e00048",
+      "element_id": "e00049",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1621,7 +1654,7 @@
       "text": "Finalidade"
     },
     {
-      "element_id": "e00049",
+      "element_id": "e00050",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1653,7 +1686,7 @@
       "text": "0 - com aplicativo do Contribuinte"
     },
     {
-      "element_id": "e00050",
+      "element_id": "e00051",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1685,7 +1718,7 @@
       "text": "4.0.0"
     },
     {
-      "element_id": "e00051",
+      "element_id": "e00052",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1717,7 +1750,7 @@
       "text": "1 - Normal"
     },
     {
-      "element_id": "e00052",
+      "element_id": "e00053",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1749,7 +1782,7 @@
       "text": "1 - Normal"
     },
     {
-      "element_id": "e00053",
+      "element_id": "e00054",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1781,7 +1814,7 @@
       "text": "Natureza da Operação"
     },
     {
-      "element_id": "e00054",
+      "element_id": "e00055",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1813,7 +1846,7 @@
       "text": "Tipo da Operação"
     },
     {
-      "element_id": "e00055",
+      "element_id": "e00056",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1845,7 +1878,7 @@
       "text": "Forma de Pagamento"
     },
     {
-      "element_id": "e00056",
+      "element_id": "e00057",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1877,7 +1910,7 @@
       "text": "Digest Value da NF-e"
     },
     {
-      "element_id": "e00057",
+      "element_id": "e00058",
       "field_ids": [
         "natureza_operacao"
       ],
@@ -1886,8 +1919,8 @@
       "bbox": {
         "x": 14.017,
         "y": 132.953,
-        "w": 7.837,
-        "h": 4.049,
+        "w": 29.709,
+        "h": 5.248,
         "unit": "mm",
         "obb_points": [
           [
@@ -1895,12 +1928,12 @@
             132.953
           ],
           [
-            21.854,
-            133.372
+            43.726,
+            134.572
           ],
           [
-            21.655,
-            137.001
+            43.527,
+            138.201
           ],
           [
             14.017,
@@ -1908,10 +1941,10 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Transferência entre filiais"
     },
     {
-      "element_id": "e00058",
+      "element_id": "e00059",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1943,7 +1976,7 @@
       "text": "1 - Saída"
     },
     {
-      "element_id": "e00059",
+      "element_id": "e00060",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1975,15 +2008,15 @@
       "text": "0 - À vista"
     },
     {
-      "element_id": "e00060",
+      "element_id": "e00061",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 143.82,
         "y": 140.074,
-        "w": 43.587,
-        "h": 6.01,
+        "w": 43.43,
+        "h": 6.001,
         "unit": "mm",
         "obb_points": [
           [
@@ -1991,12 +2024,12 @@
             140.074
           ],
           [
-            187.407,
-            142.454
+            187.25,
+            142.445
           ],
           [
-            187.208,
-            146.083
+            187.051,
+            146.075
           ],
           [
             143.82,
@@ -2004,10 +2037,10 @@
           ]
         ]
       },
-      "text": "YNtevqxzshjNUVhehSGBaWoL7Yd="
+      "text": "tWgWVjjZWlOvMyYd6wgV7YNtevq="
     },
     {
-      "element_id": "e00061",
+      "element_id": "e00062",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2039,7 +2072,7 @@
       "text": "Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)"
     },
     {
-      "element_id": "e00062",
+      "element_id": "e00063",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2071,7 +2104,7 @@
       "text": "Eventos da NF-e"
     },
     {
-      "element_id": "e00063",
+      "element_id": "e00064",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2103,7 +2136,7 @@
       "text": "Protocolo"
     },
     {
-      "element_id": "e00064",
+      "element_id": "e00065",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2135,7 +2168,7 @@
       "text": "Data Autorização"
     },
     {
-      "element_id": "e00065",
+      "element_id": "e00066",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2167,7 +2200,7 @@
       "text": "Data Inclusão AN"
     },
     {
-      "element_id": "e00066",
+      "element_id": "e00067",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2199,7 +2232,7 @@
       "text": "Autorização de Uso"
     },
     {
-      "element_id": "e00067",
+      "element_id": "e00068",
       "field_ids": [
         "protocolo_autorizacao"
       ],
@@ -2230,10 +2263,10 @@
           ]
         ]
       },
-      "text": "100245026988538"
+      "text": "100231214586314"
     },
     {
-      "element_id": "e00068",
+      "element_id": "e00069",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2262,10 +2295,10 @@
           ]
         ]
       },
-      "text": "07/03/2024 às 20:18:37-03:00"
+      "text": "02/07/2023 às 11:14:49-03:00"
     },
     {
-      "element_id": "e00069",
+      "element_id": "e00070",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2294,10 +2327,10 @@
           ]
         ]
       },
-      "text": "07/03/2024 às 20:18:37-03:00"
+      "text": "02/07/2023 às 11:14:49-03:00"
     },
     {
-      "element_id": "e00070",
+      "element_id": "e00071",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2311,7 +2344,7 @@
       "text": "http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo"
     },
     {
-      "element_id": "e00071",
+      "element_id": "e00072",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -2359,7 +2392,7 @@
         "field_id": null,
         "text": [
           "Recebemos",
-          "Em 07 de 03 de 2024"
+          "Em 02 de 07 de 2023"
         ]
       },
       {
@@ -2403,11 +2436,11 @@
     ]
   },
   "ocr": {
-    "full_text": "07/03/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1\n403397\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n403397\n07/03/2024 20:14:13-03:00\n07/03/2024 20:14:13-03:00\n37.332,62\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/3952-00\nDistribuidora de Nascimento ME\n493383985352\nMG\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n256.124.879-86\nJoão Guilherme da Luz\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nYNtevqxzshjNUVhehSGBaWoL7Yd=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100245026988538\n07/03/2024 às 20:18:37-03:00\n07/03/2024 às 20:18:37-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "02/07/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8\n580272\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n3\n580272\n02/07/2023 11:06:29-03:00\n02/07/2023 11:06:29-03:00\n18.479,90\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/3952-00\nDistribuidora de Nascimento ME\n493383985352\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/0041-03\nDistribuidora de Nascimento ME\n731610162799\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nTransferência entre filiais\n1 - Saída\n0 - À vista\ntWgWVjjZWlOvMyYd6wgV7YNtevq=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100231214586314\n02/07/2023 às 11:14:49-03:00\n02/07/2023 às 11:14:49-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "07/03/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1\n403397\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n403397\n07/03/2024 20:14:13-03:00\n07/03/2024 20:14:13-03:00\n37.332,62\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/3952-00\nDistribuidora de Nascimento ME\n493383985352\nMG\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n256.124.879-86\nJoão Guilherme da Luz\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nYNtevqxzshjNUVhehSGBaWoL7Yd=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100245026988538\n07/03/2024 às 20:18:37-03:00\n07/03/2024 às 20:18:37-03:00\n"
+        "text": "02/07/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8\n580272\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n3\n580272\n02/07/2023 11:06:29-03:00\n02/07/2023 11:06:29-03:00\n18.479,90\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/3952-00\nDistribuidora de Nascimento ME\n493383985352\nMG\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n68.282.585/0041-03\nDistribuidora de Nascimento ME\n731610162799\nMG\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nTransferência entre filiais\n1 - Saída\n0 - À vista\ntWgWVjjZWlOvMyYd6wgV7YNtevq=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100231214586314\n02/07/2023 às 11:14:49-03:00\n02/07/2023 às 11:14:49-03:00\n"
       },
       {
         "page_number": 2,
@@ -2416,8 +2449,8 @@
     ]
   },
   "extraction_stats": {
-    "fields_total": 14,
-    "fields_matched_to_bbox": 14,
+    "fields_total": 15,
+    "fields_matched_to_bbox": 15,
     "match_rate": 1.0
   },
   "kie": {
@@ -2479,36 +2512,40 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "25612487986",
-        "raw_value": "25612487986",
+        "value": "68282585004103",
+        "raw_value": "68282585004103",
         "bbox_ref": "e00035"
       },
-      "tax_id_type": "cpf",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "João Guilherme da Luz",
-        "raw_value": "João Guilherme da Luz",
-        "bbox_ref": "e00036"
+        "value": "Distribuidora de Nascimento ME",
+        "raw_value": "Distribuidora de Nascimento ME",
+        "bbox_ref": "e00027"
       },
-      "state_registration": null,
+      "state_registration": {
+        "value": "731610162799",
+        "raw_value": "731610162799",
+        "bbox_ref": "e00037"
+      },
       "address": {
         "street": {
-          "value": "Avenida Moraes",
-          "raw_value": "Avenida Moraes",
+          "value": "Ladeira da Luz",
+          "raw_value": "Ladeira da Luz",
           "bbox_ref": null
         },
         "number": {
-          "value": "185",
-          "raw_value": "185",
+          "value": "164",
+          "raw_value": "164",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Pousada Santo Antonio",
-          "raw_value": "Pousada Santo Antonio",
+          "value": "Barão Homem De Melo 2ª Seção",
+          "raw_value": "Barão Homem De Melo 2ª Seção",
           "bbox_ref": null
         },
         "municipality": {
-          "value": "São José da Varginha",
-          "raw_value": "São José da Varginha",
+          "value": "Timóteo",
+          "raw_value": "Timóteo",
           "bbox_ref": null
         },
         "uf": {
@@ -2517,43 +2554,43 @@
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "31880169",
-          "raw_value": "31880169",
+          "value": "86808753",
+          "raw_value": "86808753",
           "bbox_ref": null
         }
       }
     },
     "pickup": {
       "tax_id": {
-        "value": "13893465889837",
-        "raw_value": "13893465889837",
+        "value": "UHXOMIFK6EXE29",
+        "raw_value": "UHXOMIFK6EXE29",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Indústria e Comércio de Câmara LTDA",
-        "raw_value": "Indústria e Comércio de Câmara LTDA",
+        "value": "Distribuidora de Mendes S.A.",
+        "raw_value": "Distribuidora de Mendes S.A.",
         "bbox_ref": null
       },
       "address": {
         "street": {
-          "value": "Condomínio Nogueira",
-          "raw_value": "Condomínio Nogueira",
+          "value": "Avenida Campos",
+          "raw_value": "Avenida Campos",
           "bbox_ref": null
         },
         "number": {
-          "value": "1232",
-          "raw_value": "1232",
+          "value": "1970",
+          "raw_value": "1970",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Conjunto Santa Maria",
-          "raw_value": "Conjunto Santa Maria",
+          "value": "São Paulo",
+          "raw_value": "São Paulo",
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Dona Euzébia",
-          "raw_value": "Dona Euzébia",
+          "value": "Timóteo",
+          "raw_value": "Timóteo",
           "bbox_ref": null
         },
         "uf": {
@@ -2562,8 +2599,8 @@
           "bbox_ref": null
         },
         "cep": {
-          "value": "03401134",
-          "raw_value": "03401134",
+          "value": "74508692",
+          "raw_value": "74508692",
           "bbox_ref": null
         }
       }
@@ -2571,23 +2608,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "403397",
-        "raw_value": "403397",
+        "value": "580272",
+        "raw_value": "580272",
         "bbox_ref": "e00006"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "3",
+        "raw_value": "3",
         "bbox_ref": "e00016"
       },
       "issue_date": {
-        "value": "2024-03-07T20:14:13-03:00",
-        "raw_value": "2024-03-07T20:14:13-03:00",
+        "value": "2023-07-02T11:06:29-03:00",
+        "raw_value": "2023-07-02T11:06:29-03:00",
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00240368282585395200550010004033971107172321",
-        "raw_value": "00240368282585395200550010004033971107172321",
+        "value": "00230768282585395200550030005802721928028818",
+        "raw_value": "00230768282585395200550030005802721928028818",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2596,35 +2633,39 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
-        "bbox_ref": "e00057"
+        "value": "Transferência entre filiais",
+        "raw_value": "Transferência entre filiais",
+        "bbox_ref": "e00058"
       },
+      "operation": "transferencia",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100245026988538",
-        "raw_value": "100245026988538",
-        "bbox_ref": "e00067"
+        "value": "100231214586314",
+        "raw_value": "100231214586314",
+        "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "37332.62",
-        "raw_value": 37332.62,
+        "value": "18479.90",
+        "raw_value": 18479.9,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "35591.35",
-        "raw_value": 35591.35,
+        "value": "18479.90",
+        "raw_value": 18479.9,
         "bbox_ref": null
       },
       "icms_base": {
-        "value": "2399.96",
-        "raw_value": 2399.96,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_total": {
-        "value": "288.00",
-        "raw_value": 288.0,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "icms_st_base": {
@@ -2638,8 +2679,8 @@
         "bbox_ref": null
       },
       "ipi_total": {
-        "value": "1741.27",
-        "raw_value": 1741.27,
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "discount": {
@@ -2663,8 +2704,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "9394.19",
-        "raw_value": 9394.19,
+        "value": "69.09",
+        "raw_value": 69.09,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2679,53 +2730,33 @@
       }
     },
     "carrier": null,
-    "billing": {
-      "invoice_number": {
-        "value": "403397/3",
-        "raw_value": "403397/3",
-        "bbox_ref": null
-      },
-      "installments": [
-        {
-          "number": "001",
-          "due_date": "2024-03-07",
-          "value": "18666.31",
-          "bbox_ref": null
-        },
-        {
-          "number": "002",
-          "due_date": "2024-03-22",
-          "value": "18666.31",
-          "bbox_ref": null
-        }
-      ]
-    },
+    "billing": null,
     "items": [
       {
         "index": 1,
         "code": {
-          "value": "SER-359",
-          "raw_value": "SER-359",
+          "value": "FOR-860",
+          "raw_value": "FOR-860",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
+          "value": "Fornos de micro-ondas",
+          "raw_value": "Fornos de micro-ondas",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "99990090",
-          "raw_value": "99990090",
+          "value": "85165000",
+          "raw_value": "85165000",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "5152",
+          "raw_value": "5152",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "140",
-          "raw_value": "140",
+          "value": "041",
+          "raw_value": "041",
           "bbox_ref": null
         },
         "unit": {
@@ -2734,18 +2765,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "30.3203",
-          "raw_value": 30.3203,
+          "value": "1.0000",
+          "raw_value": 1.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "723.6800000000",
-          "raw_value": 723.68,
+          "value": "2548.3500000000",
+          "raw_value": 2548.35,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "21942.19",
-          "raw_value": 21942.19,
+          "value": "2548.35",
+          "raw_value": 2548.35,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2754,32 +2785,34 @@
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "1097.11",
-          "raw_value": "1097.11",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": "2104500",
+        "gtin": null,
+        "additional_info": "Cor: Branco. Embalagem com 16 unidades."
       },
       {
         "index": 2,
         "code": {
-          "value": "SKU10409",
-          "raw_value": "SKU10409",
+          "value": "VID-274",
+          "raw_value": "VID-274",
           "bbox_ref": null
         },
         "description": {
-          "value": "Serviço de consultoria mensal",
-          "raw_value": "Serviço de consultoria mensal",
+          "value": "Vidros isolantes de paredes múltiplas REF 60757",
+          "raw_value": "Vidros isolantes de paredes múltiplas REF 60757",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "99997256",
-          "raw_value": "99997256",
+          "value": "70080000",
+          "raw_value": "70080000",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "5409",
+          "raw_value": "5409",
           "bbox_ref": null
         },
         "cst_csosn": {
@@ -2793,18 +2826,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "9.0000",
-          "raw_value": 9.0,
+          "value": "1.0000",
+          "raw_value": 1.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "830.8900000000",
-          "raw_value": 830.89,
+          "value": "968.1000000000",
+          "raw_value": 968.1,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "7478.01",
-          "raw_value": 7478.01,
+          "value": "968.10",
+          "raw_value": 968.1,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2813,70 +2846,74 @@
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "243.04",
-          "raw_value": "243.04",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Garantia de 3 meses contra defeitos de fabricação."
+        "cest": "1003800",
+        "gtin": null,
+        "additional_info": null
       },
       {
         "index": 3,
         "code": {
-          "value": "SKU72517",
-          "raw_value": "SKU72517",
+          "value": "SKU51236",
+          "raw_value": "SKU51236",
           "bbox_ref": null
         },
         "description": {
-          "value": "Parafuso Aço carbono",
-          "raw_value": "Parafuso Aço carbono",
+          "value": "ZENER",
+          "raw_value": "ZENER",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "73186839",
-          "raw_value": "73186839",
+          "value": "85411091",
+          "raw_value": "85411091",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
+          "value": "5152",
+          "raw_value": "5152",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "020",
-          "raw_value": "020",
+          "value": "041",
+          "raw_value": "041",
           "bbox_ref": null
         },
         "unit": {
-          "value": "PC",
-          "raw_value": "PC",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "4.1130",
-          "raw_value": 4.113,
+          "value": "1805.0000",
+          "raw_value": 1805.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1500.4000000000",
-          "raw_value": 1500.4,
+          "value": "8.2900000000",
+          "raw_value": 8.29,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "6171.15",
-          "raw_value": 6171.15,
+          "value": "14963.45",
+          "raw_value": 14963.45,
           "bbox_ref": null
         },
         "icms_value": {
-          "value": "288.00",
-          "raw_value": 288.0,
+          "value": "0.00",
+          "raw_value": 0.0,
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "401.12",
-          "raw_value": "401.12",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Item sujeito a substituição tributária."
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

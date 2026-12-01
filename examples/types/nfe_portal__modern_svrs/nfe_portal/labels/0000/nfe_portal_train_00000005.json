@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000005",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000005.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000005.pdf",
@@ -221,12 +221,14 @@
           ]
         ]
       },
-      "text": "00-2302-55.220.270/8847-26-55-001-000.270.432-123.029.360-2"
+      "text": "00-2502-55.522.027/0884-78-55-010-000.883.401-191.094.286-6"
     },
     {
       "element_id": "e00006",
-      "field_ids": [],
-      "role": "unlabeled",
+      "field_ids": [
+        "vol_qvol"
+      ],
+      "role": "content",
       "page": 1,
       "bbox": {
         "x": 157.736,
@@ -383,7 +385,7 @@
           ]
         ]
       },
-      "text": "270432"
+      "text": "883401"
     },
     {
       "element_id": "e00011",
@@ -447,7 +449,7 @@
           ]
         ]
       },
-      "text": "06/02/2023 11:28:37-03:00"
+      "text": "11/02/2025 13:01:50-03:00"
     },
     {
       "element_id": "e00013",
@@ -586,9 +588,9 @@
       "page": 1,
       "bbox": {
         "x": 37.063,
-        "y": 76.839,
-        "w": 1.463,
-        "h": 3.428,
+        "y": 76.802,
+        "w": 2.836,
+        "h": 3.465,
         "unit": "mm",
         "obb_points": [
           [
@@ -596,12 +598,12 @@
             76.875
           ],
           [
-            38.436,
-            76.839
+            39.808,
+            76.802
           ],
           [
-            38.526,
-            80.231
+            39.899,
+            80.194
           ],
           [
             37.154,
@@ -609,7 +611,7 @@
           ]
         ]
       },
-      "text": "1"
+      "text": "10"
     },
     {
       "element_id": "e00018",
@@ -673,7 +675,7 @@
           ]
         ]
       },
-      "text": "270432"
+      "text": "883401"
     },
     {
       "element_id": "e00020",
@@ -737,7 +739,7 @@
           ]
         ]
       },
-      "text": "06/02/2023 11:28:37-03:00"
+      "text": "11/02/2025 13:01:50-03:00"
     },
     {
       "element_id": "e00022",
@@ -803,7 +805,7 @@
           ]
         ]
       },
-      "text": "06/02/2023"
+      "text": "11/02/2025"
     },
     {
       "element_id": "e00024",
@@ -846,9 +848,9 @@
       "page": 1,
       "bbox": {
         "x": 169.014,
-        "y": 73.021,
-        "w": 12.443,
-        "h": 3.722,
+        "y": 73.058,
+        "w": 11.071,
+        "h": 3.685,
         "unit": "mm",
         "obb_points": [
           [
@@ -856,12 +858,12 @@
             73.351
           ],
           [
-            181.367,
-            73.021
+            179.994,
+            73.058
           ],
           [
-            181.458,
-            76.413
+            180.085,
+            76.45
           ],
           [
             169.105,
@@ -869,7 +871,7 @@
           ]
         ]
       },
-      "text": "141.609,18"
+      "text": "88.936,63"
     },
     {
       "element_id": "e00026",
@@ -967,7 +969,7 @@
           ]
         ]
       },
-      "text": "55.220.270/8847-26"
+      "text": "55.522.027/0884-78"
     },
     {
       "element_id": "e00029",
@@ -1010,9 +1012,9 @@
       "page": 1,
       "bbox": {
         "x": 54.631,
-        "y": 97.022,
-        "w": 33.424,
-        "h": 4.282,
+        "y": 97.175,
+        "w": 27.665,
+        "h": 4.128,
         "unit": "mm",
         "obb_points": [
           [
@@ -1020,12 +1022,12 @@
             97.912
           ],
           [
-            87.964,
-            97.022
+            82.205,
+            97.175
           ],
           [
-            88.055,
-            100.413
+            82.296,
+            100.567
           ],
           [
             54.722,
@@ -1033,7 +1035,7 @@
           ]
         ]
       },
-      "text": "Distribuidora de Moreira LTDA"
+      "text": "Transportes Moreira S.A."
     },
     {
       "element_id": "e00031",
@@ -1099,7 +1101,7 @@
           ]
         ]
       },
-      "text": "734225674944"
+      "text": "497337594351"
     },
     {
       "element_id": "e00033",
@@ -1264,7 +1266,7 @@
           ]
         ]
       },
-      "text": "67.568.361/8090-17"
+      "text": "78.675.683/6180-65"
     },
     {
       "element_id": "e00038",
@@ -1307,9 +1309,9 @@
       "page": 1,
       "bbox": {
         "x": 55.205,
-        "y": 118.824,
-        "w": 21.898,
-        "h": 3.974,
+        "y": 118.706,
+        "w": 26.292,
+        "h": 4.092,
         "unit": "mm",
         "obb_points": [
           [
@@ -1317,12 +1319,12 @@
             119.406
           ],
           [
-            77.013,
-            118.824
+            81.407,
+            118.706
           ],
           [
-            77.103,
-            122.216
+            81.498,
+            122.098
           ],
           [
             55.296,
@@ -1330,7 +1332,7 @@
           ]
         ]
       },
-      "text": "Comercial Pires ME"
+      "text": "Serviços de Pires LTDA"
     },
     {
       "element_id": "e00040",
@@ -1396,7 +1398,7 @@
           ]
         ]
       },
-      "text": "443575522610"
+      "text": "501927625471"
     },
     {
       "element_id": "e00042",
@@ -2175,9 +2177,9 @@
       "page": 1,
       "bbox": {
         "x": 157.197,
-        "y": 154.29,
-        "w": 33.98,
-        "h": 4.297,
+        "y": 154.297,
+        "w": 33.703,
+        "h": 4.29,
         "unit": "mm",
         "obb_points": [
           [
@@ -2185,12 +2187,12 @@
             155.195
           ],
           [
-            191.086,
-            154.29
+            190.809,
+            154.297
           ],
           [
-            191.177,
-            157.681
+            190.9,
+            157.689
           ],
           [
             157.288,
@@ -2198,7 +2200,7 @@
           ]
         ]
       },
-      "text": "2nNqJH4uQegEJ4sR6pInzx5P"
+      "text": "qmi2nNqJH4uQegEJ4sR6pInz"
     },
     {
       "element_id": "e00067",
@@ -2360,7 +2362,7 @@
           ]
         ]
       },
-      "text": "100237754301232"
+      "text": "100251463831124"
     },
     {
       "element_id": "e00072",
@@ -2424,7 +2426,7 @@
           ]
         ]
       },
-      "text": "06/02/2023 às 11:33:45-03:00"
+      "text": "11/02/2025 às 13:10:42-03:00"
     },
     {
       "element_id": "e00074",
@@ -2497,9 +2499,9 @@
       "page": 1,
       "bbox": {
         "x": 15.398,
-        "y": 201.107,
-        "w": 33.424,
-        "h": 4.282,
+        "y": 201.261,
+        "w": 27.665,
+        "h": 4.128,
         "unit": "mm",
         "obb_points": [
           [
@@ -2507,12 +2509,12 @@
             201.997
           ],
           [
-            48.732,
-            201.107
+            42.973,
+            201.261
           ],
           [
-            48.822,
-            204.499
+            43.063,
+            204.653
           ],
           [
             15.489,
@@ -2520,7 +2522,7 @@
           ]
         ]
       },
-      "text": "Distribuidora de Moreira LTDA"
+      "text": "Transportes Moreira S.A."
     },
     {
       "element_id": "e00077",
@@ -2563,9 +2565,9 @@
       "page": 1,
       "bbox": {
         "x": 107.363,
-        "y": 198.706,
-        "w": 31.367,
-        "h": 4.227,
+        "y": 198.526,
+        "w": 38.089,
+        "h": 4.407,
         "unit": "mm",
         "obb_points": [
           [
@@ -2573,12 +2575,12 @@
             199.541
           ],
           [
-            138.64,
-            198.706
+            145.361,
+            198.526
           ],
           [
-            138.73,
-            202.098
+            145.452,
+            201.918
           ],
           [
             107.453,
@@ -2586,7 +2588,7 @@
           ]
         ]
       },
-      "text": "Transportes Nascimento ME"
+      "text": "Distribuidora de Nascimento LTDA"
     },
     {
       "element_id": "e00079",
@@ -2650,7 +2652,7 @@
           ]
         ]
       },
-      "text": "55.220.270/8847-26"
+      "text": "55.522.027/0884-78"
     },
     {
       "element_id": "e00081",
@@ -2693,9 +2695,9 @@
       "page": 1,
       "bbox": {
         "x": 107.59,
-        "y": 207.182,
-        "w": 32.199,
-        "h": 4.249,
+        "y": 207.219,
+        "w": 30.827,
+        "h": 4.213,
         "unit": "mm",
         "obb_points": [
           [
@@ -2703,12 +2705,12 @@
             208.04
           ],
           [
-            139.698,
-            207.182
+            138.326,
+            207.219
           ],
           [
-            139.789,
-            210.574
+            138.416,
+            210.611
           ],
           [
             107.68,
@@ -2716,7 +2718,7 @@
           ]
         ]
       },
-      "text": "Praia Ana Cecília Leão, 1538"
+      "text": "Praia Ana Cecília Leão, 673"
     },
     {
       "element_id": "e00083",
@@ -2848,7 +2850,7 @@
           ]
         ]
       },
-      "text": "60264-525"
+      "text": "99400-259"
     },
     {
       "element_id": "e00087",
@@ -2891,9 +2893,9 @@
       "page": 1,
       "bbox": {
         "x": 16.079,
-        "y": 226.916,
-        "w": 21.496,
-        "h": 3.964,
+        "y": 226.934,
+        "w": 20.809,
+        "h": 3.945,
         "unit": "mm",
         "obb_points": [
           [
@@ -2901,12 +2903,12 @@
             227.487
           ],
           [
-            37.485,
-            226.916
+            36.798,
+            226.934
           ],
           [
-            37.575,
-            230.307
+            36.888,
+            230.326
           ],
           [
             16.17,
@@ -2914,7 +2916,7 @@
           ]
         ]
       },
-      "text": "4312351 - Montauri"
+      "text": "4320677 - Sinimbu"
     },
     {
       "element_id": "e00089",
@@ -2957,9 +2959,9 @@
       "page": 1,
       "bbox": {
         "x": 108.043,
-        "y": 224.544,
-        "w": 18.341,
-        "h": 3.879,
+        "y": 224.58,
+        "w": 16.969,
+        "h": 3.843,
         "unit": "mm",
         "obb_points": [
           [
@@ -2967,12 +2969,12 @@
             225.031
           ],
           [
-            126.294,
-            224.544
+            124.921,
+            224.58
           ],
           [
-            126.385,
-            227.935
+            125.012,
+            227.972
           ],
           [
             108.134,
@@ -2980,7 +2982,7 @@
           ]
         ]
       },
-      "text": "(48) 96158-1177"
+      "text": "(48) 4028-5799"
     },
     {
       "element_id": "e00091",
@@ -3108,7 +3110,7 @@
           ]
         ]
       },
-      "text": "734225674944"
+      "text": "497337594351"
     },
     {
       "element_id": "e00095",
@@ -3146,11 +3148,11 @@
       "bbox": {
         "x": 14.002,
         "y": 22.587,
-        "w": 21.815,
+        "w": 26.211,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Comercial Pires ME"
+      "text": "Serviços de Pires LTDA"
     },
     {
       "element_id": "e00098",
@@ -3178,7 +3180,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "67.568.361/8090-17"
+      "text": "78.675.683/6180-65"
     },
     {
       "element_id": "e00100",
@@ -3204,11 +3206,11 @@
       "bbox": {
         "x": 14.002,
         "y": 31.085,
-        "w": 22.237,
+        "w": 20.864,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Largo de Rios, 1982"
+      "text": "Largo de Rios, 570"
     },
     {
       "element_id": "e00102",
@@ -3268,7 +3270,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "54845-704"
+      "text": "19183-990"
     },
     {
       "element_id": "e00106",
@@ -3294,11 +3296,11 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 21.689,
+        "w": 30.199,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4304507 - Canguçu"
+      "text": "4316303 - Roque Gonzales"
     },
     {
       "element_id": "e00108",
@@ -3328,7 +3330,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(11) 99012-6181"
+      "text": "(31) 91759-2805"
     },
     {
       "element_id": "e00110",
@@ -3396,11 +3398,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 11.942,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU22242"
+      "text": "5625803"
     },
     {
       "element_id": "e00115",
@@ -3426,11 +3428,11 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 15.234,
+        "w": 77.41,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cimento 50kg"
+      "text": "Chapas e folhas, não armadas coradas na massa, opacificadas Tecvix"
     },
     {
       "element_id": "e00117",
@@ -3460,7 +3462,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25238643"
+      "text": "70031200"
     },
     {
       "element_id": "e00119",
@@ -3479,7 +3481,8 @@
     {
       "element_id": "e00120",
       "field_ids": [
-        "item_1_cfop"
+        "item_1_cfop",
+        "item_3_cfop"
       ],
       "role": "content",
       "page": 2,
@@ -3514,11 +3517,11 @@
       "bbox": {
         "x": 140.0,
         "y": 69.587,
-        "w": 2.882,
+        "w": 3.43,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "LT"
+      "text": "M2"
     },
     {
       "element_id": "e00123",
@@ -3544,11 +3547,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "52,0000"
+      "text": "1,8147"
     },
     {
       "element_id": "e00125",
@@ -3567,8 +3570,6 @@
     {
       "element_id": "e00126",
       "field_ids": [
-        "total_vbc",
-        "total_vprod",
         "item_1_vtotal"
       ],
       "role": "content",
@@ -3576,11 +3577,11 @@
       "bbox": {
         "x": 176.001,
         "y": 69.587,
-        "w": 12.357,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "113.298,12"
+      "text": "261,72"
     },
     {
       "element_id": "e00127",
@@ -3606,11 +3607,11 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 12.357,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2.178,8100"
+      "text": "144,2200"
     },
     {
       "element_id": "e00129",
@@ -3662,11 +3663,11 @@
       "bbox": {
         "x": 103.999,
         "y": 78.086,
-        "w": 2.882,
+        "w": 3.43,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "LT"
+      "text": "M2"
     },
     {
       "element_id": "e00133",
@@ -3690,11 +3691,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "52,0000"
+      "text": "1,8147"
     },
     {
       "element_id": "e00135",
@@ -3720,11 +3721,11 @@
       "bbox": {
         "x": 14.002,
         "y": 86.588,
-        "w": 11.942,
+        "w": 10.019,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU28663"
+      "text": "SER-168"
     },
     {
       "element_id": "e00137",
@@ -3750,11 +3751,11 @@
       "bbox": {
         "x": 36.001,
         "y": 86.588,
-        "w": 38.02,
+        "w": 36.096,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de manutenção preventiva"
+      "text": "Serviço de manutenção corretiva"
     },
     {
       "element_id": "e00139",
@@ -3773,8 +3774,7 @@
     {
       "element_id": "e00140",
       "field_ids": [
-        "item_2_ncm",
-        "item_3_ncm"
+        "item_2_ncm"
       ],
       "role": "content",
       "page": 2,
@@ -3804,8 +3804,7 @@
     {
       "element_id": "e00142",
       "field_ids": [
-        "item_2_cfop",
-        "item_3_cfop"
+        "item_2_cfop"
       ],
       "role": "content",
       "page": 2,
@@ -3874,7 +3873,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6,0000"
+      "text": "4,0000"
     },
     {
       "element_id": "e00147",
@@ -3893,6 +3892,7 @@
     {
       "element_id": "e00148",
       "field_ids": [
+        "issqn_vserv",
         "item_2_vtotal"
       ],
       "role": "content",
@@ -3904,7 +3904,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "26.757,96"
+      "text": "12.774,48"
     },
     {
       "element_id": "e00149",
@@ -3934,7 +3934,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4.459,6600"
+      "text": "3.193,6200"
     },
     {
       "element_id": "e00151",
@@ -4018,7 +4018,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6,0000"
+      "text": "4,0000"
     },
     {
       "element_id": "e00157",
@@ -4048,7 +4048,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5180029"
+      "text": "7845897"
     },
     {
       "element_id": "e00159",
@@ -4074,11 +4074,11 @@
       "bbox": {
         "x": 36.001,
         "y": 103.588,
-        "w": 36.096,
+        "w": 47.771,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de manutenção corretiva"
+      "text": "Lã não cardada nem penteada carbonizada"
     },
     {
       "element_id": "e00161",
@@ -4096,17 +4096,19 @@
     },
     {
       "element_id": "e00162",
-      "field_ids": [],
-      "role": "unlabeled",
+      "field_ids": [
+        "item_3_ncm"
+      ],
+      "role": "content",
       "page": 2,
       "bbox": {
         "x": 101.999,
         "y": 103.588,
-        "w": 2.746,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "00"
+      "text": "51013000"
     },
     {
       "element_id": "e00163",
@@ -4134,7 +4136,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5933"
+      "text": "5102"
     },
     {
       "element_id": "e00165",
@@ -4158,11 +4160,11 @@
       "bbox": {
         "x": 140.0,
         "y": 103.588,
-        "w": 3.294,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SV"
+      "text": "KG"
     },
     {
       "element_id": "e00167",
@@ -4188,11 +4190,11 @@
       "bbox": {
         "x": 154.002,
         "y": 103.588,
-        "w": 7.552,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3,0000"
+      "text": "973,8316"
     },
     {
       "element_id": "e00169",
@@ -4218,11 +4220,11 @@
       "bbox": {
         "x": 176.001,
         "y": 103.588,
-        "w": 9.611,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.553,10"
+      "text": "75.900,43"
     },
     {
       "element_id": "e00171",
@@ -4248,11 +4250,11 @@
       "bbox": {
         "x": 14.002,
         "y": 112.086,
-        "w": 10.298,
+        "w": 8.925,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "517,7000"
+      "text": "77,9400"
     },
     {
       "element_id": "e00173",
@@ -4304,11 +4306,11 @@
       "bbox": {
         "x": 103.999,
         "y": 112.086,
-        "w": 3.294,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SV"
+      "text": "KG"
     },
     {
       "element_id": "e00177",
@@ -4332,11 +4334,11 @@
       "bbox": {
         "x": 148.999,
         "y": 112.086,
-        "w": 7.552,
+        "w": 10.298,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3,0000"
+      "text": "973,8316"
     },
     {
       "element_id": "e00179",
@@ -4368,17 +4370,20 @@
     },
     {
       "element_id": "e00181",
-      "field_ids": [],
-      "role": "unlabeled",
+      "field_ids": [
+        "total_vbc",
+        "total_vprod"
+      ],
+      "role": "content",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 133.585,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "113.298,12"
+      "text": "76.162,15"
     },
     {
       "element_id": "e00182",
@@ -4397,19 +4402,18 @@
     {
       "element_id": "e00183",
       "field_ids": [
-        "total_vicms",
-        "item_1_vicms"
+        "total_vicms"
       ],
       "role": "content",
       "page": 2,
       "bbox": {
         "x": 60.0,
         "y": 133.585,
-        "w": 9.611,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "7.930,87"
+      "text": "12.947,56"
     },
     {
       "element_id": "e00184",
@@ -4428,7 +4432,8 @@
     {
       "element_id": "e00185",
       "field_ids": [
-        "item_1_cst"
+        "item_1_cst",
+        "item_3_cst"
       ],
       "role": "content",
       "page": 2,
@@ -4491,11 +4496,11 @@
       "bbox": {
         "x": 14.002,
         "y": 142.087,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "113.298,12"
+      "text": "76.162,15"
     },
     {
       "element_id": "e00190",
@@ -4631,11 +4636,11 @@
       "bbox": {
         "x": 60.0,
         "y": 150.585,
-        "w": 12.357,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "141.609,18"
+      "text": "88.936,63"
     },
     {
       "element_id": "e00200",
@@ -4687,11 +4692,11 @@
       "bbox": {
         "x": 152.001,
         "y": 150.585,
-        "w": 22.655,
+        "w": 21.282,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2.336,56 / 10.762,30"
+      "text": "1.253,82 / 5.775,17"
     },
     {
       "element_id": "e00204",
@@ -4729,11 +4734,11 @@
       "bbox": {
         "x": 14.002,
         "y": 172.087,
-        "w": 81.944,
+        "w": 81.121,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Referente ao contrato 782874. Retenção de PIS/COFINS/CSLL conforme l"
+      "text": "Mercadoria entregue conforme pedido 384072. Vendedor: Gabriel Vascon"
     },
     {
       "element_id": "e00207",
@@ -4784,7 +4789,7 @@
         "field_id": null,
         "text": [
           "Recebemos",
-          "Em 06 de 02 de 2023"
+          "Em 11 de 02 de 2025"
         ]
       },
       {
@@ -4818,54 +4823,54 @@
         },
         "field_id": "emit_cnpj_cpf",
         "text": [
-          "[55.220.270/8847-26]",
-          "DISTRIBUIDORA DE MOREIRA LTDA",
-          "PRAIA ANA CECÍLIA LEÃO, 1538",
-          "BARÃO HOMEM DE MELO 2ª SEÇÃO - CEP 6",
-          "MONTAURI - RS"
+          "[55.522.027/0884-78]",
+          "TRANSPORTES MOREIRA S.A.",
+          "PRAIA ANA CECÍLIA LEÃO, 673",
+          "BARÃO HOMEM DE MELO 2ª SEÇÃO - CEP 9",
+          "SINIMBU - RS"
         ]
       }
     ]
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2302-55.220.270/8847-26-55-001-000.270.432-123.029.360-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n270432\nData de Emissão\n06/02/2023 11:28:37-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n270432\nData de Emissão\n06/02/2023 11:28:37-03:00\nData Saída/Entrada\n06/02/2023\nValor Total da Nota\n141.609,18\nEmitente\nCNPJ\n55.220.270/8847-26\nNome / Razão Social\nDistribuidora de Moreira LTDA\nInscrição Estadual\n734225674944\nUF\nRS\nDestinatário\nCNPJ\n67.568.361/8090-17\nNome / Razão Social\nComercial Pires ME\nInscrição Estadual\n443575522610\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\n2nNqJH4uQegEJ4sR6pInzx5P\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100237754301232\nData / Hora\n06/02/2023 às 11:33:45-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Moreira LTDA\nNome Fantasia\nTransportes Nascimento ME\nCNPJ\n55.220.270/8847-26\nEndereço\nPraia Ana Cecília Leão, 1538\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n60264-525\nMunicípio\n4312351 - Montauri\nTelefone\n(48) 96158-1177\nUF\nRS\nInscrição Estadual\n734225674944\n\nDados do Destinatário / Remetente\nNome / Razão Social\nComercial Pires ME\nCNPJ / CPF\n67.568.361/8090-17\nEndereço\nLargo de Rios, 1982\nBairro / Distrito\nBernadete\nCEP\n54845-704\nMunicípio\n4304507 - Canguçu\nTelefone\n(11) 99012-6181\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU22242\nDescrição\nCimento 50kg\nNCM\n25238643\nCFOP\n5102\nUnid.\nLT\nQtd.\n52,0000\nValor(R$)\n113.298,12\nValor Unitário Comercial\n2.178,8100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nLT\nQuantidade Tributável\n52,0000\nItem 2 - Cód.\nSKU28663\nDescrição\nServiço de manutenção preventiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n6,0000\nValor(R$)\n26.757,96\nValor Unitário Comercial\n4.459,6600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n6,0000\nItem 3 - Cód.\n5180029\nDescrição\nServiço de manutenção corretiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n3,0000\nValor(R$)\n1.553,10\nValor Unitário Comercial\n517,7000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n3,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n113.298,12\nValor do ICMS\n7.930,87\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n113.298,12\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n141.609,18\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n2.336,56 / 10.762,30\nInformações Adicionais\nDescrição\nReferente ao contrato 782874. Retenção de PIS/COFINS/CSLL conforme l\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2502-55.522.027/0884-78-55-010-000.883.401-191.094.286-6\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n883401\nData de Emissão\n11/02/2025 13:01:50-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n883401\nData de Emissão\n11/02/2025 13:01:50-03:00\nData Saída/Entrada\n11/02/2025\nValor Total da Nota\n88.936,63\nEmitente\nCNPJ\n55.522.027/0884-78\nNome / Razão Social\nTransportes Moreira S.A.\nInscrição Estadual\n497337594351\nUF\nRS\nDestinatário\nCNPJ\n78.675.683/6180-65\nNome / Razão Social\nServiços de Pires LTDA\nInscrição Estadual\n501927625471\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nqmi2nNqJH4uQegEJ4sR6pInz\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100251463831124\nData / Hora\n11/02/2025 às 13:10:42-03:00\nDados do Emitente\nNome / Razão Social\nTransportes Moreira S.A.\nNome Fantasia\nDistribuidora de Nascimento LTDA\nCNPJ\n55.522.027/0884-78\nEndereço\nPraia Ana Cecília Leão, 673\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n99400-259\nMunicípio\n4320677 - Sinimbu\nTelefone\n(48) 4028-5799\nUF\nRS\nInscrição Estadual\n497337594351\n\nDados do Destinatário / Remetente\nNome / Razão Social\nServiços de Pires LTDA\nCNPJ / CPF\n78.675.683/6180-65\nEndereço\nLargo de Rios, 570\nBairro / Distrito\nBernadete\nCEP\n19183-990\nMunicípio\n4316303 - Roque Gonzales\nTelefone\n(31) 91759-2805\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\n5625803\nDescrição\nChapas e folhas, não armadas coradas na massa, opacificadas Tecvix\nNCM\n70031200\nCFOP\n5102\nUnid.\nM2\nQtd.\n1,8147\nValor(R$)\n261,72\nValor Unitário Comercial\n144,2200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM2\nQuantidade Tributável\n1,8147\nItem 2 - Cód.\nSER-168\nDescrição\nServiço de manutenção corretiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n4,0000\nValor(R$)\n12.774,48\nValor Unitário Comercial\n3.193,6200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n4,0000\nItem 3 - Cód.\n7845897\nDescrição\nLã não cardada nem penteada carbonizada\nNCM\n51013000\nCFOP\n5102\nUnid.\nKG\nQtd.\n973,8316\nValor(R$)\n75.900,43\nValor Unitário Comercial\n77,9400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n973,8316\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n76.162,15\nValor do ICMS\n12.947,56\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n76.162,15\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n88.936,63\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n1.253,82 / 5.775,17\nInformações Adicionais\nDescrição\nMercadoria entregue conforme pedido 384072. Vendedor: Gabriel Vascon\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2302-55.220.270/8847-26-55-001-000.270.432-123.029.360-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n270432\nData de Emissão\n06/02/2023 11:28:37-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n270432\nData de Emissão\n06/02/2023 11:28:37-03:00\nData Saída/Entrada\n06/02/2023\nValor Total da Nota\n141.609,18\nEmitente\nCNPJ\n55.220.270/8847-26\nNome / Razão Social\nDistribuidora de Moreira LTDA\nInscrição Estadual\n734225674944\nUF\nRS\nDestinatário\nCNPJ\n67.568.361/8090-17\nNome / Razão Social\nComercial Pires ME\nInscrição Estadual\n443575522610\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\n2nNqJH4uQegEJ4sR6pInzx5P\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100237754301232\nData / Hora\n06/02/2023 às 11:33:45-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Moreira LTDA\nNome Fantasia\nTransportes Nascimento ME\nCNPJ\n55.220.270/8847-26\nEndereço\nPraia Ana Cecília Leão, 1538\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n60264-525\nMunicípio\n4312351 - Montauri\nTelefone\n(48) 96158-1177\nUF\nRS\nInscrição Estadual\n734225674944\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2502-55.522.027/0884-78-55-010-000.883.401-191.094.286-6\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n883401\nData de Emissão\n11/02/2025 13:01:50-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n883401\nData de Emissão\n11/02/2025 13:01:50-03:00\nData Saída/Entrada\n11/02/2025\nValor Total da Nota\n88.936,63\nEmitente\nCNPJ\n55.522.027/0884-78\nNome / Razão Social\nTransportes Moreira S.A.\nInscrição Estadual\n497337594351\nUF\nRS\nDestinatário\nCNPJ\n78.675.683/6180-65\nNome / Razão Social\nServiços de Pires LTDA\nInscrição Estadual\n501927625471\nUF\nRS\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nqmi2nNqJH4uQegEJ4sR6pInz\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100251463831124\nData / Hora\n11/02/2025 às 13:10:42-03:00\nDados do Emitente\nNome / Razão Social\nTransportes Moreira S.A.\nNome Fantasia\nDistribuidora de Nascimento LTDA\nCNPJ\n55.522.027/0884-78\nEndereço\nPraia Ana Cecília Leão, 673\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n99400-259\nMunicípio\n4320677 - Sinimbu\nTelefone\n(48) 4028-5799\nUF\nRS\nInscrição Estadual\n497337594351\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nComercial Pires ME\nCNPJ / CPF\n67.568.361/8090-17\nEndereço\nLargo de Rios, 1982\nBairro / Distrito\nBernadete\nCEP\n54845-704\nMunicípio\n4304507 - Canguçu\nTelefone\n(11) 99012-6181\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU22242\nDescrição\nCimento 50kg\nNCM\n25238643\nCFOP\n5102\nUnid.\nLT\nQtd.\n52,0000\nValor(R$)\n113.298,12\nValor Unitário Comercial\n2.178,8100\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nLT\nQuantidade Tributável\n52,0000\nItem 2 - Cód.\nSKU28663\nDescrição\nServiço de manutenção preventiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n6,0000\nValor(R$)\n26.757,96\nValor Unitário Comercial\n4.459,6600\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n6,0000\nItem 3 - Cód.\n5180029\nDescrição\nServiço de manutenção corretiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n3,0000\nValor(R$)\n1.553,10\nValor Unitário Comercial\n517,7000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n3,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n113.298,12\nValor do ICMS\n7.930,87\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n113.298,12\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n141.609,18\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n2.336,56 / 10.762,30\nInformações Adicionais\nDescrição\nReferente ao contrato 782874. Retenção de PIS/COFINS/CSLL conforme l\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nServiços de Pires LTDA\nCNPJ / CPF\n78.675.683/6180-65\nEndereço\nLargo de Rios, 570\nBairro / Distrito\nBernadete\nCEP\n19183-990\nMunicípio\n4316303 - Roque Gonzales\nTelefone\n(31) 91759-2805\nUF\nRS\nDados dos Produtos e Serviços\nItem 1 - Cód.\n5625803\nDescrição\nChapas e folhas, não armadas coradas na massa, opacificadas Tecvix\nNCM\n70031200\nCFOP\n5102\nUnid.\nM2\nQtd.\n1,8147\nValor(R$)\n261,72\nValor Unitário Comercial\n144,2200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nM2\nQuantidade Tributável\n1,8147\nItem 2 - Cód.\nSER-168\nDescrição\nServiço de manutenção corretiva\nNCM\n00\nCFOP\n5933\nUnid.\nSV\nQtd.\n4,0000\nValor(R$)\n12.774,48\nValor Unitário Comercial\n3.193,6200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nSV\nQuantidade Tributável\n4,0000\nItem 3 - Cód.\n7845897\nDescrição\nLã não cardada nem penteada carbonizada\nNCM\n51013000\nCFOP\n5102\nUnid.\nKG\nQtd.\n973,8316\nValor(R$)\n75.900,43\nValor Unitário Comercial\n77,9400\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n973,8316\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n76.162,15\nValor do ICMS\n12.947,56\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n76.162,15\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n88.936,63\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n1.253,82 / 5.775,17\nInformações Adicionais\nDescrição\nMercadoria entregue conforme pedido 384072. Vendedor: Gabriel Vascon\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 67,
-    "fields_matched_to_bbox": 52,
-    "match_rate": 0.776
+    "fields_total": 69,
+    "fields_matched_to_bbox": 54,
+    "match_rate": 0.783
   },
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "55220270884726",
-        "raw_value": "55220270884726",
+        "value": "55522027088478",
+        "raw_value": "55522027088478",
         "bbox_ref": "e00028"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Distribuidora de Moreira LTDA",
-        "raw_value": "Distribuidora de Moreira LTDA",
+        "value": "Transportes Moreira S.A.",
+        "raw_value": "Transportes Moreira S.A.",
         "bbox_ref": "e00030"
       },
       "fantasy_name": {
-        "value": "Transportes Nascimento ME",
-        "raw_value": "Transportes Nascimento ME",
+        "value": "Distribuidora de Nascimento LTDA",
+        "raw_value": "Distribuidora de Nascimento LTDA",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "734225674944",
-        "raw_value": "734225674944",
+        "value": "497337594351",
+        "raw_value": "497337594351",
         "bbox_ref": "e00032"
       },
       "tax_regime_crt": "normal",
@@ -4876,8 +4881,8 @@
           "bbox_ref": "e00082"
         },
         "number": {
-          "value": "1538",
-          "raw_value": "1538",
+          "value": "673",
+          "raw_value": "673",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -4886,8 +4891,8 @@
           "bbox_ref": "e00084"
         },
         "municipality": {
-          "value": "Montauri",
-          "raw_value": "Montauri",
+          "value": "Sinimbu",
+          "raw_value": "Sinimbu",
           "bbox_ref": "e00088"
         },
         "uf": {
@@ -4896,27 +4901,27 @@
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "60264525",
-          "raw_value": "60264525",
+          "value": "99400259",
+          "raw_value": "99400259",
           "bbox_ref": "e00086"
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "67568361809017",
-        "raw_value": "67568361809017",
+        "value": "78675683618065",
+        "raw_value": "78675683618065",
         "bbox_ref": "e00037"
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Comercial Pires ME",
-        "raw_value": "Comercial Pires ME",
+        "value": "Serviços de Pires LTDA",
+        "raw_value": "Serviços de Pires LTDA",
         "bbox_ref": "e00039"
       },
       "state_registration": {
-        "value": "443575522610",
-        "raw_value": "443575522610",
+        "value": "501927625471",
+        "raw_value": "501927625471",
         "bbox_ref": "e00041"
       },
       "address": {
@@ -4926,8 +4931,8 @@
           "bbox_ref": "e00101"
         },
         "number": {
-          "value": "1982",
-          "raw_value": "1982",
+          "value": "570",
+          "raw_value": "570",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -4936,8 +4941,8 @@
           "bbox_ref": "e00103"
         },
         "municipality": {
-          "value": "Canguçu",
-          "raw_value": "Canguçu",
+          "value": "Roque Gonzales",
+          "raw_value": "Roque Gonzales",
           "bbox_ref": "e00107"
         },
         "uf": {
@@ -4946,8 +4951,8 @@
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "54845704",
-          "raw_value": "54845704",
+          "value": "19183990",
+          "raw_value": "19183990",
           "bbox_ref": "e00105"
         }
       }
@@ -4956,23 +4961,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "270432",
-        "raw_value": "270432",
+        "value": "883401",
+        "raw_value": "883401",
         "bbox_ref": "e00010"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "10",
+        "raw_value": "10",
         "bbox_ref": "e00017"
       },
       "issue_date": {
-        "value": "2023-02-06T11:28:37-03:00",
-        "raw_value": "2023-02-06T11:28:37-03:00",
+        "value": "2025-02-11T13:01:50-03:00",
+        "raw_value": "2025-02-11T13:01:50-03:00",
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00230255220270884726550010002704321230293602",
-        "raw_value": "00230255220270884726550010002704321230293602",
+        "value": "00250255522027088478550100008834011910942866",
+        "raw_value": "00250255522027088478550100008834011910942866",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -4985,31 +4990,35 @@
         "raw_value": "Venda",
         "bbox_ref": "e00060"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100237754301232",
-        "raw_value": "100237754301232",
+        "value": "100251463831124",
+        "raw_value": "100251463831124",
         "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "141609.18",
-        "raw_value": 141609.18,
+        "value": "88936.63",
+        "raw_value": 88936.63,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "113298.12",
-        "raw_value": 113298.12,
-        "bbox_ref": "e00126"
+        "value": "76162.15",
+        "raw_value": 76162.15,
+        "bbox_ref": "e00181"
       },
       "icms_base": {
-        "value": "113298.12",
-        "raw_value": 113298.12,
-        "bbox_ref": "e00126"
+        "value": "76162.15",
+        "raw_value": 76162.15,
+        "bbox_ref": "e00181"
       },
       "icms_total": {
-        "value": "7930.87",
-        "raw_value": 7930.87,
+        "value": "12947.56",
+        "raw_value": 12947.56,
         "bbox_ref": "e00183"
       },
       "icms_st_base": {
@@ -5048,73 +5057,83 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "24224.25",
-        "raw_value": 24224.25,
+        "value": "20615.27",
+        "raw_value": 20615.27,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
-        "value": "28311.06",
-        "raw_value": 28311.06,
-        "bbox_ref": null
+        "value": "12774.48",
+        "raw_value": 12774.48,
+        "bbox_ref": "e00148"
       },
       "iss_total": {
-        "value": "833.80",
-        "raw_value": 833.8,
+        "value": "638.72",
+        "raw_value": 638.72,
         "bbox_ref": null
       }
     },
     "carrier": {
       "freight_mode": "0",
       "tax_id": {
-        "value": "20133574087596",
-        "raw_value": "20133574087596",
+        "value": "SDE9TB16000193",
+        "raw_value": "SDE9TB16000193",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Transportes Vieira EIRELI",
-        "raw_value": "Transportes Vieira EIRELI",
+        "value": "Transportes Vieira S.A.",
+        "raw_value": "Transportes Vieira S.A.",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "372103068217",
-        "raw_value": "372103068217",
+        "value": "332677241590",
+        "raw_value": "332677241590",
         "bbox_ref": null
       },
       "address": {
-        "value": "Vale João Lucas Nogueira, 598",
-        "raw_value": "Vale João Lucas Nogueira, 598",
+        "value": "Vale João Lucas Nogueira, 1062",
+        "raw_value": "Vale João Lucas Nogueira, 1062",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "Nova Luzitânia",
-        "raw_value": "Nova Luzitânia",
+        "value": "Ji-Paraná",
+        "raw_value": "Ji-Paraná",
         "bbox_ref": null
       },
       "vehicle_plate": {
-        "value": "OGR1W31",
-        "raw_value": "OGR1W31",
+        "value": "UKY7J60",
+        "raw_value": "UKY7J60",
         "bbox_ref": null
       },
       "volumes": {
         "quantity": {
-          "value": "263",
-          "raw_value": "263",
-          "bbox_ref": null
+          "value": "40",
+          "raw_value": "40",
+          "bbox_ref": "e00006"
         },
         "species": {
-          "value": "CAIXA",
-          "raw_value": "CAIXA",
+          "value": "PACOTE",
+          "raw_value": "PACOTE",
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "25.927",
-          "raw_value": "25.927",
+          "value": "1739.770",
+          "raw_value": "1739.770",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "24.571",
-          "raw_value": "24.571",
+          "value": "1688.008",
+          "raw_value": "1688.008",
           "bbox_ref": null
         }
       }
@@ -5124,18 +5143,18 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU22242",
-          "raw_value": "SKU22242",
+          "value": "5625803",
+          "raw_value": "5625803",
           "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Cimento 50kg",
-          "raw_value": "Cimento 50kg",
+          "value": "Chapas e folhas, não armadas coradas na massa, opacificadas Tecvix",
+          "raw_value": "Chapas e folhas, não armadas coradas na massa, opacificadas Tecvix",
           "bbox_ref": "e00116"
         },
         "ncm": {
-          "value": "25238643",
-          "raw_value": "25238643",
+          "value": "70031200",
+          "raw_value": "70031200",
           "bbox_ref": "e00118"
         },
         "cfop": {
@@ -5149,47 +5168,49 @@
           "bbox_ref": "e00185"
         },
         "unit": {
-          "value": "LT",
-          "raw_value": "LT",
+          "value": "M2",
+          "raw_value": "M2",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "52.0000",
-          "raw_value": 52.0,
+          "value": "1.8147",
+          "raw_value": 1.8147,
           "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "2178.8100000000",
-          "raw_value": 2178.81,
+          "value": "144.2200000000",
+          "raw_value": 144.22,
           "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "113298.12",
-          "raw_value": 113298.12,
+          "value": "261.72",
+          "raw_value": 261.72,
           "bbox_ref": "e00126"
         },
         "icms_value": {
-          "value": "7930.87",
-          "raw_value": 7930.87,
-          "bbox_ref": "e00183"
+          "value": "44.49",
+          "raw_value": 44.49,
+          "bbox_ref": null
         },
         "ipi_value": {
           "value": "0.00",
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": "1003300",
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "SKU28663",
-          "raw_value": "SKU28663",
+          "value": "SER-168",
+          "raw_value": "SER-168",
           "bbox_ref": "e00136"
         },
         "description": {
-          "value": "Serviço de manutenção preventiva",
-          "raw_value": "Serviço de manutenção preventiva",
+          "value": "Serviço de manutenção corretiva",
+          "raw_value": "Serviço de manutenção corretiva",
           "bbox_ref": "e00138"
         },
         "ncm": {
@@ -5213,18 +5234,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "6.0000",
-          "raw_value": 6.0,
+          "value": "4.0000",
+          "raw_value": 4.0,
           "bbox_ref": "e00146"
         },
         "unit_price": {
-          "value": "4459.6600000000",
-          "raw_value": 4459.66,
+          "value": "3193.6200000000",
+          "raw_value": 3193.62,
           "bbox_ref": "e00150"
         },
         "total_price": {
-          "value": "26757.96",
-          "raw_value": 26757.96,
+          "value": "12774.48",
+          "raw_value": 12774.48,
           "bbox_ref": "e00148"
         },
         "icms_value": {
@@ -5237,58 +5258,60 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 3,
         "code": {
-          "value": "5180029",
-          "raw_value": "5180029",
+          "value": "7845897",
+          "raw_value": "7845897",
           "bbox_ref": "e00158"
         },
         "description": {
-          "value": "Serviço de manutenção corretiva",
-          "raw_value": "Serviço de manutenção corretiva",
+          "value": "Lã não cardada nem penteada carbonizada",
+          "raw_value": "Lã não cardada nem penteada carbonizada",
           "bbox_ref": "e00160"
         },
         "ncm": {
-          "value": "00",
-          "raw_value": "00",
-          "bbox_ref": "e00140"
+          "value": "51013000",
+          "raw_value": "51013000",
+          "bbox_ref": "e00162"
         },
         "cfop": {
-          "value": "5933",
-          "raw_value": "5933",
-          "bbox_ref": "e00142"
+          "value": "5102",
+          "raw_value": "5102",
+          "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "",
-          "raw_value": "",
-          "bbox_ref": null
+          "value": "000",
+          "raw_value": "000",
+          "bbox_ref": "e00185"
         },
         "unit": {
-          "value": "SV",
-          "raw_value": "SV",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "3.0000",
-          "raw_value": 3.0,
+          "value": "973.8316",
+          "raw_value": 973.8316,
           "bbox_ref": "e00168"
         },
         "unit_price": {
-          "value": "517.7000000000",
-          "raw_value": 517.7,
+          "value": "77.9400000000",
+          "raw_value": 77.94,
           "bbox_ref": "e00172"
         },
         "total_price": {
-          "value": "1553.10",
-          "raw_value": 1553.1,
+          "value": "75900.43",
+          "raw_value": 75900.43,
           "bbox_ref": "e00170"
         },
         "icms_value": {
-          "value": "0.00",
-          "raw_value": 0.0,
+          "value": "12903.07",
+          "raw_value": 12903.07,
           "bbox_ref": null
         },
         "ipi_value": {
@@ -5296,6 +5319,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

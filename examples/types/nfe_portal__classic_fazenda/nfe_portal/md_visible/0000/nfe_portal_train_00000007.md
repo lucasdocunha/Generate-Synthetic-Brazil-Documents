@@ -1,8 +1,8 @@
-15/08/2023 Portal da Nota Fiscal Eletrônica
+06/01/2023 Portal da Nota Fiscal Eletrônica
 
 - Chave de Acesso Número NF-e Versão
-- 00-2308-09.617.777/8068-13-55-101-000.448.878-108.678.625-2
-- 448878
+- 00-2301-09.617.777/8068-13-55-001-000.893.658-146.491.658-6
+- 893658
 - 4.00
 
 Dados da NF-e
@@ -10,11 +10,11 @@ Dados da NF-e
 Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor Total da Nota Fiscal
 
 - 55
-- 101
-- 448878
-- 15/08/2023 06:33:53-03:00
-- 15/08/2023 06:33:53-03:00
-- 148.464,53
+- 1
+- 893658
+- 06/01/2023 10:08:09-03:00
+- 06/01/2023 10:08:09-03:00
+- 28.168,12
 
 Emitente
 
@@ -29,24 +29,24 @@ Destinatário
 
 CPF Nome / Razão Social Inscrição Estadual UF Destino da operação Consumidor final Presença do Comprador
 
-- 399.657.742-70
+- 996.577.429-38
 - 1 - Operação Interna
 - Maria Sophia da Paz
 - 1 - Consumidor final
 - 1 - Operação presencial
-- RS
+- BA
 
 Emissão
 
 Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação Tipo da Operação Forma de Pagamento Digest Value da NF-e
 
 - 0 - com aplicativo do Contribuinte
-- Venda
+- Venda de mercadoria adquirida de terceiros
 - 4.0.0
 - 1 - Saída
 - 0 - À vista
 - 1 - Normal
-- IvxSu6J8z/emhjaO1j2H6uz7b3C=
+- z/emhjaO1j2H6uz7b3CXKS9tY9q=
 - 1 - Normal
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -54,9 +54,9 @@ Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
 Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 
 - Autorização de Uso
-- 100236733351421
-- 15/08/2023 às 06:39:46-03:00
-- 15/08/2023 às 06:39:46-03:00
+- 100234620010026
+- 06/01/2023 às 10:15:56-03:00
+- 06/01/2023 às 10:15:56-03:00
 
 ![]()
 

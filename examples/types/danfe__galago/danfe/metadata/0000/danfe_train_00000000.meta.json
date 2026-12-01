@@ -26,13 +26,12 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": false,
     "special_items": false,
-    "issqn": false,
-    "ibs_cbs": true,
+    "issqn": true,
+    "ibs_cbs": false,
     "inf_ad_prod_rate": 0.3,
     "inf_cpl": true,
-    "nfe_proc": false,
+    "nfe_proc": true,
     "n_items": 3,
     "landscape": false,
     "receipt_bottom": true,
@@ -44,7 +43,7 @@
     "decimals": 2,
     "has_logo": true,
     "erp_style": "galago",
-    "vertical_block_labels": false
+    "vertical_block_labels": true
   },
   "render": {
     "receipt_pos": "bottom",
@@ -59,7 +58,7 @@
     "logo_seed": 3669522040784492752,
     "product_table_style": "full_vertical_grid",
     "product_columns_preset": "standard",
-    "vertical_block_labels": false,
+    "vertical_block_labels": true,
     "sub_emit_credit": "",
     "mid_page_credit": "Implante esta NF-e na sua empresa: www.galago.invalid",
     "footer_left_text": "",
@@ -67,12 +66,12 @@
   },
   "doc_formats": {
     "emit": "cnpj_numeric",
-    "dest": "cnpj_alnum",
-    "transp": "cpf"
+    "dest": "cnpj_numeric",
+    "transp": "cnpj_numeric"
   },
   "html": {
     "n_pages_html": 1,
-    "text_fidelity": 0.9914,
+    "text_fidelity": 1.0,
     "style": {
       "font_type": "helvetica",
       "big": false,
@@ -91,7 +90,8 @@
       "footer_right_text": "",
       "erp_style": "galago",
       "margin_mm": 5.0,
-      "md_style": "bullets"
+      "md_style": "bullets",
+      "vertical_block_labels": true
     },
     "occlusion": {
       "artifacts": [],

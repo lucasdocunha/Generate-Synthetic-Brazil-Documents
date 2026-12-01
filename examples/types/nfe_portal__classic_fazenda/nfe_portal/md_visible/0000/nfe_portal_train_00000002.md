@@ -3,7 +3,7 @@
 | Campo | Valor |
 | --- | --- |
 |  | Chave de Acesso Número NF-e Versão |
-|  | 00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7 |
+|  | 00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4 |
 |  | 630014 |
 |  | 4.00 |
 
@@ -18,7 +18,7 @@ Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor T
 |  | 630014 |
 |  | 15/11/2024 23:23:10-03:00 |
 |  | 15/11/2024 23:23:10-03:00 |
-|  | 75.531,38 |
+|  | 19.816,02 |
 
 Emitente
 
@@ -26,10 +26,10 @@ CNPJ Nome / Razão Social Inscrição Estadual UF
 
 | Campo | Valor |
 | --- | --- |
-|  | 06.829.554/1367-53 |
-|  | Serviços de Azevedo LTDA |
-|  | 537649973131 |
-|  | RN |
+|  | W5.0RX.8MN/0001-88 |
+|  | Indústria e Comércio de Azevedo LTDA |
+|  | 511388378227 |
+|  | SP |
 
 Destinatário
 
@@ -37,12 +37,12 @@ CPF Nome / Razão Social Inscrição Estadual UF Destino da operação Consumido
 
 | Campo | Valor |
 | --- | --- |
-|  | 509.868.283-54 |
+|  | 550.986.828-71 |
 |  | 1 - Operação Interna |
 |  | Zoe Fernandes |
 |  | 1 - Consumidor final |
 |  | 1 - Operação presencial |
-|  | BA |
+|  | SP |
 
 Emissão
 
@@ -56,7 +56,7 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 |  | 1 - Saída |
 |  | 0 - À vista |
 |  | 1 - Normal |
-|  | ZZteMEaIE9Cdh31vyyk1WRYiQGH= |
+|  | MEaIE9Cdh31vyyk1WRYiQGHc4Vq= |
 |  | 1 - Normal |
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -66,8 +66,8 @@ Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 | Campo | Valor |
 | --- | --- |
 |  | Autorização de Uso |
-|  | 100241689379849 |
-|  | 15/11/2024 às 23:31:20-03:00 |
-|  | 15/11/2024 às 23:31:20-03:00 |
+|  | 100242691335675 |
+|  | 15/11/2024 às 23:29:17-03:00 |
+|  | 15/11/2024 às 23:29:17-03:00 |
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

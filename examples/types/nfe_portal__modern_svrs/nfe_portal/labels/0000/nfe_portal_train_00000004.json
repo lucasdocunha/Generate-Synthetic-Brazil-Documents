@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000004",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000004.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000004.pdf",
@@ -113,7 +113,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9"
+      "text": "00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2"
     },
     {
       "element_id": "e00006",
@@ -402,7 +402,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "18.543,79"
+      "text": "29.674,28"
     },
     {
       "element_id": "e00026",
@@ -581,7 +581,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "747.936.695-76"
+      "text": "793.669.523-08"
     },
     {
       "element_id": "e00038",
@@ -889,11 +889,11 @@
       "bbox": {
         "x": 14.002,
         "y": 156.586,
-        "w": 7.139,
+        "w": 23.608,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Venda"
+      "text": "Venda de mercadoria"
     },
     {
       "element_id": "e00060",
@@ -973,11 +973,11 @@
       "bbox": {
         "x": 157.0,
         "y": 156.586,
-        "w": 32.118,
+        "w": 34.587,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Q7LeMo/uIqxp3AKl7XawJfJn"
+      "text": "p3AKl7XawJfJnXOuc1aEq0MQ"
     },
     {
       "element_id": "e00066",
@@ -1049,7 +1049,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "100249434959559"
+      "text": "100245720021814"
     },
     {
       "element_id": "e00071",
@@ -1077,7 +1077,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "17/07/2024 às 00:33:56-03:00"
+      "text": "17/07/2024 às 00:29:45-03:00"
     },
     {
       "element_id": "e00073",
@@ -1451,7 +1451,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "747.936.695-76"
+      "text": "793.669.523-08"
     },
     {
       "element_id": "e00099",
@@ -1481,7 +1481,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Ladeira Marques, 385"
+      "text": "Ladeira Marques, 975"
     },
     {
       "element_id": "e00101",
@@ -1541,7 +1541,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "63368-633"
+      "text": "80727-882"
     },
     {
       "element_id": "e00105",
@@ -1567,11 +1567,11 @@
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 25.393,
+        "w": 21.277,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2512721 - Pedro Régis"
+      "text": "2503001 - Caaporã"
     },
     {
       "element_id": "e00107",
@@ -1597,11 +1597,11 @@
       "bbox": {
         "x": 14.002,
         "y": 48.085,
-        "w": 16.884,
+        "w": 18.257,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(71) 5686-0597"
+      "text": "(11) 96402-8922"
     },
     {
       "element_id": "e00109",
@@ -1669,11 +1669,11 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 9.611,
+        "w": 11.942,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1413252"
+      "text": "SKU26395"
     },
     {
       "element_id": "e00114",
@@ -1699,11 +1699,11 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 20.037,
+        "w": 70.53,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cabo elétrico 50m"
+      "text": "ESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA"
     },
     {
       "element_id": "e00116",
@@ -1733,7 +1733,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "85444339"
+      "text": "65010000"
     },
     {
       "element_id": "e00118",
@@ -1818,11 +1818,11 @@
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "23,0000"
+      "text": "5,0000"
     },
     {
       "element_id": "e00124",
@@ -1848,11 +1848,11 @@
       "bbox": {
         "x": 176.001,
         "y": 69.587,
-        "w": 10.984,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "15.355,95"
+      "text": "271,60"
     },
     {
       "element_id": "e00126",
@@ -1878,11 +1878,11 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 10.298,
+        "w": 8.925,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "667,6500"
+      "text": "54,3200"
     },
     {
       "element_id": "e00128",
@@ -1962,11 +1962,11 @@
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "23,0000"
+      "text": "5,0000"
     },
     {
       "element_id": "e00134",
@@ -1992,11 +1992,11 @@
       "bbox": {
         "x": 14.002,
         "y": 86.588,
-        "w": 9.611,
+        "w": 10.293,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2493265"
+      "text": "PRO-853"
     },
     {
       "element_id": "e00136",
@@ -2022,11 +2022,11 @@
       "bbox": {
         "x": 36.001,
         "y": 86.588,
-        "w": 15.234,
+        "w": 94.819,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Cimento 50kg"
+      "text": "PRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104"
     },
     {
       "element_id": "e00138",
@@ -2056,7 +2056,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "25236579"
+      "text": "72085400"
     },
     {
       "element_id": "e00140",
@@ -2108,11 +2108,11 @@
       "bbox": {
         "x": 140.0,
         "y": 86.588,
-        "w": 2.882,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "LT"
+      "text": "KG"
     },
     {
       "element_id": "e00144",
@@ -2138,11 +2138,11 @@
       "bbox": {
         "x": 154.002,
         "y": 86.588,
-        "w": 8.925,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "17,0000"
+      "text": "3.117,9939"
     },
     {
       "element_id": "e00146",
@@ -2168,11 +2168,11 @@
       "bbox": {
         "x": 176.001,
         "y": 86.588,
-        "w": 9.611,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3.187,84"
+      "text": "29.402,68"
     },
     {
       "element_id": "e00148",
@@ -2198,11 +2198,11 @@
       "bbox": {
         "x": 14.002,
         "y": 95.086,
-        "w": 10.298,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "187,5200"
+      "text": "9,4300"
     },
     {
       "element_id": "e00150",
@@ -2254,11 +2254,11 @@
       "bbox": {
         "x": 103.999,
         "y": 95.086,
-        "w": 2.882,
+        "w": 3.568,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "LT"
+      "text": "KG"
     },
     {
       "element_id": "e00154",
@@ -2282,11 +2282,11 @@
       "bbox": {
         "x": 148.999,
         "y": 95.086,
-        "w": 8.925,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "17,0000"
+      "text": "3.117,9939"
     },
     {
       "element_id": "e00156",
@@ -2440,7 +2440,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "18.543,79"
+      "text": "29.674,28"
     },
     {
       "element_id": "e00167",
@@ -2580,7 +2580,7 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "18.543,79"
+      "text": "29.674,28"
     },
     {
       "element_id": "e00177",
@@ -2674,11 +2674,11 @@
       "bbox": {
         "x": 14.002,
         "y": 155.086,
-        "w": 77.963,
+        "w": 74.948,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Referente ao contrato 938480. Valor aproximado dos tributos conforme"
+      "text": "Local de entrega diferente do endereço do destinatário. Não gera dir"
     },
     {
       "element_id": "e00184",
@@ -2720,7 +2720,7 @@
           "MASTERCARD            ************8434",
           "CVAD:362933",
           "CREDITO A VISTA",
-          "VALOR:         18.543,79"
+          "VALOR:         29.674,28"
         ]
       },
       {
@@ -2738,15 +2738,15 @@
     ]
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nData Saída/Entrada\n17/07/2024\nValor Total da Nota\n18.543,79\nEmitente\nCNPJ\nQ7.SGD.VYH/0001-43\nNome / Razão Social\nDistribuidora de Viana ME\nInscrição Estadual\n315097067284\nUF\nPB\nDestinatário\nCPF\n747.936.695-76\nNome / Razão Social\nFelipe Correia\nInscrição Estadual\nUF\nPB\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nQ7LeMo/uIqxp3AKl7XawJfJn\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100249434959559\nData / Hora\n17/07/2024 às 00:33:56-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Viana ME\nNome Fantasia\nAtacado de Marques LTDA\nCNPJ\nQ7.SGD.VYH/0001-43\nEndereço\nColônia Pacheco, 1201\nBairro / Distrito\nMineirão\nCEP\n88900-018\nMunicípio\n2509602 - Monte Horebe\nTelefone\n(19) 4467-2648\nUF\nPB\nInscrição Estadual\n315097067284\n\nDados do Destinatário / Remetente\nNome / Razão Social\nFelipe Correia\nCNPJ / CPF\n747.936.695-76\nEndereço\nLadeira Marques, 385\nBairro / Distrito\nGranja De Freitas\nCEP\n63368-633\nMunicípio\n2512721 - Pedro Régis\nTelefone\n(71) 5686-0597\nUF\nPB\nDados dos Produtos e Serviços\nItem 1 - Cód.\n1413252\nDescrição\nCabo elétrico 50m\nNCM\n85444339\nCFOP\n5102\nUnid.\nUN\nQtd.\n23,0000\nValor(R$)\n15.355,95\nValor Unitário Comercial\n667,6500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n23,0000\nItem 2 - Cód.\n2493265\nDescrição\nCimento 50kg\nNCM\n25236579\nCFOP\n5102\nUnid.\nLT\nQtd.\n17,0000\nValor(R$)\n3.187,84\nValor Unitário Comercial\n187,5200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nLT\nQuantidade Tributável\n17,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n18.543,79\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n18.543,79\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nReferente ao contrato 938480. Valor aproximado dos tributos conforme\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nData Saída/Entrada\n17/07/2024\nValor Total da Nota\n29.674,28\nEmitente\nCNPJ\nQ7.SGD.VYH/0001-43\nNome / Razão Social\nDistribuidora de Viana ME\nInscrição Estadual\n315097067284\nUF\nPB\nDestinatário\nCPF\n793.669.523-08\nNome / Razão Social\nFelipe Correia\nInscrição Estadual\nUF\nPB\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadoria\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\np3AKl7XawJfJnXOuc1aEq0MQ\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100245720021814\nData / Hora\n17/07/2024 às 00:29:45-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Viana ME\nNome Fantasia\nAtacado de Marques LTDA\nCNPJ\nQ7.SGD.VYH/0001-43\nEndereço\nColônia Pacheco, 1201\nBairro / Distrito\nMineirão\nCEP\n88900-018\nMunicípio\n2509602 - Monte Horebe\nTelefone\n(19) 4467-2648\nUF\nPB\nInscrição Estadual\n315097067284\n\nDados do Destinatário / Remetente\nNome / Razão Social\nFelipe Correia\nCNPJ / CPF\n793.669.523-08\nEndereço\nLadeira Marques, 975\nBairro / Distrito\nGranja De Freitas\nCEP\n80727-882\nMunicípio\n2503001 - Caaporã\nTelefone\n(11) 96402-8922\nUF\nPB\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU26395\nDescrição\nESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA\nNCM\n65010000\nCFOP\n5102\nUnid.\nUN\nQtd.\n5,0000\nValor(R$)\n271,60\nValor Unitário Comercial\n54,3200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n5,0000\nItem 2 - Cód.\nPRO-853\nDescrição\nPRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104\nNCM\n72085400\nCFOP\n5102\nUnid.\nKG\nQtd.\n3.117,9939\nValor(R$)\n29.402,68\nValor Unitário Comercial\n9,4300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n3.117,9939\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n29.674,28\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n29.674,28\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nLocal de entrega diferente do endereço do destinatário. Não gera dir\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-180.050.537-9\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nData Saída/Entrada\n17/07/2024\nValor Total da Nota\n18.543,79\nEmitente\nCNPJ\nQ7.SGD.VYH/0001-43\nNome / Razão Social\nDistribuidora de Viana ME\nInscrição Estadual\n315097067284\nUF\nPB\nDestinatário\nCPF\n747.936.695-76\nNome / Razão Social\nFelipe Correia\nInscrição Estadual\nUF\nPB\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nQ7LeMo/uIqxp3AKl7XawJfJn\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100249434959559\nData / Hora\n17/07/2024 às 00:33:56-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Viana ME\nNome Fantasia\nAtacado de Marques LTDA\nCNPJ\nQ7.SGD.VYH/0001-43\nEndereço\nColônia Pacheco, 1201\nBairro / Distrito\nMineirão\nCEP\n88900-018\nMunicípio\n2509602 - Monte Horebe\nTelefone\n(19) 4467-2648\nUF\nPB\nInscrição Estadual\n315097067284\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2407-Q7.SGD.VYH/0001-43-55-010-000.511.910-110.846.135-2\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nDados Básicos\nModelo\n55\nSérie\n10\nNúmero\n511910\nData de Emissão\n17/07/2024 00:28:32-03:00\nData Saída/Entrada\n17/07/2024\nValor Total da Nota\n29.674,28\nEmitente\nCNPJ\nQ7.SGD.VYH/0001-43\nNome / Razão Social\nDistribuidora de Viana ME\nInscrição Estadual\n315097067284\nUF\nPB\nDestinatário\nCPF\n793.669.523-08\nNome / Razão Social\nFelipe Correia\nInscrição Estadual\nUF\nPB\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda de mercadoria\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\np3AKl7XawJfJnXOuc1aEq0MQ\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100245720021814\nData / Hora\n17/07/2024 às 00:29:45-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Viana ME\nNome Fantasia\nAtacado de Marques LTDA\nCNPJ\nQ7.SGD.VYH/0001-43\nEndereço\nColônia Pacheco, 1201\nBairro / Distrito\nMineirão\nCEP\n88900-018\nMunicípio\n2509602 - Monte Horebe\nTelefone\n(19) 4467-2648\nUF\nPB\nInscrição Estadual\n315097067284\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nFelipe Correia\nCNPJ / CPF\n747.936.695-76\nEndereço\nLadeira Marques, 385\nBairro / Distrito\nGranja De Freitas\nCEP\n63368-633\nMunicípio\n2512721 - Pedro Régis\nTelefone\n(71) 5686-0597\nUF\nPB\nDados dos Produtos e Serviços\nItem 1 - Cód.\n1413252\nDescrição\nCabo elétrico 50m\nNCM\n85444339\nCFOP\n5102\nUnid.\nUN\nQtd.\n23,0000\nValor(R$)\n15.355,95\nValor Unitário Comercial\n667,6500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n23,0000\nItem 2 - Cód.\n2493265\nDescrição\nCimento 50kg\nNCM\n25236579\nCFOP\n5102\nUnid.\nLT\nQtd.\n17,0000\nValor(R$)\n3.187,84\nValor Unitário Comercial\n187,5200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nLT\nQuantidade Tributável\n17,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n18.543,79\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n18.543,79\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nReferente ao contrato 938480. Valor aproximado dos tributos conforme\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nFelipe Correia\nCNPJ / CPF\n793.669.523-08\nEndereço\nLadeira Marques, 975\nBairro / Distrito\nGranja De Freitas\nCEP\n80727-882\nMunicípio\n2503001 - Caaporã\nTelefone\n(11) 96402-8922\nUF\nPB\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSKU26395\nDescrição\nESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA\nNCM\n65010000\nCFOP\n5102\nUnid.\nUN\nQtd.\n5,0000\nValor(R$)\n271,60\nValor Unitário Comercial\n54,3200\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n5,0000\nItem 2 - Cód.\nPRO-853\nDescrição\nPRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104\nNCM\n72085400\nCFOP\n5102\nUnid.\nKG\nQtd.\n3.117,9939\nValor(R$)\n29.402,68\nValor Unitário Comercial\n9,4300\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nKG\nQuantidade Tributável\n3.117,9939\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n29.674,28\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n29.674,28\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nInformações Adicionais\nDescrição\nLocal de entrega diferente do endereço do destinatário. Não gera dir\nVoltar\n"
       }
     ]
   },
@@ -2814,8 +2814,8 @@
     },
     "recipient": {
       "tax_id": {
-        "value": "74793669576",
-        "raw_value": "74793669576",
+        "value": "79366952308",
+        "raw_value": "79366952308",
         "bbox_ref": "e00037"
       },
       "tax_id_type": "cpf",
@@ -2832,8 +2832,8 @@
           "bbox_ref": "e00100"
         },
         "number": {
-          "value": "385",
-          "raw_value": "385",
+          "value": "975",
+          "raw_value": "975",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -2842,8 +2842,8 @@
           "bbox_ref": "e00102"
         },
         "municipality": {
-          "value": "Pedro Régis",
-          "raw_value": "Pedro Régis",
+          "value": "Caaporã",
+          "raw_value": "Caaporã",
           "bbox_ref": "e00106"
         },
         "uf": {
@@ -2852,8 +2852,8 @@
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "63368633",
-          "raw_value": "63368633",
+          "value": "80727882",
+          "raw_value": "80727882",
           "bbox_ref": "e00104"
         }
       }
@@ -2861,11 +2861,11 @@
     "pickup": null,
     "delivery": {
       "tax_id": {
-        "value": "23579130547161",
-        "raw_value": "23579130547161",
+        "value": "FMT4C3MI000108",
+        "raw_value": "FMT4C3MI000108",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
         "value": "Atacado de Fonseca ME",
         "raw_value": "Atacado de Fonseca ME",
@@ -2921,8 +2921,8 @@
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "002407Q7SGDVYH000143550100005119101800505379",
-        "raw_value": "002407Q7SGDVYH000143550100005119101800505379",
+        "value": "002407Q7SGDVYH000143550100005119101108461352",
+        "raw_value": "002407Q7SGDVYH000143550100005119101108461352",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2931,25 +2931,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadoria",
+        "raw_value": "Venda de mercadoria",
         "bbox_ref": "e00059"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100249434959559",
-        "raw_value": "100249434959559",
+        "value": "100245720021814",
+        "raw_value": "100245720021814",
         "bbox_ref": "e00070"
       }
     },
     "totals": {
       "total_value": {
-        "value": "18543.79",
-        "raw_value": 18543.79,
+        "value": "29674.28",
+        "raw_value": 29674.28,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "18543.79",
-        "raw_value": 18543.79,
+        "value": "29674.28",
+        "raw_value": 29674.28,
         "bbox_ref": "e00025"
       },
       "icms_base": {
@@ -2998,8 +3002,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "5458.87",
-        "raw_value": 5458.87,
+        "value": "2991.17",
+        "raw_value": 2991.17,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -3019,18 +3033,18 @@
       {
         "index": 1,
         "code": {
-          "value": "1413252",
-          "raw_value": "1413252",
+          "value": "SKU26395",
+          "raw_value": "SKU26395",
           "bbox_ref": "e00113"
         },
         "description": {
-          "value": "Cabo elétrico 50m",
-          "raw_value": "Cabo elétrico 50m",
+          "value": "ESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA",
+          "raw_value": "ESBOCOS NAO ENFORMADOS NEM NA COPA NEM NA ABA",
           "bbox_ref": "e00115"
         },
         "ncm": {
-          "value": "85444339",
-          "raw_value": "85444339",
+          "value": "65010000",
+          "raw_value": "65010000",
           "bbox_ref": "e00117"
         },
         "cfop": {
@@ -3039,8 +3053,8 @@
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
@@ -3049,18 +3063,18 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "23.0000",
-          "raw_value": 23.0,
+          "value": "5.0000",
+          "raw_value": 5.0,
           "bbox_ref": "e00123"
         },
         "unit_price": {
-          "value": "667.6500000000",
-          "raw_value": 667.65,
+          "value": "54.3200000000",
+          "raw_value": 54.32,
           "bbox_ref": "e00127"
         },
         "total_price": {
-          "value": "15355.95",
-          "raw_value": 15355.95,
+          "value": "271.60",
+          "raw_value": 271.6,
           "bbox_ref": "e00125"
         },
         "icms_value": {
@@ -3073,23 +3087,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "2493265",
-          "raw_value": "2493265",
+          "value": "PRO-853",
+          "raw_value": "PRO-853",
           "bbox_ref": "e00135"
         },
         "description": {
-          "value": "Cimento 50kg",
-          "raw_value": "Cimento 50kg",
+          "value": "PRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104",
+          "raw_value": "PRODUTOS LAMINADOS PLANOS DE ESPESSURA INFERIOR A 3 MM MOD M104",
           "bbox_ref": "e00137"
         },
         "ncm": {
-          "value": "25236579",
-          "raw_value": "25236579",
+          "value": "72085400",
+          "raw_value": "72085400",
           "bbox_ref": "e00139"
         },
         "cfop": {
@@ -3098,28 +3114,28 @@
           "bbox_ref": "e00119"
         },
         "cst_csosn": {
-          "value": "0500",
-          "raw_value": "0500",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "LT",
-          "raw_value": "LT",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "17.0000",
-          "raw_value": 17.0,
+          "value": "3117.9939",
+          "raw_value": 3117.9939,
           "bbox_ref": "e00145"
         },
         "unit_price": {
-          "value": "187.5200000000",
-          "raw_value": 187.52,
+          "value": "9.4300000000",
+          "raw_value": 9.43,
           "bbox_ref": "e00149"
         },
         "total_price": {
-          "value": "3187.84",
-          "raw_value": 3187.84,
+          "value": "29402.68",
+          "raw_value": 29402.68,
           "bbox_ref": "e00147"
         },
         "icms_value": {
@@ -3132,7 +3148,9 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": null,
+        "gtin": null,
+        "additional_info": "Cor: Branco. Embalagem com 19 unidades."
       }
     ]
   },

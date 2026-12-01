@@ -1,10 +1,10 @@
-27/09/2025 Portal da Nota Fiscal Eletrônica
+19/11/2025 Portal da Nota Fiscal Eletrônica
 
 | Campo | Valor |
 | --- | --- |
 |  | Chave de Acesso Número NF-e Versão |
-|  | 00-2509-8Z.NZ2.IXV/0001-10-55-101-000.458.105-119.244.919-8 |
-|  | 458105 |
+|  | 00-2511-I5.8ZN.Z2I/0001-90-55-003-000.791.399-109.754.742-1 |
+|  | 791399 |
 |  | 4.00 |
 
 Dados da NF-e
@@ -14,11 +14,11 @@ Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor T
 | Campo | Valor |
 | --- | --- |
 |  | 55 |
-|  | 101 |
-|  | 458105 |
-|  | 27/09/2025 20:07:07-03:00 |
-|  | 27/09/2025 20:07:07-03:00 |
-|  | 89.324,02 |
+|  | 3 |
+|  | 791399 |
+|  | 19/11/2025 17:47:14-03:00 |
+|  | 19/11/2025 17:47:14-03:00 |
+|  | 1.494,30 |
 
 Emitente
 
@@ -26,23 +26,24 @@ CNPJ Nome / Razão Social Inscrição Estadual UF
 
 | Campo | Valor |
 | --- | --- |
-|  | 8Z.NZ2.IXV/0001-10 |
-|  | Comercial Correia EIRELI |
+|  | I5.8ZN.Z2I/0001-90 |
+|  | Comércio de Correia S.A. |
 |  | 494472114236 |
-|  | ES |
+|  | MT |
 
 Destinatário
 
-CPF Nome / Razão Social Inscrição Estadual UF Destino da operação Consumidor final Presença do Comprador
+CNPJ Nome / Razão Social Inscrição Estadual UF Destino da operação Consumidor final Presença do Comprador
 
 | Campo | Valor |
 | --- | --- |
-|  | 686.113.216-03 |
+|  | I5.8ZN.Z2I/0035-39 |
 |  | 1 - Operação Interna |
-|  | Sra. Carolina Pires |
+|  | Comércio de Correia S.A. |
 |  | 1 - Consumidor final |
 |  | 1 - Operação presencial |
-|  | ES |
+|  | 117776546751 |
+|  | MT |
 
 Emissão
 
@@ -51,12 +52,12 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 | Campo | Valor |
 | --- | --- |
 |  | 0 - com aplicativo do Contribuinte |
-|  | Venda |
+|  | Transferência entre filiais |
 |  | 4.0.0 |
 |  | 1 - Saída |
 |  | 0 - À vista |
 |  | 1 - Normal |
-|  | H9JPZ9rHrMCUQnu2bp6Z3fde5ig= |
+|  | KwsxH9JPZ9rHrMCUQnu2bp6Z3fd= |
 |  | 1 - Normal |
 
 Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
@@ -66,8 +67,8 @@ Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 | Campo | Valor |
 | --- | --- |
 |  | Autorização de Uso |
-|  | 100255801946811 |
-|  | 27/09/2025 às 20:13:38-03:00 |
-|  | 27/09/2025 às 20:13:38-03:00 |
+|  | 100257912484737 |
+|  | 19/11/2025 às 17:48:27-03:00 |
+|  | 19/11/2025 às 17:48:27-03:00 |
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

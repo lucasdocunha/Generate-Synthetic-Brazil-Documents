@@ -1,10 +1,10 @@
-25/06/2024 Portal da Nota Fiscal Eletrônica
+24/08/2023 Portal da Nota Fiscal Eletrônica
 
 | Campo | Valor |
 | --- | --- |
 |  | Chave de Acesso Número NF-e Versão |
-|  | 00-2406-42.111.621/4149-17-55-001-000.120.384-122.485.422-2 |
-|  | 120384 |
+|  | 00-2308-42.111.621/4149-17-55-101-000.691.834-156.780.669-0 |
+|  | 691834 |
 |  | 4.00 |
 
 Dados da NF-e
@@ -14,11 +14,11 @@ Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor T
 | Campo | Valor |
 | --- | --- |
 |  | 55 |
-|  | 1 |
-|  | 120384 |
-|  | 25/06/2024 11:50:43-03:00 |
-|  | 25/06/2024 11:50:43-03:00 |
-|  | 53.159,61 |
+|  | 101 |
+|  | 691834 |
+|  | 24/08/2023 20:35:12-03:00 |
+|  | 24/08/2023 20:35:12-03:00 |
+|  | 13.247,64 |
 
 Emitente
 
@@ -37,13 +37,13 @@ CNPJ Nome / Razão Social Inscrição Estadual UF Destino da operação Consumid
 
 | Campo | Valor |
 | --- | --- |
-|  | CM.GXG.CMD/0003-87 |
+|  | 35.484.353/8589-86 |
 |  | 1 - Operação Interna |
-|  | Distribuidora de Santos S.A. |
+|  | Serviços de Santos LTDA |
 |  | 1 - Consumidor final |
 |  | 1 - Operação presencial |
-|  | 685049957786 |
-|  | RS |
+|  | 539692465812 |
+|  | GO |
 
 Emissão
 
@@ -52,7 +52,7 @@ Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação 
 | Campo | Valor |
 | --- | --- |
 |  | 0 - com aplicativo do Contribuinte |
-|  | Venda de produção do estabelecimento |
+|  | Venda de mercadorias |
 |  | 4.0.0 |
 |  | 1 - Saída |
 |  | 0 - À vista |
@@ -67,8 +67,8 @@ Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 | Campo | Valor |
 | --- | --- |
 |  | Autorização de Uso |
-|  | 100247190949471 |
-|  | 25/06/2024 às 11:54:18-03:00 |
-|  | 25/06/2024 às 11:54:18-03:00 |
+|  | 100237190949471 |
+|  | 24/08/2023 às 20:38:47-03:00 |
+|  | 24/08/2023 às 20:38:47-03:00 |
 
 http://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo 1/1

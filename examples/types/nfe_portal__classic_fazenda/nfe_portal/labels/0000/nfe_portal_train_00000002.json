@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000002",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000002.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000002.pdf",
@@ -111,11 +111,11 @@
       "bbox": {
         "x": 13.501,
         "y": 24.348,
-        "w": 76.925,
+        "w": 79.857,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7"
+      "text": "00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4"
     },
     {
       "element_id": "e00006",
@@ -331,7 +331,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "75.531,38"
+      "text": "19.816,02"
     },
     {
       "element_id": "e00021",
@@ -413,11 +413,11 @@
       "bbox": {
         "x": 13.501,
         "y": 70.551,
-        "w": 23.683,
+        "w": 26.614,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "06.829.554/1367-53"
+      "text": "W5.0RX.8MN/0001-88"
     },
     {
       "element_id": "e00027",
@@ -429,11 +429,11 @@
       "bbox": {
         "x": 55.499,
         "y": 70.551,
-        "w": 32.351,
+        "w": 46.614,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "Serviços de Azevedo LTDA"
+      "text": "Indústria e Comércio de Azevedo LTDA"
     },
     {
       "element_id": "e00028",
@@ -449,23 +449,24 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "537649973131"
+      "text": "511388378227"
     },
     {
       "element_id": "e00029",
       "field_ids": [
-        "emit_endereco_uf"
+        "emit_endereco_uf",
+        "dest_endereco_uf"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 181.501,
         "y": 70.551,
-        "w": 3.821,
+        "w": 3.53,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "RN"
+      "text": "SP"
     },
     {
       "element_id": "e00030",
@@ -551,7 +552,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "509.868.283-54"
+      "text": "550.986.828-71"
     },
     {
       "element_id": "e00036",
@@ -571,10 +572,8 @@
     },
     {
       "element_id": "e00037",
-      "field_ids": [
-        "dest_endereco_uf"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 181.501,
@@ -583,7 +582,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "BA"
+      "text": "SP"
     },
     {
       "element_id": "e00038",
@@ -903,11 +902,11 @@
       "bbox": {
         "x": 143.499,
         "y": 137.949,
-        "w": 43.741,
+        "w": 44.331,
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "ZZteMEaIE9Cdh31vyyk1WRYiQGH="
+      "text": "MEaIE9Cdh31vyyk1WRYiQGHc4Vq="
     },
     {
       "element_id": "e00061",
@@ -1007,7 +1006,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "100241689379849"
+      "text": "100242691335675"
     },
     {
       "element_id": "e00068",
@@ -1021,7 +1020,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/11/2024 às 23:31:20-03:00"
+      "text": "15/11/2024 às 23:29:17-03:00"
     },
     {
       "element_id": "e00069",
@@ -1035,7 +1034,7 @@
         "h": 3.635,
         "unit": "mm"
       },
-      "text": "15/11/2024 às 23:31:20-03:00"
+      "text": "15/11/2024 às 23:29:17-03:00"
     },
     {
       "element_id": "e00070",
@@ -1070,11 +1069,11 @@
     "special_objects": []
   },
   "ocr": {
-    "full_text": "15/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7\n630014\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n2\n630014\n15/11/2024 23:23:10-03:00\n15/11/2024 23:23:10-03:00\n75.531,38\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n06.829.554/1367-53\nServiços de Azevedo LTDA\n537649973131\nRN\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n509.868.283-54\nZoe Fernandes\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nZZteMEaIE9Cdh31vyyk1WRYiQGH=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241689379849\n15/11/2024 às 23:31:20-03:00\n15/11/2024 às 23:31:20-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "15/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4\n630014\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n2\n630014\n15/11/2024 23:23:10-03:00\n15/11/2024 23:23:10-03:00\n19.816,02\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nW5.0RX.8MN/0001-88\nIndústria e Comércio de Azevedo LTDA\n511388378227\nSP\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n550.986.828-71\nZoe Fernandes\nSP\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nMEaIE9Cdh31vyyk1WRYiQGHc4Vq=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100242691335675\n15/11/2024 às 23:29:17-03:00\n15/11/2024 às 23:29:17-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "15/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-06.829.554/1367-53-55-002-000.630.014-166.082.760-7\n630014\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n2\n630014\n15/11/2024 23:23:10-03:00\n15/11/2024 23:23:10-03:00\n75.531,38\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n06.829.554/1367-53\nServiços de Azevedo LTDA\n537649973131\nRN\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n509.868.283-54\nZoe Fernandes\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nZZteMEaIE9Cdh31vyyk1WRYiQGH=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100241689379849\n15/11/2024 às 23:31:20-03:00\n15/11/2024 às 23:31:20-03:00\n"
+        "text": "15/11/2024\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2411-W5.0RX.8MN/0001-88-55-002-000.630.014-149.215.204-4\n630014\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n2\n630014\n15/11/2024 23:23:10-03:00\n15/11/2024 23:23:10-03:00\n19.816,02\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nW5.0RX.8MN/0001-88\nIndústria e Comércio de Azevedo LTDA\n511388378227\nSP\nDestinatário\nCPF\nNome / Razão Social\nInscrição Estadual\nUF\n550.986.828-71\nZoe Fernandes\nSP\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\nMEaIE9Cdh31vyyk1WRYiQGHc4Vq=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100242691335675\n15/11/2024 às 23:29:17-03:00\n15/11/2024 às 23:29:17-03:00\n"
       },
       {
         "page_number": 2,
@@ -1090,24 +1089,24 @@
   "kie": {
     "issuer": {
       "cnpj": {
-        "value": "06829554136753",
-        "raw_value": "06829554136753",
+        "value": "W50RX8MN000188",
+        "raw_value": "W50RX8MN000188",
         "bbox_ref": "e00026"
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Serviços de Azevedo LTDA",
-        "raw_value": "Serviços de Azevedo LTDA",
+        "value": "Indústria e Comércio de Azevedo LTDA",
+        "raw_value": "Indústria e Comércio de Azevedo LTDA",
         "bbox_ref": "e00027"
       },
       "fantasy_name": {
-        "value": "Indústria e Comércio de Rios LTDA",
-        "raw_value": "Indústria e Comércio de Rios LTDA",
+        "value": "Atacado de Rios ME",
+        "raw_value": "Atacado de Rios ME",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "537649973131",
-        "raw_value": "537649973131",
+        "value": "511388378227",
+        "raw_value": "511388378227",
         "bbox_ref": "e00028"
       },
       "tax_regime_crt": "normal",
@@ -1118,8 +1117,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1490",
-          "raw_value": "1490",
+          "value": "319",
+          "raw_value": "319",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -1128,26 +1127,26 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Lagoa de Pedras",
-          "raw_value": "Lagoa de Pedras",
+          "value": "Ribeirão do Sul",
+          "raw_value": "Ribeirão do Sul",
           "bbox_ref": null
         },
         "uf": {
-          "value": "RN",
-          "raw_value": "RN",
+          "value": "SP",
+          "raw_value": "SP",
           "bbox_ref": "e00029"
         },
         "cep": {
-          "value": "62228988",
-          "raw_value": "62228988",
+          "value": "19311744",
+          "raw_value": "19311744",
           "bbox_ref": null
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "50986828354",
-        "raw_value": "50986828354",
+        "value": "55098682871",
+        "raw_value": "55098682871",
         "bbox_ref": "e00035"
       },
       "tax_id_type": "cpf",
@@ -1164,8 +1163,8 @@
           "bbox_ref": null
         },
         "number": {
-          "value": "1595",
-          "raw_value": "1595",
+          "value": "523",
+          "raw_value": "523",
           "bbox_ref": null
         },
         "neighborhood": {
@@ -1174,14 +1173,14 @@
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Mucuri",
-          "raw_value": "Mucuri",
+          "value": "Arandu",
+          "raw_value": "Arandu",
           "bbox_ref": null
         },
         "uf": {
-          "value": "BA",
-          "raw_value": "BA",
-          "bbox_ref": "e00037"
+          "value": "SP",
+          "raw_value": "SP",
+          "bbox_ref": "e00029"
         },
         "cep": {
           "value": "49342716",
@@ -1209,8 +1208,8 @@
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "00241106829554136753550020006300141660827607",
-        "raw_value": "00241106829554136753550020006300141660827607",
+        "value": "002411W50RX8MN000188550020006300141492152044",
+        "raw_value": "002411W50RX8MN000188550020006300141492152044",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -1223,31 +1222,35 @@
         "raw_value": "Venda",
         "bbox_ref": "e00057"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100241689379849",
-        "raw_value": "100241689379849",
+        "value": "100242691335675",
+        "raw_value": "100242691335675",
         "bbox_ref": "e00067"
       }
     },
     "totals": {
       "total_value": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": null
       },
       "icms_base": {
-        "value": "75531.38",
-        "raw_value": 75531.38,
+        "value": "19816.02",
+        "raw_value": 19816.02,
         "bbox_ref": null
       },
       "icms_total": {
-        "value": "12840.33",
-        "raw_value": 12840.33,
+        "value": "3566.88",
+        "raw_value": 3566.88,
         "bbox_ref": null
       },
       "icms_st_base": {
@@ -1286,8 +1289,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "26259.96",
-        "raw_value": 26259.96,
+        "value": "4159.97",
+        "raw_value": 4159.97,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -1302,38 +1315,38 @@
       }
     },
     "carrier": {
-      "freight_mode": "0",
+      "freight_mode": "1",
       "tax_id": {
-        "value": "61640033235824",
-        "raw_value": "61640033235824",
+        "value": "47696164003349",
+        "raw_value": "47696164003349",
         "bbox_ref": null
       },
       "tax_id_type": "cnpj",
       "name": {
-        "value": "Transportes Peixoto S.A.",
-        "raw_value": "Transportes Peixoto S.A.",
+        "value": "Transportes Pereira EIRELI",
+        "raw_value": "Transportes Pereira EIRELI",
         "bbox_ref": null
       },
       "state_registration": {
-        "value": "867823524494",
-        "raw_value": "867823524494",
+        "value": "707161581609",
+        "raw_value": "707161581609",
         "bbox_ref": null
       },
       "address": {
-        "value": "Travessa Cassiano, 1744",
-        "raw_value": "Travessa Cassiano, 1744",
+        "value": "Campo de Macedo, 725",
+        "raw_value": "Campo de Macedo, 725",
         "bbox_ref": null
       },
       "municipality": {
-        "value": "São Miguel da Boa Vista",
-        "raw_value": "São Miguel da Boa Vista",
+        "value": "Capim Grosso",
+        "raw_value": "Capim Grosso",
         "bbox_ref": null
       },
       "vehicle_plate": null,
       "volumes": {
         "quantity": {
-          "value": "280",
-          "raw_value": "280",
+          "value": "225",
+          "raw_value": "225",
           "bbox_ref": null
         },
         "species": {
@@ -1342,28 +1355,34 @@
           "bbox_ref": null
         },
         "gross_weight": {
-          "value": "53.326",
-          "raw_value": "53.326",
+          "value": "968.517",
+          "raw_value": "968.517",
           "bbox_ref": null
         },
         "net_weight": {
-          "value": "51.715",
-          "raw_value": "51.715",
+          "value": "865.641",
+          "raw_value": "865.641",
           "bbox_ref": null
         }
       }
     },
     "billing": {
       "invoice_number": {
-        "value": "630014/8",
-        "raw_value": "630014/8",
+        "value": "630014",
+        "raw_value": "630014",
         "bbox_ref": null
       },
       "installments": [
         {
           "number": "001",
-          "due_date": "2024-12-15",
-          "value": "75531.38",
+          "due_date": "2024-11-22",
+          "value": "9908.01",
+          "bbox_ref": null
+        },
+        {
+          "number": "002",
+          "due_date": "2024-12-22",
+          "value": "9908.01",
           "bbox_ref": null
         }
       ]
@@ -1372,53 +1391,53 @@
       {
         "index": 1,
         "code": {
-          "value": "SKU95646",
-          "raw_value": "SKU95646",
+          "value": "FIO-365",
+          "raw_value": "FIO-365",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cimento CP II",
-          "raw_value": "Cimento CP II",
+          "value": "Fios de outras fibras têxteis vegetais",
+          "raw_value": "Fios de outras fibras têxteis vegetais",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "25231796",
-          "raw_value": "25231796",
+          "value": "53089000",
+          "raw_value": "53089000",
           "bbox_ref": null
         },
         "cfop": {
-          "value": "6102",
-          "raw_value": "6102",
+          "value": "5102",
+          "raw_value": "5102",
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "000",
-          "raw_value": "000",
+          "value": "200",
+          "raw_value": "200",
           "bbox_ref": null
         },
         "unit": {
-          "value": "UN",
-          "raw_value": "UN",
+          "value": "M",
+          "raw_value": "M",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "39.3653",
-          "raw_value": 39.3653,
+          "value": "627.6852",
+          "raw_value": 627.6852,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1918.7300000000",
-          "raw_value": 1918.73,
+          "value": "31.5700000000",
+          "raw_value": 31.57,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "75531.38",
-          "raw_value": 75531.38,
+          "value": "19816.02",
+          "raw_value": 19816.02,
           "bbox_ref": null
         },
         "icms_value": {
-          "value": "12840.33",
-          "raw_value": 12840.33,
+          "value": "3566.88",
+          "raw_value": 3566.88,
           "bbox_ref": null
         },
         "ipi_value": {
@@ -1426,6 +1445,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

@@ -6,25 +6,25 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2308-12.417.969/7804-84-55-010-000.763.061-127.068.074-5 4.00
+00-2503-91.241.796/9780-68-55-010-000.744.545-123.810.612-3 4.00
 
 NF-e
 
-Dados da NF-e Número NF-e Data de Emissão 763061 08/08/2023 21:43:08-03:00
+Dados da NF-e Número NF-e Data de Emissão 744545 25/03/2025 06:12:06-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 10 763061 08/08/2023 21:43:08-03:00 08/08/2023 202.558,35
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 10 744545 25/03/2025 06:12:06-03:00 25/03/2025 48.879,12
 
-Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 12.417.969/7804-84 Transportes Montenegro EPP 662529743400 MA
+Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 91.241.796/9780-68 Transportes Montenegro LTDA 662529743400 MG
 
 - Destinatário
 - CNPJ
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- 89.366.218/1661-42
-- Atacado de Carvalho LTDA
-- 458316187713
-- MA
+- 91.241.796/0035-72
+- Transportes Montenegro LTDA
+- 887941993384
+- RS
 - Destino da operação
 - Consumidor final
 - Presença do Comprador
@@ -45,52 +45,56 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 12.417.969/7804-84 Tr
 - Tipo da Operação
 - Forma de Pagamento
 - Digest Value da NF-e
-- Devolução de venda
+- Transferência entre filiais
 - 1 - Saída
 - 0 - À vista
-- NvenzikfkcDb6gWFi1wRMZ0a
+- DgX/6m+ObNvenzikfkcDb6gW
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100230481266782 08/08/2023 às 21:51:31-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100250339893424 25/03/2025 às 06:14:37-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
 - Nome Fantasia
-- Transportes Montenegro EPP
-- Transportes Peixoto LTDA
+- Transportes Montenegro LTDA
+- Atacado de Peixoto EIRELI
 - CNPJ
 - Endereço
-- 12.417.969/7804-84
-- Trevo Macedo, 1316
+- 91.241.796/9780-68
+- Trevo Macedo, 123
 - Bairro / Distrito
 - CEP
 - Marilandia
 - 33398-539
 - Município
 - Telefone
-- 2102309 - Buriti Bravo
+- 3169307 - Três Corações
 - (21) 4073-1172
 - UF
 - Inscrição Estadual
-- MA
+- MG
 - 662529743400
+
+![]()
+
+![]()
 
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
-- Atacado de Carvalho LTDA
-- 89.366.218/1661-42
+- Transportes Montenegro LTDA
+- 91.241.796/0035-72
 - Endereço
 - Bairro / Distrito
-- Feira de Dias, 1928
-- Jardim Dos Comerciarios
+- Trecho da Cruz, 1547
+- Juliana
 - CEP
 - Município
-- 24252-951
-- 2103307 - Codó
+- 56016-394
+- 4322509 - Vacaria
 - Telefone
 - UF
-- (41) 5180-1590
-- MA
+- (85) 91041-6622
+- RS
 
 - Dados dos Produtos e Serviços
 - Item 1 - Cód.
@@ -100,21 +104,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU47581
-- Cadeira Gamer
-- 94012036
-- 5102
-- LT
-- 81,0000
-- 177.929,46
+- 3296426
+- TELAS RADIOLÓGICAS REF 78288
+- 90229020
+- 6152
+- UN
+- 1,0000
+- 42.628,64
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 2.196,6600
+- 42.628,6400
 - SEM GTIN
-- LT
-- 81,0000
+- UN
+- 1,0000
 - Item 2 - Cód.
 - Descrição
 - NCM
@@ -122,21 +126,21 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- CAD-755
-- Cadeira Plástica
-- 94010094
-- 5102
-- KG
-- 5,9468
-- 8.283,60
+- 8998113
+- FECHADURAS
+- 83014000
+- 6409
+- UN
+- 29,0000
+- 4.438,45
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.392,9500
+- 153,0500
 - SEM GTIN
-- KG
-- 5,9468
+- UN
+- 29,0000
 - Item 3 - Cód.
 - Descrição
 - NCM
@@ -144,36 +148,36 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- 3804615
-- Cimento CP II
-- 25235396
-- 5102
-- UN
-- 6,0000
-- 9.320,04
+- SEM-317
+- SEMENTES DE COMINHO NÃO TRITURADAS NEM EM PÓ - MOD X168
+- 09093100
+- 6152
+- PCT
+- 323,0000
+- 1.812,03
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.553,3400
+- 5,6100
 - SEM GTIN
-- UN
-- 6,0000
+- PCT
+- 323,0000
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
 - Valor do ICMS
 - Base de Cálculo ICMS ST
 - Valor ICMS Substituição
-- 187.249,50
-- 7.769,58
+- 42.628,64
+- 5.115,44
 - 0,00
 - 0,00
 - Valor Total dos Produtos
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 195.533,10
+- 48.879,12
 - 0,00
 - 0,00
 - 0,00
@@ -181,15 +185,11 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Valor Total da NFe
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
-- 7.025,25
-- 202.558,35
 - 0,00
-- 3.226,30 / 14.860,51
+- 48.879,12
+- 0,00
+- 0,00 / 0,00
 
 | Campo | Valor |
 | --- | --- |
 |  | Voltar |
-
-![]()
-
-![]()

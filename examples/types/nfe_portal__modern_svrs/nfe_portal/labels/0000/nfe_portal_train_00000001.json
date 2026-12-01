@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000001",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000001.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000001.pdf",
@@ -221,7 +221,7 @@
           ]
         ]
       },
-      "text": "00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1"
+      "text": "00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8"
     },
     {
       "element_id": "e00006",
@@ -383,7 +383,7 @@
           ]
         ]
       },
-      "text": "403397"
+      "text": "580272"
     },
     {
       "element_id": "e00011",
@@ -447,7 +447,7 @@
           ]
         ]
       },
-      "text": "07/03/2024 20:14:13-03:00"
+      "text": "02/07/2023 11:06:29-03:00"
     },
     {
       "element_id": "e00013",
@@ -609,7 +609,7 @@
           ]
         ]
       },
-      "text": "1"
+      "text": "3"
     },
     {
       "element_id": "e00018",
@@ -673,7 +673,7 @@
           ]
         ]
       },
-      "text": "403397"
+      "text": "580272"
     },
     {
       "element_id": "e00020",
@@ -737,7 +737,7 @@
           ]
         ]
       },
-      "text": "07/03/2024 20:14:13-03:00"
+      "text": "02/07/2023 11:06:29-03:00"
     },
     {
       "element_id": "e00022",
@@ -803,7 +803,7 @@
           ]
         ]
       },
-      "text": "07/03/2024"
+      "text": "02/07/2023"
     },
     {
       "element_id": "e00024",
@@ -840,7 +840,8 @@
     {
       "element_id": "e00025",
       "field_ids": [
-        "total_vnf"
+        "total_vnf",
+        "total_vprod"
       ],
       "role": "content",
       "page": 1,
@@ -869,7 +870,7 @@
           ]
         ]
       },
-      "text": "37.332,62"
+      "text": "18.479,90"
     },
     {
       "element_id": "e00026",
@@ -1004,7 +1005,8 @@
     {
       "element_id": "e00030",
       "field_ids": [
-        "emit_xNome"
+        "emit_xNome",
+        "dest_xNome"
       ],
       "role": "content",
       "page": 1,
@@ -1208,8 +1210,8 @@
       "bbox": {
         "x": 15.825,
         "y": 109.471,
-        "w": 4.972,
-        "h": 3.561,
+        "w": 6.569,
+        "h": 3.648,
         "unit": "mm",
         "obb_points": [
           [
@@ -1217,12 +1219,12 @@
             109.471
           ],
           [
-            20.797,
-            109.733
+            22.395,
+            109.821
           ],
           [
-            20.616,
-            113.031
+            22.214,
+            113.119
           ],
           [
             15.825,
@@ -1230,20 +1232,22 @@
           ]
         ]
       },
-      "text": "CPF"
+      "text": "CNPJ"
     },
     {
       "element_id": "e00037",
       "field_ids": [
-        "dest_cnpj_cpf"
+        "dest_cnpj_cpf",
+        "item_1_cst",
+        "item_3_cst"
       ],
       "role": "content",
       "page": 1,
       "bbox": {
         "x": 15.619,
         "y": 113.148,
-        "w": 17.458,
-        "h": 4.335,
+        "w": 22.257,
+        "h": 4.599,
         "unit": "mm",
         "obb_points": [
           [
@@ -1251,12 +1255,12 @@
             113.148
           ],
           [
-            33.077,
-            114.096
+            37.875,
+            114.359
           ],
           [
-            32.891,
-            117.484
+            37.689,
+            117.747
           ],
           [
             15.619,
@@ -1264,7 +1268,7 @@
           ]
         ]
       },
-      "text": "256.124.879-86"
+      "text": "68.282.585/0041-03"
     },
     {
       "element_id": "e00038",
@@ -1300,16 +1304,14 @@
     },
     {
       "element_id": "e00039",
-      "field_ids": [
-        "dest_xNome"
-      ],
-      "role": "content",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 57.554,
         "y": 115.449,
-        "w": 25.677,
-        "h": 4.786,
+        "w": 35.537,
+        "h": 5.327,
         "unit": "mm",
         "obb_points": [
           [
@@ -1317,12 +1319,12 @@
             115.449
           ],
           [
-            83.23,
-            116.847
+            93.09,
+            117.388
           ],
           [
-            83.044,
-            120.235
+            92.904,
+            120.776
           ],
           [
             57.554,
@@ -1330,7 +1332,7 @@
           ]
         ]
       },
-      "text": "João Guilherme da Luz"
+      "text": "Distribuidora de Nascimento ME"
     },
     {
       "element_id": "e00040",
@@ -1366,6 +1368,40 @@
     },
     {
       "element_id": "e00041",
+      "field_ids": [
+        "dest_IE"
+      ],
+      "role": "content",
+      "page": 1,
+      "bbox": {
+        "x": 142.428,
+        "y": 120.105,
+        "w": 16.637,
+        "h": 4.29,
+        "unit": "mm",
+        "obb_points": [
+          [
+            142.614,
+            120.105
+          ],
+          [
+            159.065,
+            121.007
+          ],
+          [
+            158.879,
+            124.395
+          ],
+          [
+            142.428,
+            123.493
+          ]
+        ]
+      },
+      "text": "731610162799"
+    },
+    {
+      "element_id": "e00042",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1397,7 +1433,7 @@
       "text": "UF"
     },
     {
-      "element_id": "e00042",
+      "element_id": "e00043",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1429,7 +1465,7 @@
       "text": "MG"
     },
     {
-      "element_id": "e00043",
+      "element_id": "e00044",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1461,7 +1497,7 @@
       "text": "Destino da operação"
     },
     {
-      "element_id": "e00044",
+      "element_id": "e00045",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1493,7 +1529,7 @@
       "text": "1 - Operação Interna"
     },
     {
-      "element_id": "e00045",
+      "element_id": "e00046",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1525,7 +1561,7 @@
       "text": "Consumidor final"
     },
     {
-      "element_id": "e00046",
+      "element_id": "e00047",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1557,7 +1593,7 @@
       "text": "1 - Sim"
     },
     {
-      "element_id": "e00047",
+      "element_id": "e00048",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1589,7 +1625,7 @@
       "text": "Presença do Comprador"
     },
     {
-      "element_id": "e00048",
+      "element_id": "e00049",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1621,7 +1657,7 @@
       "text": "1 - Operação presencial"
     },
     {
-      "element_id": "e00049",
+      "element_id": "e00050",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1653,7 +1689,7 @@
       "text": "Emissão"
     },
     {
-      "element_id": "e00050",
+      "element_id": "e00051",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1685,7 +1721,7 @@
       "text": "Processo"
     },
     {
-      "element_id": "e00051",
+      "element_id": "e00052",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1717,7 +1753,7 @@
       "text": "0 - Emissão de NF-e com aplicativo do Contribuinte"
     },
     {
-      "element_id": "e00052",
+      "element_id": "e00053",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1749,7 +1785,7 @@
       "text": "Versão do Processo"
     },
     {
-      "element_id": "e00053",
+      "element_id": "e00054",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1781,7 +1817,7 @@
       "text": "4.01"
     },
     {
-      "element_id": "e00054",
+      "element_id": "e00055",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1813,7 +1849,7 @@
       "text": "Tipo Emissão"
     },
     {
-      "element_id": "e00055",
+      "element_id": "e00056",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1845,7 +1881,7 @@
       "text": "1 - Normal"
     },
     {
-      "element_id": "e00056",
+      "element_id": "e00057",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1877,7 +1913,7 @@
       "text": "Finalidade"
     },
     {
-      "element_id": "e00057",
+      "element_id": "e00058",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1909,7 +1945,7 @@
       "text": "1 - NF-e normal"
     },
     {
-      "element_id": "e00058",
+      "element_id": "e00059",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -1941,7 +1977,7 @@
       "text": "Natureza da Operação"
     },
     {
-      "element_id": "e00059",
+      "element_id": "e00060",
       "field_ids": [
         "natureza_operacao"
       ],
@@ -1950,8 +1986,8 @@
       "bbox": {
         "x": 13.51,
         "y": 151.589,
-        "w": 7.314,
-        "h": 3.779,
+        "w": 27.728,
+        "h": 4.899,
         "unit": "mm",
         "obb_points": [
           [
@@ -1959,12 +1995,12 @@
             151.589
           ],
           [
-            20.824,
-            151.98
+            41.238,
+            153.1
           ],
           [
-            20.638,
-            155.368
+            41.052,
+            156.488
           ],
           [
             13.51,
@@ -1972,10 +2008,10 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Transferência entre filiais"
     },
     {
-      "element_id": "e00060",
+      "element_id": "e00061",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2007,7 +2043,7 @@
       "text": "Tipo da Operação"
     },
     {
-      "element_id": "e00061",
+      "element_id": "e00062",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2039,7 +2075,7 @@
       "text": "1 - Saída"
     },
     {
-      "element_id": "e00062",
+      "element_id": "e00063",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2071,7 +2107,7 @@
       "text": "Forma de Pagamento"
     },
     {
-      "element_id": "e00063",
+      "element_id": "e00064",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2103,7 +2139,7 @@
       "text": "0 - À vista"
     },
     {
-      "element_id": "e00064",
+      "element_id": "e00065",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2135,15 +2171,15 @@
       "text": "Digest Value da NF-e"
     },
     {
-      "element_id": "e00065",
+      "element_id": "e00066",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
       "bbox": {
         "x": 156.293,
         "y": 159.422,
-        "w": 34.854,
-        "h": 5.29,
+        "w": 35.12,
+        "h": 5.304,
         "unit": "mm",
         "obb_points": [
           [
@@ -2151,12 +2187,12 @@
             159.422
           ],
           [
-            191.147,
-            161.324
+            191.413,
+            161.339
           ],
           [
-            190.961,
-            164.712
+            191.228,
+            164.727
           ],
           [
             156.293,
@@ -2164,10 +2200,10 @@
           ]
         ]
       },
-      "text": "YNtevqxzshjNUVhehSGBaWoL"
+      "text": "tWgWVjjZWlOvMyYd6wgV7YNt"
     },
     {
-      "element_id": "e00066",
+      "element_id": "e00067",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2199,7 +2235,7 @@
       "text": "Situação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]"
     },
     {
-      "element_id": "e00067",
+      "element_id": "e00068",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2231,7 +2267,7 @@
       "text": "Eventos da NF-e"
     },
     {
-      "element_id": "e00068",
+      "element_id": "e00069",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2263,7 +2299,7 @@
       "text": "Autorizado o uso da NF-e"
     },
     {
-      "element_id": "e00069",
+      "element_id": "e00070",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2295,7 +2331,7 @@
       "text": "Protocolo"
     },
     {
-      "element_id": "e00070",
+      "element_id": "e00071",
       "field_ids": [
         "protocolo_autorizacao"
       ],
@@ -2326,10 +2362,10 @@
           ]
         ]
       },
-      "text": "100245026988538"
+      "text": "100231214586314"
     },
     {
-      "element_id": "e00071",
+      "element_id": "e00072",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2361,7 +2397,7 @@
       "text": "Data / Hora"
     },
     {
-      "element_id": "e00072",
+      "element_id": "e00073",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2390,10 +2426,10 @@
           ]
         ]
       },
-      "text": "07/03/2024 às 20:18:37-03:00"
+      "text": "02/07/2023 às 11:14:49-03:00"
     },
     {
-      "element_id": "e00073",
+      "element_id": "e00074",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2425,7 +2461,7 @@
       "text": "Dados do Emitente"
     },
     {
-      "element_id": "e00074",
+      "element_id": "e00075",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2457,7 +2493,7 @@
       "text": "Nome / Razão Social"
     },
     {
-      "element_id": "e00075",
+      "element_id": "e00076",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2489,7 +2525,7 @@
       "text": "Distribuidora de Nascimento ME"
     },
     {
-      "element_id": "e00076",
+      "element_id": "e00077",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2521,7 +2557,7 @@
       "text": "Nome Fantasia"
     },
     {
-      "element_id": "e00077",
+      "element_id": "e00078",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2553,7 +2589,7 @@
       "text": "Serviços de Lopes ME"
     },
     {
-      "element_id": "e00078",
+      "element_id": "e00079",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2585,7 +2621,7 @@
       "text": "CNPJ"
     },
     {
-      "element_id": "e00079",
+      "element_id": "e00080",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2617,7 +2653,7 @@
       "text": "68.282.585/3952-00"
     },
     {
-      "element_id": "e00080",
+      "element_id": "e00081",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2649,7 +2685,7 @@
       "text": "Endereço"
     },
     {
-      "element_id": "e00081",
+      "element_id": "e00082",
       "field_ids": [
         "emit_endereco_logradouro"
       ],
@@ -2683,7 +2719,7 @@
       "text": "Condomínio Anthony Gabriel Siqueira, 1852"
     },
     {
-      "element_id": "e00082",
+      "element_id": "e00083",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2715,7 +2751,7 @@
       "text": "Bairro / Distrito"
     },
     {
-      "element_id": "e00083",
+      "element_id": "e00084",
       "field_ids": [
         "emit_endereco_bairro"
       ],
@@ -2749,7 +2785,7 @@
       "text": "Canaa"
     },
     {
-      "element_id": "e00084",
+      "element_id": "e00085",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2781,7 +2817,7 @@
       "text": "CEP"
     },
     {
-      "element_id": "e00085",
+      "element_id": "e00086",
       "field_ids": [
         "emit_endereco_cep"
       ],
@@ -2815,7 +2851,7 @@
       "text": "14743-712"
     },
     {
-      "element_id": "e00086",
+      "element_id": "e00087",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2847,7 +2883,7 @@
       "text": "Município"
     },
     {
-      "element_id": "e00087",
+      "element_id": "e00088",
       "field_ids": [
         "emit_endereco_municipio"
       ],
@@ -2881,7 +2917,7 @@
       "text": "3164407 - São Sebastião da Bela Vista"
     },
     {
-      "element_id": "e00088",
+      "element_id": "e00089",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2913,7 +2949,7 @@
       "text": "Telefone"
     },
     {
-      "element_id": "e00089",
+      "element_id": "e00090",
       "field_ids": [
         "emit_fone"
       ],
@@ -2947,7 +2983,7 @@
       "text": "(51) 92602-9986"
     },
     {
-      "element_id": "e00090",
+      "element_id": "e00091",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -2979,7 +3015,7 @@
       "text": "UF"
     },
     {
-      "element_id": "e00091",
+      "element_id": "e00092",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -3011,7 +3047,7 @@
       "text": "MG"
     },
     {
-      "element_id": "e00092",
+      "element_id": "e00093",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -3043,7 +3079,7 @@
       "text": "Inscrição Estadual"
     },
     {
-      "element_id": "e00093",
+      "element_id": "e00094",
       "field_ids": [],
       "role": "unlabeled",
       "page": 1,
@@ -3075,7 +3111,7 @@
       "text": "493383985352"
     },
     {
-      "element_id": "e00094",
+      "element_id": "e00095",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3089,7 +3125,7 @@
       "text": "Dados do Destinatário / Remetente"
     },
     {
-      "element_id": "e00095",
+      "element_id": "e00096",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3103,21 +3139,21 @@
       "text": "Nome / Razão Social"
     },
     {
-      "element_id": "e00096",
+      "element_id": "e00097",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 22.587,
-        "w": 25.529,
+        "w": 35.404,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "João Guilherme da Luz"
+      "text": "Distribuidora de Nascimento ME"
     },
     {
-      "element_id": "e00097",
+      "element_id": "e00098",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3131,21 +3167,21 @@
       "text": "CNPJ / CPF"
     },
     {
-      "element_id": "e00098",
+      "element_id": "e00099",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 105.999,
         "y": 22.587,
-        "w": 17.298,
+        "w": 22.104,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "256.124.879-86"
+      "text": "68.282.585/0041-03"
     },
     {
-      "element_id": "e00099",
+      "element_id": "e00100",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3159,7 +3195,7 @@
       "text": "Endereço"
     },
     {
-      "element_id": "e00100",
+      "element_id": "e00101",
       "field_ids": [
         "dest_endereco_logradouro"
       ],
@@ -3168,14 +3204,14 @@
       "bbox": {
         "x": 14.002,
         "y": 31.085,
-        "w": 23.334,
+        "w": 21.827,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Avenida Moraes, 185"
+      "text": "Ladeira da Luz, 164"
     },
     {
-      "element_id": "e00101",
+      "element_id": "e00102",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3189,7 +3225,7 @@
       "text": "Bairro / Distrito"
     },
     {
-      "element_id": "e00102",
+      "element_id": "e00103",
       "field_ids": [
         "dest_endereco_bairro"
       ],
@@ -3198,14 +3234,14 @@
       "bbox": {
         "x": 105.999,
         "y": 31.085,
-        "w": 25.946,
+        "w": 36.459,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Pousada Santo Antonio"
+      "text": "Barão Homem De Melo 2ª Seção"
     },
     {
-      "element_id": "e00103",
+      "element_id": "e00104",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3219,7 +3255,7 @@
       "text": "CEP"
     },
     {
-      "element_id": "e00104",
+      "element_id": "e00105",
       "field_ids": [
         "dest_endereco_cep"
       ],
@@ -3232,10 +3268,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "31880-169"
+      "text": "86808-753"
     },
     {
-      "element_id": "e00105",
+      "element_id": "e00106",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3249,23 +3285,24 @@
       "text": "Município"
     },
     {
-      "element_id": "e00106",
+      "element_id": "e00107",
       "field_ids": [
-        "dest_endereco_municipio"
+        "dest_endereco_municipio",
+        "retirada_endereco_municipio"
       ],
       "role": "content",
       "page": 2,
       "bbox": {
         "x": 105.999,
         "y": 39.587,
-        "w": 36.103,
+        "w": 20.726,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "3163102 - São José da Varginha"
+      "text": "3168705 - Timóteo"
     },
     {
-      "element_id": "e00107",
+      "element_id": "e00108",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3279,7 +3316,7 @@
       "text": "Telefone"
     },
     {
-      "element_id": "e00108",
+      "element_id": "e00109",
       "field_ids": [
         "dest_fone"
       ],
@@ -3288,14 +3325,14 @@
       "bbox": {
         "x": 14.002,
         "y": 48.085,
-        "w": 16.884,
+        "w": 18.257,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "(85) 5065-6217"
+      "text": "(19) 99238-5371"
     },
     {
-      "element_id": "e00109",
+      "element_id": "e00110",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3309,7 +3346,7 @@
       "text": "UF"
     },
     {
-      "element_id": "e00110",
+      "element_id": "e00111",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3323,7 +3360,7 @@
       "text": "MG"
     },
     {
-      "element_id": "e00111",
+      "element_id": "e00112",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3337,7 +3374,7 @@
       "text": "Dados dos Produtos e Serviços"
     },
     {
-      "element_id": "e00112",
+      "element_id": "e00113",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3351,7 +3388,7 @@
       "text": "Item 1 - Cód."
     },
     {
-      "element_id": "e00113",
+      "element_id": "e00114",
       "field_ids": [
         "item_1_codigo"
       ],
@@ -3360,14 +3397,14 @@
       "bbox": {
         "x": 14.002,
         "y": 69.587,
-        "w": 10.019,
+        "w": 10.154,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SER-359"
+      "text": "FOR-860"
     },
     {
-      "element_id": "e00114",
+      "element_id": "e00115",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3381,7 +3418,7 @@
       "text": "Descrição"
     },
     {
-      "element_id": "e00115",
+      "element_id": "e00116",
       "field_ids": [
         "item_1_descricao"
       ],
@@ -3390,14 +3427,14 @@
       "bbox": {
         "x": 36.001,
         "y": 69.587,
-        "w": 32.115,
+        "w": 25.388,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de consultoria avulso"
+      "text": "Fornos de micro-ondas"
     },
     {
-      "element_id": "e00116",
+      "element_id": "e00117",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3411,7 +3448,7 @@
       "text": "NCM"
     },
     {
-      "element_id": "e00117",
+      "element_id": "e00118",
       "field_ids": [
         "item_1_ncm"
       ],
@@ -3424,10 +3461,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "99990090"
+      "text": "85165000"
     },
     {
-      "element_id": "e00118",
+      "element_id": "e00119",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3441,10 +3478,9 @@
       "text": "CFOP"
     },
     {
-      "element_id": "e00119",
+      "element_id": "e00120",
       "field_ids": [
         "item_1_cfop",
-        "item_2_cfop",
         "item_3_cfop"
       ],
       "role": "content",
@@ -3456,10 +3492,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5102"
+      "text": "5152"
     },
     {
-      "element_id": "e00120",
+      "element_id": "e00121",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3473,7 +3509,7 @@
       "text": "Unid."
     },
     {
-      "element_id": "e00121",
+      "element_id": "e00122",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3487,7 +3523,7 @@
       "text": "UN"
     },
     {
-      "element_id": "e00122",
+      "element_id": "e00123",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3501,23 +3537,24 @@
       "text": "Qtd."
     },
     {
-      "element_id": "e00123",
+      "element_id": "e00124",
       "field_ids": [
-        "item_1_qtd"
+        "item_1_qtd",
+        "item_2_qtd"
       ],
       "role": "content",
       "page": 2,
       "bbox": {
         "x": 154.002,
         "y": 69.587,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "30,3203"
+      "text": "1,0000"
     },
     {
-      "element_id": "e00124",
+      "element_id": "e00125",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3531,7 +3568,7 @@
       "text": "Valor(R$)"
     },
     {
-      "element_id": "e00125",
+      "element_id": "e00126",
       "field_ids": [
         "item_1_vtotal"
       ],
@@ -3540,14 +3577,14 @@
       "bbox": {
         "x": 176.001,
         "y": 69.587,
-        "w": 10.984,
+        "w": 9.611,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "21.942,19"
+      "text": "2.548,35"
     },
     {
-      "element_id": "e00126",
+      "element_id": "e00127",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3561,7 +3598,7 @@
       "text": "Valor Unitário Comercial"
     },
     {
-      "element_id": "e00127",
+      "element_id": "e00128",
       "field_ids": [
         "item_1_vunit"
       ],
@@ -3570,14 +3607,14 @@
       "bbox": {
         "x": 14.002,
         "y": 78.086,
-        "w": 10.298,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "723,6800"
+      "text": "2.548,3500"
     },
     {
-      "element_id": "e00128",
+      "element_id": "e00129",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3591,7 +3628,7 @@
       "text": "Código EAN Comercial"
     },
     {
-      "element_id": "e00129",
+      "element_id": "e00130",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3605,7 +3642,7 @@
       "text": "SEM GTIN"
     },
     {
-      "element_id": "e00130",
+      "element_id": "e00131",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3619,7 +3656,7 @@
       "text": "Unidade Tributável"
     },
     {
-      "element_id": "e00131",
+      "element_id": "e00132",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3633,7 +3670,7 @@
       "text": "UN"
     },
     {
-      "element_id": "e00132",
+      "element_id": "e00133",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3647,21 +3684,21 @@
       "text": "Quantidade Tributável"
     },
     {
-      "element_id": "e00133",
+      "element_id": "e00134",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 148.999,
         "y": 78.086,
-        "w": 8.925,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "30,3203"
+      "text": "1,0000"
     },
     {
-      "element_id": "e00134",
+      "element_id": "e00135",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3675,7 +3712,7 @@
       "text": "Item 2 - Cód."
     },
     {
-      "element_id": "e00135",
+      "element_id": "e00136",
       "field_ids": [
         "item_2_codigo"
       ],
@@ -3684,14 +3721,14 @@
       "bbox": {
         "x": 14.002,
         "y": 86.588,
-        "w": 11.942,
+        "w": 9.058,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU10409"
+      "text": "VID-274"
     },
     {
-      "element_id": "e00136",
+      "element_id": "e00137",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3705,7 +3742,7 @@
       "text": "Descrição"
     },
     {
-      "element_id": "e00137",
+      "element_id": "e00138",
       "field_ids": [
         "item_2_descricao"
       ],
@@ -3714,14 +3751,14 @@
       "bbox": {
         "x": 36.001,
         "y": 86.588,
-        "w": 32.937,
+        "w": 54.076,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Serviço de consultoria mensal"
+      "text": "Vidros isolantes de paredes múltiplas REF 60757"
     },
     {
-      "element_id": "e00138",
+      "element_id": "e00139",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3735,7 +3772,7 @@
       "text": "NCM"
     },
     {
-      "element_id": "e00139",
+      "element_id": "e00140",
       "field_ids": [
         "item_2_ncm"
       ],
@@ -3748,10 +3785,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "99997256"
+      "text": "70080000"
     },
     {
-      "element_id": "e00140",
+      "element_id": "e00141",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3765,9 +3802,11 @@
       "text": "CFOP"
     },
     {
-      "element_id": "e00141",
-      "field_ids": [],
-      "role": "unlabeled",
+      "element_id": "e00142",
+      "field_ids": [
+        "item_2_cfop"
+      ],
+      "role": "content",
       "page": 2,
       "bbox": {
         "x": 124.001,
@@ -3776,10 +3815,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5102"
+      "text": "5409"
     },
     {
-      "element_id": "e00142",
+      "element_id": "e00143",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3793,7 +3832,7 @@
       "text": "Unid."
     },
     {
-      "element_id": "e00143",
+      "element_id": "e00144",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3807,7 +3846,7 @@
       "text": "UN"
     },
     {
-      "element_id": "e00144",
+      "element_id": "e00145",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3821,11 +3860,9 @@
       "text": "Qtd."
     },
     {
-      "element_id": "e00145",
-      "field_ids": [
-        "item_2_qtd"
-      ],
-      "role": "content",
+      "element_id": "e00146",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 154.002,
@@ -3834,10 +3871,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "9,0000"
+      "text": "1,0000"
     },
     {
-      "element_id": "e00146",
+      "element_id": "e00147",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3851,7 +3888,7 @@
       "text": "Valor(R$)"
     },
     {
-      "element_id": "e00147",
+      "element_id": "e00148",
       "field_ids": [
         "item_2_vtotal"
       ],
@@ -3860,14 +3897,14 @@
       "bbox": {
         "x": 176.001,
         "y": 86.588,
-        "w": 9.611,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "7.478,01"
+      "text": "968,10"
     },
     {
-      "element_id": "e00148",
+      "element_id": "e00149",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3881,7 +3918,7 @@
       "text": "Valor Unitário Comercial"
     },
     {
-      "element_id": "e00149",
+      "element_id": "e00150",
       "field_ids": [
         "item_2_vunit"
       ],
@@ -3894,10 +3931,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "830,8900"
+      "text": "968,1000"
     },
     {
-      "element_id": "e00150",
+      "element_id": "e00151",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3911,7 +3948,7 @@
       "text": "Código EAN Comercial"
     },
     {
-      "element_id": "e00151",
+      "element_id": "e00152",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3925,7 +3962,7 @@
       "text": "SEM GTIN"
     },
     {
-      "element_id": "e00152",
+      "element_id": "e00153",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3939,7 +3976,7 @@
       "text": "Unidade Tributável"
     },
     {
-      "element_id": "e00153",
+      "element_id": "e00154",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3953,7 +3990,7 @@
       "text": "UN"
     },
     {
-      "element_id": "e00154",
+      "element_id": "e00155",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3967,7 +4004,7 @@
       "text": "Quantidade Tributável"
     },
     {
-      "element_id": "e00155",
+      "element_id": "e00156",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3978,10 +4015,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "9,0000"
+      "text": "1,0000"
     },
     {
-      "element_id": "e00156",
+      "element_id": "e00157",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -3995,7 +4032,7 @@
       "text": "Item 3 - Cód."
     },
     {
-      "element_id": "e00157",
+      "element_id": "e00158",
       "field_ids": [
         "item_3_codigo"
       ],
@@ -4008,10 +4045,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "SKU72517"
+      "text": "SKU51236"
     },
     {
-      "element_id": "e00158",
+      "element_id": "e00159",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4025,7 +4062,7 @@
       "text": "Descrição"
     },
     {
-      "element_id": "e00159",
+      "element_id": "e00160",
       "field_ids": [
         "item_3_descricao"
       ],
@@ -4034,14 +4071,14 @@
       "bbox": {
         "x": 36.001,
         "y": 103.588,
-        "w": 24.433,
+        "w": 8.369,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "Parafuso Aço carbono"
+      "text": "ZENER"
     },
     {
-      "element_id": "e00160",
+      "element_id": "e00161",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4055,7 +4092,7 @@
       "text": "NCM"
     },
     {
-      "element_id": "e00161",
+      "element_id": "e00162",
       "field_ids": [
         "item_3_ncm"
       ],
@@ -4068,10 +4105,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "73186839"
+      "text": "85411091"
     },
     {
-      "element_id": "e00162",
+      "element_id": "e00163",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4085,7 +4122,7 @@
       "text": "CFOP"
     },
     {
-      "element_id": "e00163",
+      "element_id": "e00164",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4096,10 +4133,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "5102"
+      "text": "5152"
     },
     {
-      "element_id": "e00164",
+      "element_id": "e00165",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4113,21 +4150,21 @@
       "text": "Unid."
     },
     {
-      "element_id": "e00165",
+      "element_id": "e00166",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 140.0,
         "y": 103.588,
-        "w": 3.43,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "PC"
+      "text": "UN"
     },
     {
-      "element_id": "e00166",
+      "element_id": "e00167",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4141,7 +4178,7 @@
       "text": "Qtd."
     },
     {
-      "element_id": "e00167",
+      "element_id": "e00168",
       "field_ids": [
         "item_3_qtd"
       ],
@@ -4150,14 +4187,14 @@
       "bbox": {
         "x": 154.002,
         "y": 103.588,
-        "w": 7.552,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4,1130"
+      "text": "1.805,0000"
     },
     {
-      "element_id": "e00168",
+      "element_id": "e00169",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4171,7 +4208,7 @@
       "text": "Valor(R$)"
     },
     {
-      "element_id": "e00169",
+      "element_id": "e00170",
       "field_ids": [
         "item_3_vtotal"
       ],
@@ -4180,14 +4217,14 @@
       "bbox": {
         "x": 176.001,
         "y": 103.588,
-        "w": 9.611,
+        "w": 10.984,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "6.171,15"
+      "text": "14.963,45"
     },
     {
-      "element_id": "e00170",
+      "element_id": "e00171",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4201,7 +4238,7 @@
       "text": "Valor Unitário Comercial"
     },
     {
-      "element_id": "e00171",
+      "element_id": "e00172",
       "field_ids": [
         "item_3_vunit"
       ],
@@ -4210,14 +4247,14 @@
       "bbox": {
         "x": 14.002,
         "y": 112.086,
-        "w": 12.357,
+        "w": 7.552,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.500,4000"
+      "text": "8,2900"
     },
     {
-      "element_id": "e00172",
+      "element_id": "e00173",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4231,7 +4268,7 @@
       "text": "Código EAN Comercial"
     },
     {
-      "element_id": "e00173",
+      "element_id": "e00174",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4245,7 +4282,7 @@
       "text": "SEM GTIN"
     },
     {
-      "element_id": "e00174",
+      "element_id": "e00175",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4259,21 +4296,21 @@
       "text": "Unidade Tributável"
     },
     {
-      "element_id": "e00175",
+      "element_id": "e00176",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 103.999,
         "y": 112.086,
-        "w": 3.43,
+        "w": 3.566,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "PC"
+      "text": "UN"
     },
     {
-      "element_id": "e00176",
+      "element_id": "e00177",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4287,21 +4324,21 @@
       "text": "Quantidade Tributável"
     },
     {
-      "element_id": "e00177",
+      "element_id": "e00178",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 148.999,
         "y": 112.086,
-        "w": 7.552,
+        "w": 12.357,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "4,1130"
+      "text": "1.805,0000"
     },
     {
-      "element_id": "e00178",
+      "element_id": "e00179",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4315,7 +4352,7 @@
       "text": "Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)"
     },
     {
-      "element_id": "e00179",
+      "element_id": "e00180",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4329,23 +4366,21 @@
       "text": "Base de Cálculo ICMS"
     },
     {
-      "element_id": "e00180",
-      "field_ids": [
-        "total_vbc"
-      ],
-      "role": "content",
+      "element_id": "e00181",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 133.585,
-        "w": 9.611,
+        "w": 4.806,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "2.399,96"
+      "text": "0,00"
     },
     {
-      "element_id": "e00181",
+      "element_id": "e00182",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4359,24 +4394,21 @@
       "text": "Valor do ICMS"
     },
     {
-      "element_id": "e00182",
-      "field_ids": [
-        "total_vicms",
-        "item_3_vicms"
-      ],
-      "role": "content",
+      "element_id": "e00183",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 60.0,
         "y": 133.585,
-        "w": 7.552,
+        "w": 4.806,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "288,00"
+      "text": "0,00"
     },
     {
-      "element_id": "e00183",
+      "element_id": "e00184",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4390,7 +4422,7 @@
       "text": "Base de Cálculo ICMS ST"
     },
     {
-      "element_id": "e00184",
+      "element_id": "e00185",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4404,7 +4436,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00185",
+      "element_id": "e00186",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4418,7 +4450,7 @@
       "text": "Valor ICMS Substituição"
     },
     {
-      "element_id": "e00186",
+      "element_id": "e00187",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4432,7 +4464,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00187",
+      "element_id": "e00188",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4446,11 +4478,9 @@
       "text": "Valor Total dos Produtos"
     },
     {
-      "element_id": "e00188",
-      "field_ids": [
-        "total_vprod"
-      ],
-      "role": "content",
+      "element_id": "e00189",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
@@ -4459,10 +4489,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "35.591,35"
+      "text": "18.479,90"
     },
     {
-      "element_id": "e00189",
+      "element_id": "e00190",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4476,7 +4506,7 @@
       "text": "Valor do Frete"
     },
     {
-      "element_id": "e00190",
+      "element_id": "e00191",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4490,7 +4520,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00191",
+      "element_id": "e00192",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4504,7 +4534,7 @@
       "text": "Valor do Seguro"
     },
     {
-      "element_id": "e00192",
+      "element_id": "e00193",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4518,7 +4548,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00193",
+      "element_id": "e00194",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4532,7 +4562,7 @@
       "text": "Outras Despesas"
     },
     {
-      "element_id": "e00194",
+      "element_id": "e00195",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4546,7 +4576,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00195",
+      "element_id": "e00196",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4560,23 +4590,21 @@
       "text": "Valor Total do IPI"
     },
     {
-      "element_id": "e00196",
-      "field_ids": [
-        "total_vipi"
-      ],
-      "role": "content",
+      "element_id": "e00197",
+      "field_ids": [],
+      "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 14.002,
         "y": 150.585,
-        "w": 9.611,
+        "w": 4.806,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "1.741,27"
+      "text": "0,00"
     },
     {
-      "element_id": "e00197",
+      "element_id": "e00198",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4590,7 +4618,7 @@
       "text": "Valor Total da NFe"
     },
     {
-      "element_id": "e00198",
+      "element_id": "e00199",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4601,10 +4629,10 @@
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "37.332,62"
+      "text": "18.479,90"
     },
     {
-      "element_id": "e00199",
+      "element_id": "e00200",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4618,7 +4646,7 @@
       "text": "Valor Total dos Descontos"
     },
     {
-      "element_id": "e00200",
+      "element_id": "e00201",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4632,7 +4660,7 @@
       "text": "0,00"
     },
     {
-      "element_id": "e00201",
+      "element_id": "e00202",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
@@ -4646,32 +4674,18 @@
       "text": "Valor do PIS / COFINS"
     },
     {
-      "element_id": "e00202",
+      "element_id": "e00203",
       "field_ids": [],
       "role": "unlabeled",
       "page": 2,
       "bbox": {
         "x": 152.001,
         "y": 150.585,
-        "w": 19.222,
+        "w": 11.671,
         "h": 3.393,
         "unit": "mm"
       },
-      "text": "587,26 / 2.704,95"
-    },
-    {
-      "element_id": "e00203",
-      "field_ids": [],
-      "role": "unlabeled",
-      "page": 2,
-      "bbox": {
-        "x": 14.002,
-        "y": 161.402,
-        "w": 34.643,
-        "h": 4.605,
-        "unit": "mm"
-      },
-      "text": "Informações Adicionais"
+      "text": "0,00 / 0,00"
     },
     {
       "element_id": "e00204",
@@ -4679,36 +4693,8 @@
       "role": "unlabeled",
       "page": 2,
       "bbox": {
-        "x": 14.002,
-        "y": 168.403,
-        "w": 11.467,
-        "h": 3.303,
-        "unit": "mm"
-      },
-      "text": "Descrição"
-    },
-    {
-      "element_id": "e00205",
-      "field_ids": [],
-      "role": "unlabeled",
-      "page": 2,
-      "bbox": {
-        "x": 14.002,
-        "y": 172.087,
-        "w": 75.77,
-        "h": 3.393,
-        "unit": "mm"
-      },
-      "text": "Local de entrega diferente do endereço do destinatário. Mercadoria e"
-    },
-    {
-      "element_id": "e00206",
-      "field_ids": [],
-      "role": "unlabeled",
-      "page": 2,
-      "bbox": {
         "x": 101.544,
-        "y": 184.149,
+        "y": 162.651,
         "w": 6.911,
         "h": 3.635,
         "unit": "mm"
@@ -4750,7 +4736,7 @@
         "field_id": null,
         "text": [
           "Recebemos",
-          "Em 07 de 03 de 2024"
+          "Em 02 de 07 de 2023"
         ]
       },
       {
@@ -4794,22 +4780,22 @@
     ]
   },
   "ocr": {
-    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n403397\nData de Emissão\n07/03/2024 20:14:13-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n403397\nData de Emissão\n07/03/2024 20:14:13-03:00\nData Saída/Entrada\n07/03/2024\nValor Total da Nota\n37.332,62\nEmitente\nCNPJ\n68.282.585/3952-00\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n493383985352\nUF\nMG\nDestinatário\nCPF\n256.124.879-86\nNome / Razão Social\nJoão Guilherme da Luz\nInscrição Estadual\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nYNtevqxzshjNUVhehSGBaWoL\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100245026988538\nData / Hora\n07/03/2024 às 20:18:37-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Nascimento ME\nNome Fantasia\nServiços de Lopes ME\nCNPJ\n68.282.585/3952-00\nEndereço\nCondomínio Anthony Gabriel Siqueira, 1852\nBairro / Distrito\nCanaa\nCEP\n14743-712\nMunicípio\n3164407 - São Sebastião da Bela Vista\nTelefone\n(51) 92602-9986\nUF\nMG\nInscrição Estadual\n493383985352\n\nDados do Destinatário / Remetente\nNome / Razão Social\nJoão Guilherme da Luz\nCNPJ / CPF\n256.124.879-86\nEndereço\nAvenida Moraes, 185\nBairro / Distrito\nPousada Santo Antonio\nCEP\n31880-169\nMunicípio\n3163102 - São José da Varginha\nTelefone\n(85) 5065-6217\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSER-359\nDescrição\nServiço de consultoria avulso\nNCM\n99990090\nCFOP\n5102\nUnid.\nUN\nQtd.\n30,3203\nValor(R$)\n21.942,19\nValor Unitário Comercial\n723,6800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n30,3203\nItem 2 - Cód.\nSKU10409\nDescrição\nServiço de consultoria mensal\nNCM\n99997256\nCFOP\n5102\nUnid.\nUN\nQtd.\n9,0000\nValor(R$)\n7.478,01\nValor Unitário Comercial\n830,8900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n9,0000\nItem 3 - Cód.\nSKU72517\nDescrição\nParafuso Aço carbono\nNCM\n73186839\nCFOP\n5102\nUnid.\nPC\nQtd.\n4,1130\nValor(R$)\n6.171,15\nValor Unitário Comercial\n1.500,4000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nPC\nQuantidade Tributável\n4,1130\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n2.399,96\nValor do ICMS\n288,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n35.591,35\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n1.741,27\nValor Total da NFe\n37.332,62\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n587,26 / 2.704,95\nInformações Adicionais\nDescrição\nLocal de entrega diferente do endereço do destinatário. Mercadoria e\nVoltar\n",
+    "full_text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n580272\nData de Emissão\n02/07/2023 11:06:29-03:00\nDados Básicos\nModelo\n55\nSérie\n3\nNúmero\n580272\nData de Emissão\n02/07/2023 11:06:29-03:00\nData Saída/Entrada\n02/07/2023\nValor Total da Nota\n18.479,90\nEmitente\nCNPJ\n68.282.585/3952-00\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n493383985352\nUF\nMG\nDestinatário\nCNPJ\n68.282.585/0041-03\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n731610162799\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nTransferência entre filiais\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\ntWgWVjjZWlOvMyYd6wgV7YNt\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100231214586314\nData / Hora\n02/07/2023 às 11:14:49-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Nascimento ME\nNome Fantasia\nServiços de Lopes ME\nCNPJ\n68.282.585/3952-00\nEndereço\nCondomínio Anthony Gabriel Siqueira, 1852\nBairro / Distrito\nCanaa\nCEP\n14743-712\nMunicípio\n3164407 - São Sebastião da Bela Vista\nTelefone\n(51) 92602-9986\nUF\nMG\nInscrição Estadual\n493383985352\n\nDados do Destinatário / Remetente\nNome / Razão Social\nDistribuidora de Nascimento ME\nCNPJ / CPF\n68.282.585/0041-03\nEndereço\nLadeira da Luz, 164\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n86808-753\nMunicípio\n3168705 - Timóteo\nTelefone\n(19) 99238-5371\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nFOR-860\nDescrição\nFornos de micro-ondas\nNCM\n85165000\nCFOP\n5152\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n2.548,35\nValor Unitário Comercial\n2.548,3500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nItem 2 - Cód.\nVID-274\nDescrição\nVidros isolantes de paredes múltiplas REF 60757\nNCM\n70080000\nCFOP\n5409\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n968,10\nValor Unitário Comercial\n968,1000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nItem 3 - Cód.\nSKU51236\nDescrição\nZENER\nNCM\n85411091\nCFOP\n5152\nUnid.\nUN\nQtd.\n1.805,0000\nValor(R$)\n14.963,45\nValor Unitário Comercial\n8,2900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1.805,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n18.479,90\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n18.479,90\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2403-68.282.585/3952-00-55-001-000.403.397-110.717.232-1\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n403397\nData de Emissão\n07/03/2024 20:14:13-03:00\nDados Básicos\nModelo\n55\nSérie\n1\nNúmero\n403397\nData de Emissão\n07/03/2024 20:14:13-03:00\nData Saída/Entrada\n07/03/2024\nValor Total da Nota\n37.332,62\nEmitente\nCNPJ\n68.282.585/3952-00\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n493383985352\nUF\nMG\nDestinatário\nCPF\n256.124.879-86\nNome / Razão Social\nJoão Guilherme da Luz\nInscrição Estadual\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nVenda\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\nYNtevqxzshjNUVhehSGBaWoL\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100245026988538\nData / Hora\n07/03/2024 às 20:18:37-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Nascimento ME\nNome Fantasia\nServiços de Lopes ME\nCNPJ\n68.282.585/3952-00\nEndereço\nCondomínio Anthony Gabriel Siqueira, 1852\nBairro / Distrito\nCanaa\nCEP\n14743-712\nMunicípio\n3164407 - São Sebastião da Bela Vista\nTelefone\n(51) 92602-9986\nUF\nMG\nInscrição Estadual\n493383985352\n"
+        "text": "NFe\nNota Fiscal\nEletrônica\nChave de acesso\nVersão XML\n00-2307-68.282.585/3952-00-55-003-000.580.272-192.802.881-8\n4.00\nNF-e\nDados da NF-e\nNúmero NF-e\n580272\nData de Emissão\n02/07/2023 11:06:29-03:00\nDados Básicos\nModelo\n55\nSérie\n3\nNúmero\n580272\nData de Emissão\n02/07/2023 11:06:29-03:00\nData Saída/Entrada\n02/07/2023\nValor Total da Nota\n18.479,90\nEmitente\nCNPJ\n68.282.585/3952-00\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n493383985352\nUF\nMG\nDestinatário\nCNPJ\n68.282.585/0041-03\nNome / Razão Social\nDistribuidora de Nascimento ME\nInscrição Estadual\n731610162799\nUF\nMG\nDestino da operação\n1 - Operação Interna\nConsumidor final\n1 - Sim\nPresença do Comprador\n1 - Operação presencial\nEmissão\nProcesso\n0 - Emissão de NF-e com aplicativo do Contribuinte\nVersão do Processo\n4.01\nTipo Emissão\n1 - Normal\nFinalidade\n1 - NF-e normal\nNatureza da Operação\nTransferência entre filiais\nTipo da Operação\n1 - Saída\nForma de Pagamento\n0 - À vista\nDigest Value da NF-e\ntWgWVjjZWlOvMyYd6wgV7YNt\nSituação  [AUTORIZADA]    Ambiente  [HOMOLOGAÇÃO]\nEventos da NF-e\nAutorizado o uso da NF-e\nProtocolo\n100231214586314\nData / Hora\n02/07/2023 às 11:14:49-03:00\nDados do Emitente\nNome / Razão Social\nDistribuidora de Nascimento ME\nNome Fantasia\nServiços de Lopes ME\nCNPJ\n68.282.585/3952-00\nEndereço\nCondomínio Anthony Gabriel Siqueira, 1852\nBairro / Distrito\nCanaa\nCEP\n14743-712\nMunicípio\n3164407 - São Sebastião da Bela Vista\nTelefone\n(51) 92602-9986\nUF\nMG\nInscrição Estadual\n493383985352\n"
       },
       {
         "page_number": 2,
-        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nJoão Guilherme da Luz\nCNPJ / CPF\n256.124.879-86\nEndereço\nAvenida Moraes, 185\nBairro / Distrito\nPousada Santo Antonio\nCEP\n31880-169\nMunicípio\n3163102 - São José da Varginha\nTelefone\n(85) 5065-6217\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nSER-359\nDescrição\nServiço de consultoria avulso\nNCM\n99990090\nCFOP\n5102\nUnid.\nUN\nQtd.\n30,3203\nValor(R$)\n21.942,19\nValor Unitário Comercial\n723,6800\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n30,3203\nItem 2 - Cód.\nSKU10409\nDescrição\nServiço de consultoria mensal\nNCM\n99997256\nCFOP\n5102\nUnid.\nUN\nQtd.\n9,0000\nValor(R$)\n7.478,01\nValor Unitário Comercial\n830,8900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n9,0000\nItem 3 - Cód.\nSKU72517\nDescrição\nParafuso Aço carbono\nNCM\n73186839\nCFOP\n5102\nUnid.\nPC\nQtd.\n4,1130\nValor(R$)\n6.171,15\nValor Unitário Comercial\n1.500,4000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nPC\nQuantidade Tributável\n4,1130\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n2.399,96\nValor do ICMS\n288,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n35.591,35\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n1.741,27\nValor Total da NFe\n37.332,62\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n587,26 / 2.704,95\nInformações Adicionais\nDescrição\nLocal de entrega diferente do endereço do destinatário. Mercadoria e\nVoltar\n"
+        "text": "Dados do Destinatário / Remetente\nNome / Razão Social\nDistribuidora de Nascimento ME\nCNPJ / CPF\n68.282.585/0041-03\nEndereço\nLadeira da Luz, 164\nBairro / Distrito\nBarão Homem De Melo 2ª Seção\nCEP\n86808-753\nMunicípio\n3168705 - Timóteo\nTelefone\n(19) 99238-5371\nUF\nMG\nDados dos Produtos e Serviços\nItem 1 - Cód.\nFOR-860\nDescrição\nFornos de micro-ondas\nNCM\n85165000\nCFOP\n5152\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n2.548,35\nValor Unitário Comercial\n2.548,3500\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nItem 2 - Cód.\nVID-274\nDescrição\nVidros isolantes de paredes múltiplas REF 60757\nNCM\n70080000\nCFOP\n5409\nUnid.\nUN\nQtd.\n1,0000\nValor(R$)\n968,10\nValor Unitário Comercial\n968,1000\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1,0000\nItem 3 - Cód.\nSKU51236\nDescrição\nZENER\nNCM\n85411091\nCFOP\n5152\nUnid.\nUN\nQtd.\n1.805,0000\nValor(R$)\n14.963,45\nValor Unitário Comercial\n8,2900\nCódigo EAN Comercial\nSEM GTIN\nUnidade Tributável\nUN\nQuantidade Tributável\n1.805,0000\nTotais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)\nBase de Cálculo ICMS\n0,00\nValor do ICMS\n0,00\nBase de Cálculo ICMS ST\n0,00\nValor ICMS Substituição\n0,00\nValor Total dos Produtos\n18.479,90\nValor do Frete\n0,00\nValor do Seguro\n0,00\nOutras Despesas\n0,00\nValor Total do IPI\n0,00\nValor Total da NFe\n18.479,90\nValor Total dos Descontos\n0,00\nValor do PIS / COFINS\n0,00 / 0,00\nVoltar\n"
       }
     ]
   },
   "extraction_stats": {
-    "fields_total": 65,
+    "fields_total": 59,
     "fields_matched_to_bbox": 50,
-    "match_rate": 0.769
+    "match_rate": 0.847
   },
   "kie": {
     "issuer": {
@@ -4839,7 +4825,7 @@
         "street": {
           "value": "Condomínio Anthony Gabriel Siqueira",
           "raw_value": "Condomínio Anthony Gabriel Siqueira",
-          "bbox_ref": "e00081"
+          "bbox_ref": "e00082"
         },
         "number": {
           "value": "1852",
@@ -4849,12 +4835,12 @@
         "neighborhood": {
           "value": "Canaa",
           "raw_value": "Canaa",
-          "bbox_ref": "e00083"
+          "bbox_ref": "e00084"
         },
         "municipality": {
           "value": "São Sebastião da Bela Vista",
           "raw_value": "São Sebastião da Bela Vista",
-          "bbox_ref": "e00087"
+          "bbox_ref": "e00088"
         },
         "uf": {
           "value": "MG",
@@ -4864,43 +4850,47 @@
         "cep": {
           "value": "14743712",
           "raw_value": "14743712",
-          "bbox_ref": "e00085"
+          "bbox_ref": "e00086"
         }
       }
     },
     "recipient": {
       "tax_id": {
-        "value": "25612487986",
-        "raw_value": "25612487986",
+        "value": "68282585004103",
+        "raw_value": "68282585004103",
         "bbox_ref": "e00037"
       },
-      "tax_id_type": "cpf",
+      "tax_id_type": "cnpj",
       "name": {
-        "value": "João Guilherme da Luz",
-        "raw_value": "João Guilherme da Luz",
-        "bbox_ref": "e00039"
+        "value": "Distribuidora de Nascimento ME",
+        "raw_value": "Distribuidora de Nascimento ME",
+        "bbox_ref": "e00030"
       },
-      "state_registration": null,
+      "state_registration": {
+        "value": "731610162799",
+        "raw_value": "731610162799",
+        "bbox_ref": "e00041"
+      },
       "address": {
         "street": {
-          "value": "Avenida Moraes",
-          "raw_value": "Avenida Moraes",
-          "bbox_ref": "e00100"
+          "value": "Ladeira da Luz",
+          "raw_value": "Ladeira da Luz",
+          "bbox_ref": "e00101"
         },
         "number": {
-          "value": "185",
-          "raw_value": "185",
+          "value": "164",
+          "raw_value": "164",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Pousada Santo Antonio",
-          "raw_value": "Pousada Santo Antonio",
-          "bbox_ref": "e00102"
+          "value": "Barão Homem De Melo 2ª Seção",
+          "raw_value": "Barão Homem De Melo 2ª Seção",
+          "bbox_ref": "e00103"
         },
         "municipality": {
-          "value": "São José da Varginha",
-          "raw_value": "São José da Varginha",
-          "bbox_ref": "e00106"
+          "value": "Timóteo",
+          "raw_value": "Timóteo",
+          "bbox_ref": "e00107"
         },
         "uf": {
           "value": "MG",
@@ -4908,44 +4898,44 @@
           "bbox_ref": "e00034"
         },
         "cep": {
-          "value": "31880169",
-          "raw_value": "31880169",
-          "bbox_ref": "e00104"
+          "value": "86808753",
+          "raw_value": "86808753",
+          "bbox_ref": "e00105"
         }
       }
     },
     "pickup": {
       "tax_id": {
-        "value": "13893465889837",
-        "raw_value": "13893465889837",
+        "value": "UHXOMIFK6EXE29",
+        "raw_value": "UHXOMIFK6EXE29",
         "bbox_ref": null
       },
-      "tax_id_type": "cnpj",
+      "tax_id_type": "cnpj_alnum",
       "name": {
-        "value": "Indústria e Comércio de Câmara LTDA",
-        "raw_value": "Indústria e Comércio de Câmara LTDA",
+        "value": "Distribuidora de Mendes S.A.",
+        "raw_value": "Distribuidora de Mendes S.A.",
         "bbox_ref": null
       },
       "address": {
         "street": {
-          "value": "Condomínio Nogueira",
-          "raw_value": "Condomínio Nogueira",
+          "value": "Avenida Campos",
+          "raw_value": "Avenida Campos",
           "bbox_ref": null
         },
         "number": {
-          "value": "1232",
-          "raw_value": "1232",
+          "value": "1970",
+          "raw_value": "1970",
           "bbox_ref": null
         },
         "neighborhood": {
-          "value": "Conjunto Santa Maria",
-          "raw_value": "Conjunto Santa Maria",
+          "value": "São Paulo",
+          "raw_value": "São Paulo",
           "bbox_ref": null
         },
         "municipality": {
-          "value": "Dona Euzébia",
-          "raw_value": "Dona Euzébia",
-          "bbox_ref": null
+          "value": "Timóteo",
+          "raw_value": "Timóteo",
+          "bbox_ref": "e00107"
         },
         "uf": {
           "value": "MG",
@@ -4953,8 +4943,8 @@
           "bbox_ref": null
         },
         "cep": {
-          "value": "03401134",
-          "raw_value": "03401134",
+          "value": "74508692",
+          "raw_value": "74508692",
           "bbox_ref": null
         }
       }
@@ -4962,23 +4952,23 @@
     "delivery": null,
     "document": {
       "number": {
-        "value": "403397",
-        "raw_value": "403397",
+        "value": "580272",
+        "raw_value": "580272",
         "bbox_ref": "e00010"
       },
       "series": {
-        "value": "1",
-        "raw_value": "1",
+        "value": "3",
+        "raw_value": "3",
         "bbox_ref": "e00017"
       },
       "issue_date": {
-        "value": "2024-03-07T20:14:13-03:00",
-        "raw_value": "2024-03-07T20:14:13-03:00",
+        "value": "2023-07-02T11:06:29-03:00",
+        "raw_value": "2023-07-02T11:06:29-03:00",
         "bbox_ref": "e00023"
       },
       "access_key": {
-        "value": "00240368282585395200550010004033971107172321",
-        "raw_value": "00240368282585395200550010004033971107172321",
+        "value": "00230768282585395200550030005802721928028818",
+        "raw_value": "00230768282585395200550030005802721928028818",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -4987,36 +4977,40 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
-        "bbox_ref": "e00059"
+        "value": "Transferência entre filiais",
+        "raw_value": "Transferência entre filiais",
+        "bbox_ref": "e00060"
       },
+      "operation": "transferencia",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100245026988538",
-        "raw_value": "100245026988538",
-        "bbox_ref": "e00070"
+        "value": "100231214586314",
+        "raw_value": "100231214586314",
+        "bbox_ref": "e00071"
       }
     },
     "totals": {
       "total_value": {
-        "value": "37332.62",
-        "raw_value": 37332.62,
+        "value": "18479.90",
+        "raw_value": 18479.9,
         "bbox_ref": "e00025"
       },
       "products_value": {
-        "value": "35591.35",
-        "raw_value": 35591.35,
-        "bbox_ref": "e00188"
+        "value": "18479.90",
+        "raw_value": 18479.9,
+        "bbox_ref": "e00025"
       },
       "icms_base": {
-        "value": "2399.96",
-        "raw_value": 2399.96,
-        "bbox_ref": "e00180"
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
       },
       "icms_total": {
-        "value": "288.00",
-        "raw_value": 288.0,
-        "bbox_ref": "e00182"
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
       },
       "icms_st_base": {
         "value": "0.00",
@@ -5029,9 +5023,9 @@
         "bbox_ref": null
       },
       "ipi_total": {
-        "value": "1741.27",
-        "raw_value": 1741.27,
-        "bbox_ref": "e00196"
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
       },
       "discount": {
         "value": "0.00",
@@ -5054,8 +5048,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "9394.19",
-        "raw_value": 9394.19,
+        "value": "69.09",
+        "raw_value": 69.09,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -5070,54 +5074,34 @@
       }
     },
     "carrier": null,
-    "billing": {
-      "invoice_number": {
-        "value": "403397/3",
-        "raw_value": "403397/3",
-        "bbox_ref": null
-      },
-      "installments": [
-        {
-          "number": "001",
-          "due_date": "2024-03-07",
-          "value": "18666.31",
-          "bbox_ref": null
-        },
-        {
-          "number": "002",
-          "due_date": "2024-03-22",
-          "value": "18666.31",
-          "bbox_ref": null
-        }
-      ]
-    },
+    "billing": null,
     "items": [
       {
         "index": 1,
         "code": {
-          "value": "SER-359",
-          "raw_value": "SER-359",
-          "bbox_ref": "e00113"
+          "value": "FOR-860",
+          "raw_value": "FOR-860",
+          "bbox_ref": "e00114"
         },
         "description": {
-          "value": "Serviço de consultoria avulso",
-          "raw_value": "Serviço de consultoria avulso",
-          "bbox_ref": "e00115"
+          "value": "Fornos de micro-ondas",
+          "raw_value": "Fornos de micro-ondas",
+          "bbox_ref": "e00116"
         },
         "ncm": {
-          "value": "99990090",
-          "raw_value": "99990090",
-          "bbox_ref": "e00117"
+          "value": "85165000",
+          "raw_value": "85165000",
+          "bbox_ref": "e00118"
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": "e00119"
+          "value": "5152",
+          "raw_value": "5152",
+          "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "140",
-          "raw_value": "140",
-          "bbox_ref": null
+          "value": "041",
+          "raw_value": "041",
+          "bbox_ref": "e00037"
         },
         "unit": {
           "value": "UN",
@@ -5125,19 +5109,19 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "30.3203",
-          "raw_value": 30.3203,
-          "bbox_ref": "e00123"
+          "value": "1.0000",
+          "raw_value": 1.0,
+          "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "723.6800000000",
-          "raw_value": 723.68,
-          "bbox_ref": "e00127"
+          "value": "2548.3500000000",
+          "raw_value": 2548.35,
+          "bbox_ref": "e00128"
         },
         "total_price": {
-          "value": "21942.19",
-          "raw_value": 21942.19,
-          "bbox_ref": "e00125"
+          "value": "2548.35",
+          "raw_value": 2548.35,
+          "bbox_ref": "e00126"
         },
         "icms_value": {
           "value": "0.00",
@@ -5145,33 +5129,35 @@
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "1097.11",
-          "raw_value": "1097.11",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": null
+        "cest": "2104500",
+        "gtin": null,
+        "additional_info": "Cor: Branco. Embalagem com 16 unidades."
       },
       {
         "index": 2,
         "code": {
-          "value": "SKU10409",
-          "raw_value": "SKU10409",
-          "bbox_ref": "e00135"
+          "value": "VID-274",
+          "raw_value": "VID-274",
+          "bbox_ref": "e00136"
         },
         "description": {
-          "value": "Serviço de consultoria mensal",
-          "raw_value": "Serviço de consultoria mensal",
-          "bbox_ref": "e00137"
+          "value": "Vidros isolantes de paredes múltiplas REF 60757",
+          "raw_value": "Vidros isolantes de paredes múltiplas REF 60757",
+          "bbox_ref": "e00138"
         },
         "ncm": {
-          "value": "99997256",
-          "raw_value": "99997256",
-          "bbox_ref": "e00139"
+          "value": "70080000",
+          "raw_value": "70080000",
+          "bbox_ref": "e00140"
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": "e00119"
+          "value": "5409",
+          "raw_value": "5409",
+          "bbox_ref": "e00142"
         },
         "cst_csosn": {
           "value": "060",
@@ -5184,19 +5170,19 @@
           "bbox_ref": null
         },
         "quantity": {
-          "value": "9.0000",
-          "raw_value": 9.0,
-          "bbox_ref": "e00145"
+          "value": "1.0000",
+          "raw_value": 1.0,
+          "bbox_ref": "e00124"
         },
         "unit_price": {
-          "value": "830.8900000000",
-          "raw_value": 830.89,
-          "bbox_ref": "e00149"
+          "value": "968.1000000000",
+          "raw_value": 968.1,
+          "bbox_ref": "e00150"
         },
         "total_price": {
-          "value": "7478.01",
-          "raw_value": 7478.01,
-          "bbox_ref": "e00147"
+          "value": "968.10",
+          "raw_value": 968.1,
+          "bbox_ref": "e00148"
         },
         "icms_value": {
           "value": "0.00",
@@ -5204,70 +5190,74 @@
           "bbox_ref": null
         },
         "ipi_value": {
-          "value": "243.04",
-          "raw_value": "243.04",
+          "value": "0.00",
+          "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Garantia de 3 meses contra defeitos de fabricação."
+        "cest": "1003800",
+        "gtin": null,
+        "additional_info": null
       },
       {
         "index": 3,
         "code": {
-          "value": "SKU72517",
-          "raw_value": "SKU72517",
-          "bbox_ref": "e00157"
+          "value": "SKU51236",
+          "raw_value": "SKU51236",
+          "bbox_ref": "e00158"
         },
         "description": {
-          "value": "Parafuso Aço carbono",
-          "raw_value": "Parafuso Aço carbono",
-          "bbox_ref": "e00159"
+          "value": "ZENER",
+          "raw_value": "ZENER",
+          "bbox_ref": "e00160"
         },
         "ncm": {
-          "value": "73186839",
-          "raw_value": "73186839",
-          "bbox_ref": "e00161"
+          "value": "85411091",
+          "raw_value": "85411091",
+          "bbox_ref": "e00162"
         },
         "cfop": {
-          "value": "5102",
-          "raw_value": "5102",
-          "bbox_ref": "e00119"
+          "value": "5152",
+          "raw_value": "5152",
+          "bbox_ref": "e00120"
         },
         "cst_csosn": {
-          "value": "020",
-          "raw_value": "020",
-          "bbox_ref": null
+          "value": "041",
+          "raw_value": "041",
+          "bbox_ref": "e00037"
         },
         "unit": {
-          "value": "PC",
-          "raw_value": "PC",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "4.1130",
-          "raw_value": 4.113,
-          "bbox_ref": "e00167"
+          "value": "1805.0000",
+          "raw_value": 1805.0,
+          "bbox_ref": "e00168"
         },
         "unit_price": {
-          "value": "1500.4000000000",
-          "raw_value": 1500.4,
-          "bbox_ref": "e00171"
+          "value": "8.2900000000",
+          "raw_value": 8.29,
+          "bbox_ref": "e00172"
         },
         "total_price": {
-          "value": "6171.15",
-          "raw_value": 6171.15,
-          "bbox_ref": "e00169"
+          "value": "14963.45",
+          "raw_value": 14963.45,
+          "bbox_ref": "e00170"
         },
         "icms_value": {
-          "value": "288.00",
-          "raw_value": 288.0,
-          "bbox_ref": "e00182"
-        },
-        "ipi_value": {
-          "value": "401.12",
-          "raw_value": "401.12",
+          "value": "0.00",
+          "raw_value": 0.0,
           "bbox_ref": null
         },
-        "additional_info": "Item sujeito a substituição tributária."
+        "ipi_value": {
+          "value": "0.00",
+          "raw_value": "0.00",
+          "bbox_ref": null
+        },
+        "cest": null,
+        "gtin": null,
+        "additional_info": null
       }
     ]
   },

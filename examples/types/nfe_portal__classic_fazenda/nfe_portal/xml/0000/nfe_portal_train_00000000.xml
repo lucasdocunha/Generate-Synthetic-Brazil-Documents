@@ -1,9 +1,9 @@
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe>
-    <infNFe versao="4.00" Id="NFe00241116029934339285551010001088631099963793">
+    <infNFe versao="4.00" Id="NFe00241151602993433991551010001088631099963791">
         <ide>
             <cUF>31</cUF>
             <cNF>06196165</cNF>
-            <natOp>Venda de produção do estabelecimento</natOp>
+            <natOp>Venda</natOp>
             <mod>55</mod>
             <serie>101</serie>
             <nNF>108863</nNF>
@@ -14,7 +14,7 @@
             <cMunFG>3144656</cMunFG>
             <tpImp>2</tpImp>
             <tpEmis>1</tpEmis>
-            <cDV>3</cDV>
+            <cDV>1</cDV>
             <tpAmb>2</tpAmb>
             <finNFe>1</finNFe>
             <indFinal>1</indFinal>
@@ -23,9 +23,9 @@
             <verProc>SYNTH-GEN 1.0</verProc>
         </ide>
         <emit>
-            <CNPJ>16029934339285</CNPJ>
-            <xNome>Indústria e Comércio de Cavalcante EPP</xNome>
-            <xFant>Serviços de das Neves LTDA</xFant>
+            <CNPJ>51602993433991</CNPJ>
+            <xNome>Indústria e Comércio de Cavalcante LTDA</xNome>
+            <xFant>Distribuidora de das Neves ME</xFant>
             <enderEmit>
                 <xLgr>Trevo Borges</xLgr>
                 <nro>207</nro>
@@ -79,25 +79,26 @@
         </entrega>
         <det nItem="1">
             <prod>
-                <cProd>SKU26406</cProd>
+                <cProd>7868778</cProd>
                 <cEAN>SEM GTIN</cEAN>
-                <xProd>Serviço de manutenção preventiva</xProd>
+                <xProd>Serviço de instalação elétrica</xProd>
                 <NCM>00</NCM>
                 <CFOP>5933</CFOP>
                 <uCom>SV</uCom>
-                <qCom>8.0000</qCom>
-                <vUnCom>395.4000000000</vUnCom>
-                <vProd>3163.20</vProd>
+                <qCom>4.0000</qCom>
+                <vUnCom>639.1600000000</vUnCom>
+                <vProd>2556.64</vProd>
                 <cEANTrib>SEM GTIN</cEANTrib>
                 <uTrib>SV</uTrib>
-                <qTrib>8.0000</qTrib>
-                <vUnTrib>395.4000000000</vUnTrib>
+                <qTrib>4.0000</qTrib>
+                <vUnTrib>639.1600000000</vUnTrib>
                 <indTot>1</indTot>
             </prod>
             <imposto>
-                <vTotTrib>949.16</vTotTrib>
-            <ISSQN><vBC>3163.20</vBC><vAliq>3.0000</vAliq><vISSQN>94.90</vISSQN><cMunFG>3144656</cMunFG><cListServ>14.01</cListServ><indISS>1</indISS><indIncentivo>2</indIncentivo></ISSQN><PIS><PISAliq><CST>01</CST><vBC>3163.20</vBC><pPIS>0.6500</pPIS><vPIS>20.56</vPIS></PISAliq></PIS><COFINS><COFINSAliq><CST>01</CST><vBC>3163.20</vBC><pCOFINS>3.0000</pCOFINS><vCOFINS>94.90</vCOFINS></COFINSAliq></COFINS></imposto>
-            </det>
+                <vTotTrib>287.61</vTotTrib>
+            <ISSQN><vBC>2556.64</vBC><vAliq>2.0000</vAliq><vISSQN>51.13</vISSQN><cMunFG>3144656</cMunFG><cListServ>14.06</cListServ><indISS>1</indISS><indIncentivo>2</indIncentivo></ISSQN><PIS><PISAliq><CST>01</CST><vBC>2556.64</vBC><pPIS>1.6500</pPIS><vPIS>42.18</vPIS></PISAliq></PIS><COFINS><COFINSAliq><CST>01</CST><vBC>2556.64</vBC><pCOFINS>7.6000</pCOFINS><vCOFINS>194.30</vCOFINS></COFINSAliq></COFINS></imposto>
+            <infAdProd>Produto conforme especificação técnica 852759.</infAdProd>
+        </det>
         <total>
             <ICMSTot>
                 <vBC>0.00</vBC>
@@ -115,16 +116,16 @@
                 <vII>0.00</vII>
                 <vIPI>0.00</vIPI>
                 <vIPIDevol>0.00</vIPIDevol>
-                <vPIS>20.56</vPIS>
-                <vCOFINS>94.90</vCOFINS>
+                <vPIS>42.18</vPIS>
+                <vCOFINS>194.30</vCOFINS>
                 <vOutro>0.00</vOutro>
-                <vNF>3163.20</vNF>
-                <vTotTrib>949.16</vTotTrib>
+                <vNF>2556.64</vNF>
+                <vTotTrib>287.61</vTotTrib>
             </ICMSTot>
             <ISSQNtot>
-                <vServ>3163.20</vServ>
-                <vBC>3163.20</vBC>
-                <vISS>94.90</vISS>
+                <vServ>2556.64</vServ>
+                <vBC>2556.64</vBC>
+                <vISS>51.13</vISS>
                 <dCompet>2024-11-17</dCompet>
             </ISSQNtot>
             </total>
@@ -134,12 +135,12 @@
         <pag>
             <detPag>
                 <indPag>0</indPag>
-                <tPag>01</tPag>
-                <vPag>3163.20</vPag>
+                <tPag>03</tPag>
+                <vPag>2556.64</vPag>
             </detPag>
         </pag>
         <infAdic>
-            <infCpl>Retenção de PIS/COFINS/CSLL conforme legislação vigente.</infCpl>
+            <infCpl>Valor aproximado dos tributos conforme Lei 12.741/2012.</infCpl>
         </infAdic>
     </infNFe>
-</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>00241116029934339285551010001088631099963793</chNFe><dhRecbto>2024-11-17T11:08:20-03:00</dhRecbto><nProt>100241016564027</nProt><digVal>oZyzGQ2boM1E3wTOPOK50U24kFx=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
+</NFe><protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><verAplic>SYNTH-HOM</verAplic><chNFe>00241151602993433991551010001088631099963791</chNFe><dhRecbto>2024-11-17T11:03:07-03:00</dhRecbto><nProt>100243093268985</nProt><digVal>oM1E3wTOPOK50U24kFxdNDYRzBK=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>

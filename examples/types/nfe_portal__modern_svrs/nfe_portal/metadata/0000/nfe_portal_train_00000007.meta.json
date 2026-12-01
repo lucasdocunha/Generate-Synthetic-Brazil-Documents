@@ -29,7 +29,6 @@
     "entrega": false,
     "frete_seguro_outros": true,
     "desconto": false,
-    "ipi_tributado": false,
     "special_items": false,
     "issqn": false,
     "ibs_cbs": false,

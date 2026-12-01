@@ -26,18 +26,17 @@
     "entrega": false,
     "frete_seguro_outros": false,
     "desconto": false,
-    "ipi_tributado": false,
     "special_items": false,
     "issqn": false,
     "ibs_cbs": true,
     "inf_ad_prod_rate": 0.3,
     "inf_cpl": true,
-    "nfe_proc": false,
+    "nfe_proc": true,
     "n_items": 3,
     "landscape": true,
-    "receipt_bottom": true,
+    "receipt_bottom": false,
     "font_courier": false,
-    "font_helvetica": true,
+    "font_helvetica": false,
     "font_big": false,
     "display_pis_cofins": false,
     "duplicates_only": false,
@@ -47,8 +46,8 @@
     "vertical_block_labels": true
   },
   "render": {
-    "receipt_pos": "bottom",
-    "font_type": "Helvetica",
+    "receipt_pos": "top",
+    "font_type": "Times",
     "font_size": "SMALL",
     "display_pis_cofins": false,
     "invoice_display": "full",
@@ -66,15 +65,15 @@
     "footer_right_text": ""
   },
   "doc_formats": {
-    "emit": "cnpj_numeric",
-    "dest": "cnpj_alnum",
-    "transp": "cpf"
+    "emit": "cnpj_alnum",
+    "dest": "cnpj_numeric",
+    "transp": "cnpj_alnum"
   },
   "html": {
     "n_pages_html": 1,
-    "text_fidelity": 0.9739,
+    "text_fidelity": 0.994,
     "style": {
-      "font_type": "helvetica",
+      "font_type": "times",
       "big": false,
       "receipt_pos": "left",
       "landscape": true,
@@ -91,7 +90,8 @@
       "footer_right_text": "",
       "erp_style": "classic_landscape",
       "margin_mm": 5.0,
-      "md_style": "bullets"
+      "md_style": "bullets",
+      "vertical_block_labels": true
     },
     "occlusion": {
       "artifacts": [],

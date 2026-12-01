@@ -6,25 +6,25 @@ Eletrônica
 
 Chave de acesso Versão XML
 
-00-2506-BT.JBU.9XE/0001-51-55-001-000.091.892-103.466.352-3 4.00
+00-2412-17.297.427/2893-36-55-010-000.162.511-103.466.352-5 4.00
 
 NF-e
 
-Dados da NF-e Número NF-e Data de Emissão 91892 02/06/2025 13:23:12-03:00
+Dados da NF-e Número NF-e Data de Emissão 162511 24/12/2024 03:11:26-03:00
 
-Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 1 91892 02/06/2025 13:23:12-03:00 02/06/2025 49.821,34
+Dados Básicos Modelo Série Número Data de Emissão Data Saída/Entrada Valor Total da Nota 55 10 162511 24/12/2024 03:11:26-03:00 24/12/2024 37.112,05
 
-Emitente CNPJ Nome / Razão Social Inscrição Estadual UF BT.JBU.9XE/0001-51 Comércio de Cavalcante LTDA 271793698929 MG
+Emitente CNPJ Nome / Razão Social Inscrição Estadual UF 17.297.427/2893-36 Distribuidora de Cavalcante LTDA 209252688028 PI
 
 - Destinatário
 - CNPJ
 - Nome / Razão Social
 - Inscrição Estadual
 - UF
-- FP.PSJ.VLO/0002-36
-- Transportes da Luz LTDA
-- 375657497678
-- MG
+- PS.JVL.OW4/0001-13
+- Comercial da Luz LTDA
+- 353725041094
+- PI
 - Destino da operação
 - Consumidor final
 - Presença do Comprador
@@ -45,52 +45,52 @@ Emitente CNPJ Nome / Razão Social Inscrição Estadual UF BT.JBU.9XE/0001-51 Co
 - Tipo da Operação
 - Forma de Pagamento
 - Digest Value da NF-e
-- Venda
+- Venda de mercadoria
 - 1 - Saída
 - 0 - À vista
-- ovmoW0UrI+5vPhN9m7K3gtoV
+- 3wiCRbovmoW0UrI+5vPhN9m7
 
-Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100253034175856 02/06/2025 às 13:23:37-03:00
+Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data / Hora Autorizado o uso da NF-e 100241828106420 24/12/2024 às 03:13:18-03:00
 
 - Dados do Emitente
 - Nome / Razão Social
 - Nome Fantasia
-- Comércio de Cavalcante LTDA
-- Comercial Correia LTDA
+- Distribuidora de Cavalcante LTDA
+- Comércio de Correia LTDA
 - CNPJ
 - Endereço
-- BT.JBU.9XE/0001-51
-- Loteamento Cardoso, 1505
+- 17.297.427/2893-36
+- Loteamento Cardoso, 971
 - Bairro / Distrito
 - CEP
 - Santo André
-- 95429-194
+- 97303-241
 - Município
 - Telefone
-- 3120706 - Cruzeiro da Fortaleza
-- (47) 5514-8892
+- 2202703 - Cocal
+- (47) 99467-8892
 - UF
 - Inscrição Estadual
-- MG
-- 271793698929
+- PI
+- 209252688028
 
 - Dados do Destinatário / Remetente
 - Nome / Razão Social
 - CNPJ / CPF
-- Transportes da Luz LTDA
-- FP.PSJ.VLO/0002-36
+- Comercial da Luz LTDA
+- PS.JVL.OW4/0001-13
 - Endereço
 - Bairro / Distrito
-- Estação Asafe Ferreira, 1327
+- Estação Asafe Ferreira, 801
 - Vila Nova
 - CEP
 - Município
-- 43370-323
-- 3156700 - Sabará
+- 85346-092
+- 2209807 - São Gonçalo do Piauí
 - Telefone
 - UF
-- (85) 91331-7462
-- MG
+- (81) 98860-5263
+- PI
 
 - Dados dos Produtos e Serviços
 - Item 1 - Cód.
@@ -100,49 +100,47 @@ Situação [AUTORIZADA] Ambiente [HOMOLOGAÇÃO] Eventos da NF-e Protocolo Data 
 - Unid.
 - Qtd.
 - Valor(R$)
-- SKU24949
-- Cimento 25kg
-- 25235456
-- 5102
-- M
-- 39,0000
-- 42.746,73
+- PAP-476
+- PAPEL PARA CIGARROS EM CADERNOS OU EM TUBOS - BRAPLAS
+- 48131000
+- 5405
+- CX
+- 82,0000
+- 34.911,50
 - Valor Unitário Comercial
 - Código EAN Comercial
 - Unidade Tributável
 - Quantidade Tributável
-- 1.096,0700
+- 425,7500
 - SEM GTIN
-- M
-- 39,0000
+- CX
+- 82,0000
 
 - Totais — Imposto Sobre Circulação de Mercadorias e Serviços (ICMS)
 - Base de Cálculo ICMS
 - Valor do ICMS
 - Base de Cálculo ICMS ST
 - Valor ICMS Substituição
-- 42.746,73
-- 8.121,88
-- 59.845,42
-- 2.650,30
+- 0,00
+- 0,00
+- 0,00
+- 0,00
 - Valor Total dos Produtos
 - Valor do Frete
 - Valor do Seguro
 - Outras Despesas
-- 42.746,73
-- 1.645,77
-- 0,00
+- 34.911,50
+- 1.883,01
+- 317,54
 - 0,00
 - Valor Total do IPI
 - Valor Total da NFe
 - Valor Total dos Descontos
 - Valor do PIS / COFINS
-- 2.778,54
-- 49.821,34
 - 0,00
-- 277,85 / 1.282,40
-
-Informações Adicionais Descrição Documento emitido por ME ou EPP optante pelo Simples Nacional. Reten
+- 37.112,05
+- 0,00
+- 612,35 / 2.820,52
 
 | Campo | Valor |
 | --- | --- |

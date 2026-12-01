@@ -1,7 +1,7 @@
 {
   "doc_id": "nfe_portal_train_00000006",
   "doc_type": "NFE_PORTAL",
-  "schema_version": "0.3-nfe-variants-alnum-cnpj",
+  "schema_version": "0.5-nfe-fiscal-difal-entrada",
   "source": {
     "xml_path": "xml/0000/nfe_portal_train_00000006.xml",
     "pdf_path": "pdfs/0000/nfe_portal_train_00000006.pdf",
@@ -223,7 +223,7 @@
           ]
         ]
       },
-      "text": "00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7"
+      "text": "00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4"
     },
     {
       "element_id": "e00006",
@@ -686,9 +686,9 @@
       "page": 1,
       "bbox": {
         "x": 159.459,
-        "y": 45.382,
-        "w": 13.343,
-        "h": 4.028,
+        "y": 45.426,
+        "w": 11.872,
+        "h": 3.985,
         "unit": "mm",
         "obb_points": [
           [
@@ -696,12 +696,12 @@
             45.777
           ],
           [
-            172.693,
-            45.382
+            171.223,
+            45.426
           ],
           [
-            172.802,
-            49.015
+            171.331,
+            49.059
           ],
           [
             159.567,
@@ -709,7 +709,7 @@
           ]
         ]
       },
-      "text": "388.723,17"
+      "text": "47.709,45"
     },
     {
       "element_id": "e00021",
@@ -1919,9 +1919,9 @@
       "page": 1,
       "bbox": {
         "x": 13.227,
-        "y": 140.456,
-        "w": 7.754,
-        "h": 3.862,
+        "y": 139.89,
+        "w": 26.714,
+        "h": 4.428,
         "unit": "mm",
         "obb_points": [
           [
@@ -1929,12 +1929,12 @@
             140.684
           ],
           [
-            20.872,
-            140.456
+            39.832,
+            139.89
           ],
           [
-            20.981,
-            144.089
+            39.941,
+            143.523
           ],
           [
             13.335,
@@ -1942,7 +1942,7 @@
           ]
         ]
       },
-      "text": "Venda"
+      "text": "Venda de mercadorias"
     },
     {
       "element_id": "e00059",
@@ -2015,9 +2015,9 @@
       "page": 1,
       "bbox": {
         "x": 143.167,
-        "y": 135.418,
-        "w": 46.554,
-        "h": 5.02,
+        "y": 135.581,
+        "w": 41.116,
+        "h": 4.858,
         "unit": "mm",
         "obb_points": [
           [
@@ -2025,12 +2025,12 @@
             136.805
           ],
           [
-            189.612,
-            135.418
+            184.175,
+            135.581
           ],
           [
-            189.721,
-            139.052
+            184.283,
+            139.214
           ],
           [
             143.275,
@@ -2038,7 +2038,7 @@
           ]
         ]
       },
-      "text": "08xXMOY7aQ/AiMuKWSzSQLSF+Qg="
+      "text": "SQLSF+QgIYTqhIVj79umMi/fsHL="
     },
     {
       "element_id": "e00062",
@@ -2264,7 +2264,7 @@
           ]
         ]
       },
-      "text": "100234766000146"
+      "text": "100236459057810"
     },
     {
       "element_id": "e00069",
@@ -2296,7 +2296,7 @@
           ]
         ]
       },
-      "text": "02/04/2023 às 03:15:34-03:00"
+      "text": "02/04/2023 às 03:08:35-03:00"
     },
     {
       "element_id": "e00070",
@@ -2328,7 +2328,7 @@
           ]
         ]
       },
-      "text": "02/04/2023 às 03:15:34-03:00"
+      "text": "02/04/2023 às 03:08:35-03:00"
     },
     {
       "element_id": "e00071",
@@ -2437,11 +2437,11 @@
     ]
   },
   "ocr": {
-    "full_text": "02/04/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7\n741961\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n741961\n02/04/2023 03:06:08-03:00\n02/04/2023 03:06:08-03:00\n388.723,17\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nO1.Q95.5HD/FYMY-85\nServiços de Pimenta ME\n026573253054\nBA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n28.179.105/5240-82\nServiços de Camargo EIRELI\n691902140353\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\n08xXMOY7aQ/AiMuKWSzSQLSF+Qg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100234766000146\n02/04/2023 às 03:15:34-03:00\n02/04/2023 às 03:15:34-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
+    "full_text": "02/04/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4\n741961\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n741961\n02/04/2023 03:06:08-03:00\n02/04/2023 03:06:08-03:00\n47.709,45\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nO1.Q95.5HD/FYMY-85\nServiços de Pimenta ME\n026573253054\nBA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n28.179.105/5240-82\nServiços de Camargo EIRELI\n691902140353\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadorias\n1 - Saída\n0 - À vista\nSQLSF+QgIYTqhIVj79umMi/fsHL=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100236459057810\n02/04/2023 às 03:08:35-03:00\n02/04/2023 às 03:08:35-03:00\n\nhttp://www.nfe.fazenda.gov.invalid/portal/consultaImpressao.aspx?tipoConsulta=resumo\n1/1\n",
     "pages": [
       {
         "page_number": 1,
-        "text": "02/04/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-173.610.210-7\n741961\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n741961\n02/04/2023 03:06:08-03:00\n02/04/2023 03:06:08-03:00\n388.723,17\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nO1.Q95.5HD/FYMY-85\nServiços de Pimenta ME\n026573253054\nBA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n28.179.105/5240-82\nServiços de Camargo EIRELI\n691902140353\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda\n1 - Saída\n0 - À vista\n08xXMOY7aQ/AiMuKWSzSQLSF+Qg=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100234766000146\n02/04/2023 às 03:15:34-03:00\n02/04/2023 às 03:15:34-03:00\n"
+        "text": "02/04/2023\nPortal da Nota Fiscal Eletrônica\nChave de Acesso\nNúmero NF-e\nVersão\n00-2304-O1.Q95.5HD/FYMY-85-55-001-000.741.961-128.796.045-4\n741961\n4.00\nDados da NF-e\nModelo\nSérie\nNúmero\nData de Emissão\nData/Hora de Saída ou da Entrada\nValor Total da Nota Fiscal\n55\n1\n741961\n02/04/2023 03:06:08-03:00\n02/04/2023 03:06:08-03:00\n47.709,45\nEmitente\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\nO1.Q95.5HD/FYMY-85\nServiços de Pimenta ME\n026573253054\nBA\nDestinatário\nCNPJ\nNome / Razão Social\nInscrição Estadual\nUF\n28.179.105/5240-82\nServiços de Camargo EIRELI\n691902140353\nBA\nDestino da operação\nConsumidor final\nPresença do Comprador\n1 - Operação Interna\n1 - Consumidor final\n1 - Operação presencial\nEmissão\nProcesso\nVersão do Processo\nTipo de Emissão\nFinalidade\n0 - com aplicativo do Contribuinte\n4.0.0\n1 - Normal\n1 - Normal\nNatureza da Operação\nTipo da Operação\nForma de Pagamento\nDigest Value da NF-e\nVenda de mercadorias\n1 - Saída\n0 - À vista\nSQLSF+QgIYTqhIVj79umMi/fsHL=\nSituação Atual: AUTORIZADA (Ambiente de autorização: homologação)\nEventos da NF-e\nProtocolo\nData Autorização\nData Inclusão AN\nAutorização de Uso\n100236459057810\n02/04/2023 às 03:08:35-03:00\n02/04/2023 às 03:08:35-03:00\n"
       },
       {
         "page_number": 2,
@@ -2580,8 +2580,8 @@
         "bbox_ref": "e00000"
       },
       "access_key": {
-        "value": "002304O1Q955HDFYMY85550010007419611736102107",
-        "raw_value": "002304O1Q955HDFYMY85550010007419611736102107",
+        "value": "002304O1Q955HDFYMY85550010007419611287960454",
+        "raw_value": "002304O1Q955HDFYMY85550010007419611287960454",
         "bbox_ref": "e00005"
       },
       "environment": {
@@ -2590,25 +2590,29 @@
         "bbox_ref": null
       },
       "nature_of_operation": {
-        "value": "Venda",
-        "raw_value": "Venda",
+        "value": "Venda de mercadorias",
+        "raw_value": "Venda de mercadorias",
         "bbox_ref": "e00058"
       },
+      "operation": "venda_terceiros",
+      "direction": "saida",
+      "purpose": "normal",
+      "referenced_access_key": null,
       "authorization_protocol": {
-        "value": "100234766000146",
-        "raw_value": "100234766000146",
+        "value": "100236459057810",
+        "raw_value": "100236459057810",
         "bbox_ref": "e00068"
       }
     },
     "totals": {
       "total_value": {
-        "value": "388723.17",
-        "raw_value": 388723.17,
+        "value": "47709.45",
+        "raw_value": 47709.45,
         "bbox_ref": "e00020"
       },
       "products_value": {
-        "value": "388723.17",
-        "raw_value": 388723.17,
+        "value": "47709.45",
+        "raw_value": 47709.45,
         "bbox_ref": null
       },
       "icms_base": {
@@ -2657,8 +2661,18 @@
         "bbox_ref": null
       },
       "approx_taxes": {
-        "value": "86747.39",
-        "raw_value": 86747.39,
+        "value": "6082.95",
+        "raw_value": 6082.95,
+        "bbox_ref": null
+      },
+      "icms_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
+        "bbox_ref": null
+      },
+      "fcp_uf_dest": {
+        "value": "0.00",
+        "raw_value": 0.0,
         "bbox_ref": null
       },
       "services_value": {
@@ -2678,18 +2692,18 @@
       {
         "index": 1,
         "code": {
-          "value": "CIM-911",
-          "raw_value": "CIM-911",
+          "value": "PAI-201",
+          "raw_value": "PAI-201",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cimento 25kg",
-          "raw_value": "Cimento 25kg",
+          "value": "PAINÇO P/ SEMEADURA - VERSAN",
+          "raw_value": "PAINÇO P/ SEMEADURA - VERSAN",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "25236310",
-          "raw_value": "25236310",
+          "value": "10082190",
+          "raw_value": "10082190",
           "bbox_ref": null
         },
         "cfop": {
@@ -2698,28 +2712,28 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0400",
-          "raw_value": "0400",
+          "value": "0101",
+          "raw_value": "0101",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "SC",
+          "raw_value": "SC",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "75.0000",
-          "raw_value": 75.0,
+          "value": "5.0000",
+          "raw_value": 5.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1764.5100000000",
-          "raw_value": 1764.51,
+          "value": "245.4500000000",
+          "raw_value": 245.45,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "132338.25",
-          "raw_value": 132338.25,
+          "value": "1227.25",
+          "raw_value": 1227.25,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2732,23 +2746,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       },
       {
         "index": 2,
         "code": {
-          "value": "5376405",
-          "raw_value": "5376405",
+          "value": "7394032",
+          "raw_value": "7394032",
           "bbox_ref": null
         },
         "description": {
-          "value": "Cimento 50kg",
-          "raw_value": "Cimento 50kg",
+          "value": "Colas",
+          "raw_value": "Colas",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "25236315",
-          "raw_value": "25236315",
+          "value": "35052000",
+          "raw_value": "35052000",
           "bbox_ref": null
         },
         "cfop": {
@@ -2757,28 +2773,28 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0103",
-          "raw_value": "0103",
+          "value": "0102",
+          "raw_value": "0102",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "UN",
+          "raw_value": "UN",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "81.0000",
-          "raw_value": 81.0,
+          "value": "36.0000",
+          "raw_value": 36.0,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "2551.6400000000",
-          "raw_value": 2551.64,
+          "value": "20.8500000000",
+          "raw_value": 20.85,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "206682.84",
-          "raw_value": 206682.84,
+          "value": "750.60",
+          "raw_value": 750.6,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2791,23 +2807,25 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
-        "additional_info": "Cor: Cinza. Embalagem com 11 unidades."
+        "cest": null,
+        "gtin": "7906190244039",
+        "additional_info": "Pedido 366704 item 21."
       },
       {
         "index": 3,
         "code": {
-          "value": "4788246",
-          "raw_value": "4788246",
+          "value": "LIS-650",
+          "raw_value": "LIS-650",
           "bbox_ref": null
         },
         "description": {
-          "value": "Notebook 8GB RAM",
-          "raw_value": "Notebook 8GB RAM",
+          "value": "LISINA E SEUS ESTERES - MARFAR",
+          "raw_value": "LISINA E SEUS ESTERES - MARFAR",
           "bbox_ref": null
         },
         "ncm": {
-          "value": "84710446",
-          "raw_value": "84710446",
+          "value": "29224190",
+          "raw_value": "29224190",
           "bbox_ref": null
         },
         "cfop": {
@@ -2816,28 +2834,28 @@
           "bbox_ref": null
         },
         "cst_csosn": {
-          "value": "0300",
-          "raw_value": "0300",
+          "value": "0101",
+          "raw_value": "0101",
           "bbox_ref": null
         },
         "unit": {
-          "value": "M",
-          "raw_value": "M",
+          "value": "KG",
+          "raw_value": "KG",
           "bbox_ref": null
         },
         "quantity": {
-          "value": "32.0000",
-          "raw_value": 32.0,
+          "value": "444.3412",
+          "raw_value": 444.3412,
           "bbox_ref": null
         },
         "unit_price": {
-          "value": "1553.1900000000",
-          "raw_value": 1553.19,
+          "value": "102.9200000000",
+          "raw_value": 102.92,
           "bbox_ref": null
         },
         "total_price": {
-          "value": "49702.08",
-          "raw_value": 49702.08,
+          "value": "45731.60",
+          "raw_value": 45731.6,
           "bbox_ref": null
         },
         "icms_value": {
@@ -2850,6 +2868,8 @@
           "raw_value": "0.00",
           "bbox_ref": null
         },
+        "cest": null,
+        "gtin": null,
         "additional_info": null
       }
     ]

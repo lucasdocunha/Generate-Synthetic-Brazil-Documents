@@ -1,104 +1,111 @@
-# Serviços de Brito LTDA
+# Serviços de Brito ME
 
 ![]()
 
-Morro Thomas Santos, 330 Bloco B Liberdade Piçarra - PA 57568-825 Fone: (21) 96827-8027
+Morro Thomas Santos, 1407 Liberdade Nossa Senhora das Graças - PR 22111-563 Fone: (21) 3706-8027
 
 ## DANFE
 
 DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA
 
-0-ENTRADA 1-SAÍDA1
+0-ENTRADA 1-SAÍDA 1
 
-Nº 000.306.446
+Nº 000.455.742
 
-SÉRIE 3
+SÉRIE 2
 
 FOLHA 1/1
 
 ![]()
 
-- **CHAVE DE ACESSO:** 0023 0150 3156 7739 7057 5500 3000 3064 4615 2159 1490
+- **CHAVE DE ACESSO:** 0024 0822 5503 1567 7393 5500 2000 4557 4214 6548 5808
 
 Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz autorizadora
 
-- **NATUREZA DA OPERAÇÃO:** Venda de produção do estabelecimento
-- **PROTOCOLO DE AUTORIZAÇÃO DE USO:**
-- **INSCRIÇÃO ESTADUAL:** 842260390262
+- **NATUREZA DA OPERAÇÃO:** Venda de mercadoria
+- **PROTOCOLO DE AUTORIZAÇÃO DE USO:** 100241773261126 - 21/08/2024 16:56:45
+- **INSCRIÇÃO ESTADUAL:** 115132020857
 - **INSCRIÇÃO ESTADUAL DO SUBST. TRIB:**
-- **CNPJ / CPF:** 50.315.677/3970-57
+- **CNPJ / CPF:** 22.550.315/6773-93
 
-## Destinatário / Remetente
+## DESTINATÁRIO
 
-- **NOME / RAZÃO SOCIAL:** Atacado de Porto LTDA
-- **CNPJ / CPF:** 8L.835.OHQ/0001-48
-- **DATA DA EMISSÃO:** 21/01/2023
-- **ENDEREÇO:** Conjunto de Montenegro, 1262
+- **NOME / RAZÃO SOCIAL:** Comércio de Porto EPP
+- **CNPJ / CPF:** 25.201.646/0563-87
+- **DATA DA EMISSÃO:** 21/08/2024
+- **ENDEREÇO:** Conjunto de Montenegro, 958 - Sala 12
 - **BAIRRO / DISTRITO:** Vila São Gabriel
-- **CEP:** 62263-858
-- **DATA DA ENTRADA / SAÍDA:** 21/01/2023
-- **MUNICÍPIO:** Cumaru do Norte
-- **FONE / FAX:** (11) 92927-9975
-- **UF:** PA
-- **INSCRIÇÃO ESTADUAL:** 945011357320
-- **HORA DE ENTRADA / SAÍDA:** 21:15:07
+- **CEP:** 72223-737
+- **DATA DA ENTRADA / SAÍDA:** 21/08/2024
+- **MUNICÍPIO:** Santa Filomena
+- **FONE / FAX:** (47) 98966-1955
+- **UF:** PI
+- **INSCRIÇÃO ESTADUAL:** 675776239213
+- **HORA DE ENTRADA / SAÍDA:** 16:55:18
 
-## Cálculo do imposto
+## IMPOSTO
 
-- **BASE DE CÁLCULO DO ICMS:** 46.663,42
-- **VALOR DO ICMS:** 8.866,05
+- **BASE DE CÁLCULO DO ICMS:** 0,00
+- **VALOR DO ICMS:** 0,00
 - **BASE DE CÁLCULO DO ICMS ST:** 0,00
 - **VALOR DO ICMS ST:** 0,00
-- **VALOR APROX. TRIBUTOS:** 21.256,78
-- **VALOR TOTAL DOS PRODUTOS:** 87.285,16
+- **VALOR APROX. TRIBUTOS:** 2.154,70
+- **VALOR TOTAL DOS PRODUTOS:** 0,00
 - **VALOR DO FRETE:** 0,00
 - **VALOR DO SEGURO:** 0,00
 - **DESCONTO:** 0,00
 - **OUTRAS DESPESAS ACESSÓRIAS:** 0,00
 - **VALOR DO IPI:** 0,00
-- **VALOR TOTAL DA NOTA:** 87.285,16
+- **VALOR TOTAL DA NOTA:** 38.136,35
 
-## Transportador / Volumes transportados
+## TRANSPORTE
 
-- **NOME / RAZÃO SOCIAL:** Thiago Barbosa
+- **NOME / RAZÃO SOCIAL:** Transportes Rios ME
 - **FRETE POR CONTA:** 0 - Remetente
 - **CÓDIGO ANTT:**
 - **PLACA DO VEÍCULO:**
 - **UF:**
-- **CNPJ / CPF:** 587.649.116-01
-- **ENDEREÇO:** Estação Lopes, 1893
-- **MUNICÍPIO:** Martinópole
-- **UF:** CE
-- **INSCRIÇÃO ESTADUAL:**
-- **QUANTIDADE:** 219
-- **ESPÉCIE:** CAIXA
+- **CNPJ / CPF:** 05.459.299/3516-24
+- **ENDEREÇO:** Área Pereira, 239
+- **MUNICÍPIO:** Montes Claros
+- **UF:** MG
+- **INSCRIÇÃO ESTADUAL:** 478775321753
+- **QUANTIDADE:** 179
+- **ESPÉCIE:** SACO
 - **MARCA:**
-- **NUMERAÇÃO:** 569
-- **PESO BRUTO:** 16,262
-- **PESO LÍQUIDO:** 14,781
+- **NUMERAÇÃO:**
+- **PESO BRUTO:** 11,479
+- **PESO LÍQUIDO:** 10,808
 
 ## Dados do produto / serviço
 
 | CÓDIGO | DESCRIÇÃO DOS PRODUTOS / SERVIÇOS | NCM/SH | CST | CFOP | UN. | QTD. | V.UNIT. | V.TOTAL | BC.ICMS | V.ICMS | V.IPI | %ICMS | %IPI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4499647 | Notebook SSD 512GB Lote: 4012920 Qtd: 8,43 Fab: 13/10/2022 Val: 12/10/2025 Cor: Azul. Embalagem com 4 unidades. | 84710727 | 060 | 5102 | KG | 9,00 | 2.191,50 | 19.723,50 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| SKU51102 | Serviço de consultoria mensal | 99996870 | 000 | 5102 | LT | 44,47 | 1.049,34 | 46.663,42 | 46.663,42 | 8.866,05 | 0,00 | 19,00 | 0,00 |
-| 2871385 | Cadeira Escritório Lote de produção 455667. | 94017656 | 040 | 5102 | CX | 33,00 | 633,28 | 20.898,24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| SKU6818 | Serviço de manutenção preventiva Garantia de 6 meses contra defeitos de fabricação. | 00 |  | 6933 | SV | 5,00 | 3.891,35 | 19.456,75 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 2173378 | Serviço de instalação hidráulica | 00 |  | 6933 | SV | 1,00 | 1.960,68 | 1.960,68 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 5688106 | Serviço de instalação hidráulica Produto conforme especificação técnica 679068. | 00 |  | 6933 | SV | 4,00 | 4.179,73 | 16.718,92 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+
+## ISSQN
+
+- **INSCRIÇÃO MUNICIPAL:**
+- **VALOR TOTAL DOS SERVIÇOS:** 38.136,35
+- **BASE DO CÁLCULO DO ISSQN:** 38.136,35
+- **VALOR DO ISSQN:** 762,73
 
 Implante esta NF-e na sua empresa: www.galago.invalid
 
-## Dados adicionais
+## DADOS ADIC.
 
-- **INFORMAÇÕES COMPLEMENTARES:** Pedido de compra nº 913014. Não gera direito a crédito fiscal de IPI. Mercadoria entregue conforme pedido 928117. Vendedor: Srta. Maria Cecília Sá. Prazo para reclamação de avarias: 7 dias após o recebimento. Pedido de compra nº 259891. Vendedor: Sabrina Monteiro. Referente ao contrato 917341. Mercadoria entregue conforme pedido 262889. Prazo para reclamação de avarias: 7 dias após o recebimento. Mercadoria entregue conforme pedido 237340. Pedido de compra nº 6571. Valor aproximado dos tributos conforme Lei 12.741/2012. Referente ao contrato 745248. Documento emitido por: Caleb Gomes
+- **INFORMAÇÕES COMPLEMENTARES:** Retenção de PIS/COFINS/CSLL conforme legislação vigente.
 - **RESERVADO AO FISCO:**
 
-RECEBEMOS DE Serviços de Brito LTDA OS PRODUTOS/SERVIÇOS CONSTANTES DA NOTA FISCAL INDICADA ABAIXO. EMISSÃO: 21/01/2023 VALOR TOTAL: 87.285,16 DESTINATARIO: Atacado de Porto LTDA - Conjunto de Montenegro, 1262, Vila São Gabriel, Cumaru do Norte - PA, CNPJ: 8L.835.OHQ/0001-48
+RECEBEMOS DE Serviços de Brito ME OS PRODUTOS/SERVIÇOS CONSTANTES DA NOTA FISCAL INDICADA ABAIXO. EMISSÃO: 21/08/2024 VALOR TOTAL: 38.136,35 DESTINATARIO: Comércio de Porto EPP - Conjunto de Montenegro, 958, Vila São Gabriel, Santa Filomena - PI, CNPJ: 25.201.646/0563-87
 
 - **DATA DE RECEBIMENTO:**
 - **IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR:**
 
 NF-e
 
-Nº000.306.446
+Nº000.455.742
 
-SÉRIE 3
+SÉRIE 2

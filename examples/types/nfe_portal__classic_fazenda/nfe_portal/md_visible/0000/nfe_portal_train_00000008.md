@@ -1,8 +1,8 @@
-10/12/2024 Portal da Nota Fiscal Eletrônica
+09/12/2023 Portal da Nota Fiscal Eletrônica
 
 - Chave de Acesso Número NF-e Versão
-- 00-2412-54.048.406/4551-73-55-101-000.734.577-171.492.540-7
-- 734577
+- 00-2312-54.048.406/4551-73-55-001-000.273.863-131.596.056-1
+- 273863
 - 4.00
 
 Dados da NF-e
@@ -10,11 +10,11 @@ Dados da NF-e
 Modelo Série Número Data de Emissão Data/Hora de Saída ou da Entrada Valor Total da Nota Fiscal
 
 - 55
-- 101
-- 734577
-- 10/12/2024 06:04:57-03:00
-- 10/12/2024 06:04:57-03:00
-- 324.699,09
+- 1
+- 273863
+- 09/12/2023 22:52:36-03:00
+- 09/12/2023 22:52:36-03:00
+- 18.433,25
 
 Emitente
 
@@ -29,12 +29,12 @@ Destinatário
 
 CNPJ Nome / Razão Social Inscrição Estadual UF Destino da operação Consumidor final Presença do Comprador
 
-- 20.072.594/6640-71
+- 30.VAL.JRO/0001-79
 - 1 - Operação Interna
-- Distribuidora de Mendes LTDA
+- Comércio de Mendes EPP
 - 1 - Consumidor final
 - 1 - Operação presencial
-- 617080198408
+- 367472987771
 - MG
 
 Emissão
@@ -42,7 +42,7 @@ Emissão
 Processo Versão do Processo Tipo de Emissão Finalidade Natureza da Operação Tipo da Operação Forma de Pagamento Digest Value da NF-e
 
 - 0 - com aplicativo do Contribuinte
-- Venda de produção do estabelecimento
+- Venda
 - 4.0.0
 - 1 - Saída
 - 0 - À vista
@@ -55,9 +55,9 @@ Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)
 Eventos da NF-e Protocolo Data Autorização Data Inclusão AN
 
 - Autorização de Uso
-- 100248023561311
-- 10/12/2024 às 06:07:30-03:00
-- 10/12/2024 às 06:07:30-03:00
+- 100238023561311
+- 09/12/2023 às 22:55:09-03:00
+- 09/12/2023 às 22:55:09-03:00
 
 ![]()
 
