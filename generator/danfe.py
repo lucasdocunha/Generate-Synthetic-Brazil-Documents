@@ -6,8 +6,16 @@ ausentes e preenche o resto de forma internamente consistente. Expõe
 generate_danfe(seed) -> (xml_str, field_values), o contrato do pipeline.
 
 Eixos de variação (pesos em generator/schemas/danfe.yaml, seção `profiles`):
-- regime tributário: normal (CST 00/10/20/40/41/60/90 + IPI tributado ou
-  não), Simples Nacional e MEI (CSOSN 101/102/103/300/400/500/900);
+- operação do documento (venda de terceiros/produção, transferência,
+  devolução de compra, devolução de venda como nota de entrada, bonificação,
+  remessa para conserto): define natOp, finNFe, tpNF, o destinatário, o CFOP
+  dos itens e o pagamento (`generator.fiscal_rules`); venda interestadual a
+  pessoa física leva a partilha do ICMS (DIFAL) no regime normal;
+- regime tributário: normal (CST), Simples Nacional e MEI (CSOSN). O CST de
+  cada item sai da matriz CFOP x regime (generator/data/cfop_cst.csv); ST só
+  para NCM com CEST, ICMS monofásico (CST 61) para combustível;
+- mercadorias: NCM vigente da tabela oficial, com descrição, unidade e GTIN
+  derivados dele (`generator.fiscal_catalog`);
 - partes opcionais: destinatário PF/PJ, transportadora/veículo/volumes,
   cobrança com duplicatas, retirada, entrega, frete/seguro/outros/desconto;
 - extras: itens ANP (<comb>) e ANVISA (<med> + <rastro>), itens de serviço
@@ -26,13 +34,14 @@ chave = "00" (PLANO_GERADOR.md secao 9).
 
 import datetime
 import random
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import yaml
 from faker import Faker
 
-from generator import code_tables, fake_data, xml_builder
+from generator import code_tables, fake_data, fiscal_catalog, fiscal_rules, xml_builder
 from generator.nfe_profile import sample_profile
 
 _SCHEMA_PATH = Path(__file__).resolve().parent / "schemas" / "danfe.yaml"
@@ -52,22 +61,6 @@ _NS = _SCHEMA["namespace"]
 ET.register_namespace("", _NS)
 
 TEMPLATE_ID = "tpl_002"
-
-_NAT_OP = {
-    "venda": [
-        "Venda",
-        "Venda de mercadoria",
-        "Venda de produção do estabelecimento",
-        "Venda de mercadoria adquirida de terceiros",
-    ],
-    "outras": [
-        "Remessa para conserto",
-        "Remessa em bonificação",
-        "Devolução de venda",
-        "Transferência entre filiais",
-    ],
-}
-
 
 def _money(v: float) -> str:
     return f"{v:.2f}"
@@ -154,13 +147,30 @@ def _set_address(parent, base, ns, addr):
     xml_builder.set_text(parent, f"{prefix}CEP", ns, addr["cep"])
 
 
-def _fill_dest(root, ns, rng, faker, profile, alnum_ratio, emit_uf):
+def _fill_dest(root, ns, rng, faker, alnum_ratio, emit, operation, dest_pj):
+    """Destinatário coerente com a operação.
+
+    - transferência: outro estabelecimento do emitente (mesma raiz de CNPJ e
+      mesma razão social);
+    - devolução, bonificação e remessa para conserto: sempre PJ contribuinte;
+    - pessoa física: na UF do emitente, exceto parte das vendas, que vão para
+      outra UF como venda a não contribuinte (CFOP 6107/6108, DIFAL);
+    - devolução de venda (nota de entrada): o cliente que devolve, PF ou PJ.
+    """
+    emit_uf = emit["emit_endereco"]["uf"]
     dest = xml_builder.find_one(root, "infNFe/dest", ns)
-    doc, doc_type = _party_doc(rng, alnum_ratio, pj=profile.dest_pj)
+    if operation == "transferencia":
+        doc, doc_type = fake_data.cnpj_branch(rng, emit["emit_cnpj"]), "cnpj"
+    else:
+        doc, doc_type = _party_doc(rng, alnum_ratio, pj=dest_pj)
     _set_doc(dest, ns, doc, doc_type)
 
     if doc_type == "cnpj":
-        nome = fake_data.company_name(rng, faker)
+        nome = (
+            emit["emit_xNome"]
+            if operation == "transferencia"
+            else fake_data.company_name(rng, faker)
+        )
         ie = fake_data.ie_stub(rng)
         xml_builder.set_text(dest, "indIEDest", ns, "1")
         xml_builder.set_text(dest, "IE", ns, ie)
@@ -170,9 +180,19 @@ def _fill_dest(root, ns, rng, faker, profile, alnum_ratio, emit_uf):
         xml_builder.set_text(dest, "indIEDest", ns, "9")
         xml_builder.remove(dest, "IE", ns)
 
-    # ~70% dentro do mesmo estado (operação interna, CFOP 5xxx)
+    # PJ: ~70% dentro do mesmo estado (operação interna, CFOP 5xxx). PF: na
+    # mesma UF, exceto venda interestadual a não contribuinte (CFOP 6107/6108,
+    # com partilha do ICMS/DIFAL), na taxa `icms.pf_interestadual`.
     endereco = fake_data.address(rng, faker)
-    if rng.random() < 0.7:
+    if doc_type == "cpf":
+        pf_other_uf = (
+            operation in fiscal_rules.SALE_OPERATIONS
+            and rng.random() < fiscal_rules.pf_interstate_ratio()
+        )
+        same_uf_draw = not pf_other_uf
+    else:
+        same_uf_draw = rng.random() < 0.7
+    if same_uf_draw:
         same_uf = [m for m in fake_data.load_municipios() if m[2] == emit_uf]
         if same_uf:
             cod, mun, uf = rng.choice(same_uf)
@@ -315,35 +335,37 @@ def _fill_transp(root, ns, rng, faker, profile, alnum_ratio, peso_base):
 # --------------------------------------------------------------------------
 
 
-def _pick_category(rng, profile, force_service=False):
+def _pick_special(rng, profile, ctx, force_service=False):
+    """Item especial (serviço, combustível ANP ou medicamento ANVISA) ou None.
+
+    Só em vendas. Combustível só em venda de terceiros, no regime normal ou
+    no Simples (CST 61 vale para os dois, NT 2023.001), e não na venda
+    interestadual a pessoa física.
+    """
+    operation = ctx["operation"]
+    if operation not in fiscal_rules.SALE_OPERATIONS:
+        return None
     specials = code_tables.SPECIAL_PRODUCT_CATEGORIES
     if force_service or (profile.issqn and rng.random() < 0.4):
         name = rng.choice([k for k, v in specials.items() if v["kind"] == "service"])
         return name, specials[name]
     if profile.special_items and rng.random() < 0.4:
-        name = rng.choice(
-            [k for k, v in specials.items() if v["kind"] in ("anp", "anvisa")]
-        )
+        kinds = ("anvisa",)
+        if (
+            operation == "venda_terceiros"
+            and profile.regime in ("normal", "simples")
+            and not ctx["difal"]
+        ):
+            kinds = ("anp", "anvisa")
+        name = rng.choice([k for k, v in specials.items() if v["kind"] in kinds])
         return name, specials[name]
-    name = rng.choice(list(code_tables.PRODUCT_CATEGORIES.keys()))
-    variants, ncm_prefix, cfop = code_tables.PRODUCT_CATEGORIES[name]
-    return name, {
-        "variants": variants,
-        "ncm_prefix": ncm_prefix,
-        "cfop": cfop,
-        "unit": rng.choice(code_tables.UNITS),
-        "kind": "goods",
-    }
+    return None
 
 
-def _make_item(rng, profile, interstate, force_service=False):
-    name, cat = _pick_category(rng, profile, force_service)
+def _make_special_item(rng, name, cat):
     kind = cat["kind"]
-    variante = rng.choice(cat["variants"])
-    cfop = cat["cfop"]
-    if interstate:
-        cfop = "6" + cfop[1:]
-
+    variant = rng.choice(cat["variants"])
+    xprod = f"{name} {variant['label']}"
     if kind == "anp":
         qtd = round(rng.uniform(100, 15000), 4)
         preco = round(rng.uniform(4.5, 7.5), 4)
@@ -351,38 +373,105 @@ def _make_item(rng, profile, interstate, force_service=False):
         qtd = float(rng.randint(1, 10))
         preco = round(rng.uniform(80, 5000), 2)
     else:
-        qtd = (
-            round(rng.uniform(1, 50), 4)
-            if rng.random() < 0.3
-            else float(rng.randint(1, 100))
-        )
-        preco = round(rng.uniform(2, 3000), 2)
-    v_prod = _r2(qtd * preco)
-
-    item = {
+        qtd = float(rng.randint(1, 100))
+        preco = round(rng.uniform(5, 120), 2)
+    gtin = fiscal_catalog.gtin13(rng) if kind == "anvisa" else "SEM GTIN"
+    return {
         "kind": kind,
-        "cProd": rng.choice(
-            [
-                f"SKU{rng.randint(1000, 99999)}",
-                f"{rng.randint(100000, 9999999)}",
-                f"{name[:3].upper()}-{rng.randint(100, 999)}",
-            ]
-        ),
-        "xProd": f"{name} {variante}",
-        "NCM": f"{cat['ncm_prefix']}{rng.randint(0, 9999):04d}"
-        if kind != "service"
-        else "00",
-        "CFOP": cfop,
+        "xProd": xprod,
+        "NCM": cat["ncm"],
         "uCom": cat["unit"],
+        "cEAN": gtin,
         "_qtd": qtd,
         "_preco_unit": preco,
-        "_v_prod": v_prod,
-        "qCom": f"{qtd:.4f}",
-        "vUnCom": f"{preco:.10f}",
-        "vProd": _money(v_prod),
         "cListServ": cat.get("cListServ"),
-        "anp": rng.choice(cat["anp"]) if kind == "anp" else None,
+        "anp": variant.get("anp"),
+        "_cest": variant.get("cest"),
     }
+
+
+def _make_goods_item(rng):
+    """Mercadoria comum: NCM vigente do catálogo oficial e campos derivados dele."""
+    ncm = fiscal_catalog.sample_ncm(rng)
+    unit, preco, categoria = fiscal_catalog.unit_and_price(ncm, rng)
+    qtd = fiscal_catalog.quantity_for(unit, preco, rng)
+    return {
+        "kind": "goods",
+        "_categoria": categoria,
+        "xProd": fiscal_catalog.describe(ncm, rng),
+        "NCM": ncm,
+        "uCom": unit,
+        "cEAN": fiscal_catalog.gtin_for(unit, rng),
+        "_qtd": qtd,
+        "_preco_unit": preco,
+        "cListServ": None,
+        "anp": None,
+    }
+
+
+def _apply_icms_rules(rng, profile, item, ctx):
+    """CEST, modo de ST, CFOP, origem e CST/CSOSN do item (fiscal_rules)."""
+    kind, ncm = item["kind"], item["NCM"]
+    cests = fiscal_catalog.cest_by_ncm().get(ncm, ())
+    cest = item.pop("_cest", None) or (rng.choice(cests) if cests else None)
+    st_mode = fiscal_rules.st_mode_for(
+        rng,
+        ctx["operation"],
+        profile.regime,
+        kind,
+        bool(cests),
+        ncm,
+        ctx["emissao"].date(),
+        difal=ctx["difal"],
+    )
+    group = fiscal_rules.cfop_group_for(ctx["operation"], st_mode, kind)
+    item["CFOP"] = fiscal_rules.cfop_for(group, ctx["interstate"], ctx["contribuinte"])
+    item["CEST"] = cest
+    item["_st_mode"] = st_mode
+    item["_cfop_group"] = group
+    if kind == "service":
+        item["orig"], item["CST"] = "", ""
+        return
+    if kind in ("anp", "anvisa"):
+        item["orig"] = "0"
+    else:
+        item["orig"] = rng.choices(
+            ["0", "1", "2", "5"], weights=[0.8, 0.08, 0.08, 0.04], k=1
+        )[0]
+    item["CST"] = fiscal_rules.pick_cst(
+        rng,
+        group,
+        profile.regime,
+        st_mode,
+        fiscal_rules.ncm_status(ncm),
+        ctx["contribuinte"],
+    )
+
+
+def _make_item(rng, profile, ctx, force_service=False):
+    special = _pick_special(rng, profile, ctx, force_service)
+    item = _make_special_item(rng, *special) if special else _make_goods_item(rng)
+    _apply_icms_rules(rng, profile, item, ctx)
+
+    qtd, preco = item["_qtd"], item["_preco_unit"]
+    v_prod = _r2(qtd * preco)
+    plain = fiscal_catalog._strip_accents(item["xProd"]).upper()
+    letters = re.sub(r"[^A-Z]", "", plain)
+    item.update(
+        {
+            "cProd": rng.choice(
+                [
+                    f"SKU{rng.randint(1000, 99999)}",
+                    f"{rng.randint(100000, 9999999)}",
+                    f"{(letters or 'PRD')[:3]}-{rng.randint(100, 999)}",
+                ]
+            ),
+            "_v_prod": v_prod,
+            "qCom": f"{qtd:.4f}",
+            "vUnCom": f"{preco:.10f}",
+            "vProd": _money(v_prod),
+        }
+    )
     return item
 
 
@@ -395,87 +484,142 @@ def _apportion(total: float, weights):
     return parts
 
 
-def _build_icms(imposto, ns, rng, profile, item):
-    """Grupo <ICMS> conforme regime/CST. Retorna dict com valores numéricos."""
+def _st_fields(rng, base, v_icms_proprio, p_dest):
+    """Campos de ICMS-ST por MVA (modBCST=4) e o valor do imposto retido."""
+    mva = rng.choice([30.0, 35.0, 40.0, 50.32, 71.78])
+    v_bcst = _r2(base * (1 + mva / 100))
+    v_st = max(0.0, _r2(v_bcst * p_dest / 100 - v_icms_proprio))
+    pairs = [
+        ("modBCST", "4"),
+        ("pMVAST", f"{mva:.4f}"),
+        ("vBCST", _money(v_bcst)),
+        ("pICMSST", f"{p_dest:.4f}"),
+        ("vICMSST", _money(v_st)),
+    ]
+    return pairs, v_bcst, v_st
+
+
+def _st_retido_fields(rng, base, p_st):
+    """Campos de ST retida anteriormente (CST 60 / CSOSN 500) e o valor retido.
+
+    A base retida estima o preço de venda ao consumidor (base × 1,2 a 1,6);
+    o ICMS do substituto é o da operação anterior, sobre o preço de entrada.
+    """
+    v_bc_ret = _r2(base * rng.uniform(1.2, 1.6))
+    v_substituto = _r2(v_bc_ret / rng.uniform(1.3, 1.7) * p_st / 100)
+    v_st_ret = max(0.0, _r2(v_bc_ret * p_st / 100 - v_substituto))
+    pairs = [
+        ("vBCSTRet", _money(v_bc_ret)),
+        ("pST", f"{p_st:.4f}"),
+        ("vICMSSubstituto", _money(v_substituto)),
+        ("vICMSSTRet", _money(v_st_ret)),
+    ]
+    return pairs, v_st_ret
+
+
+def _build_icms(imposto, ns, rng, profile, item, ctx, v_oper, v_ipi):
+    """Grupo <ICMS> do CST/CSOSN já escolhido pela matriz (fiscal_rules).
+
+    Alíquota própria: interna modal da UF do emitente (com FCP no RJ) ou
+    interestadual 4/7/12%. ICMS-ST com a alíquota interna da UF de destino.
+    Bases: valor da operação (`v_oper`: produto + frete + seguro + outras −
+    desconto), mais o IPI quando o destinatário é consumidor final; a base
+    do ST sempre inclui o IPI. Retorna os valores numéricos para os totais.
+    """
     icms = xml_builder.sub(imposto, "ICMS", ns)
-    orig = rng.choices(["0", "1", "2", "5"], weights=[0.8, 0.08, 0.08, 0.04], k=1)[0]
-    v_prod = item["_v_prod"]
+    orig, cst, v_prod = item["orig"], item["CST"], item["_v_prod"]
+    base_icms = _r2(v_oper + (v_ipi if ctx["ind_final"] == "1" else 0.0))
+    base_st = _r2(v_oper + v_ipi)
+    emit_uf, dest_uf = ctx["emit_uf"], ctx["dest_uf"]
+    day = ctx["emissao"].date()
+    p_icms, p_fcp = fiscal_rules.icms_rates(emit_uf, dest_uf, orig, day)
+    p_dest = fiscal_rules.internal_rate(dest_uf, day)[0]
+    p_emit = fiscal_rules.internal_rate(emit_uf, day)[0]
     out = {
         "orig": orig,
+        "cst": cst,
         "vBC": 0.0,
         "pICMS": 0.0,
         "vICMS": 0.0,
+        "vFCP": 0.0,
         "vBCST": 0.0,
         "vST": 0.0,
+        "qBCMonoRet": 0.0,
+        "vICMSMonoRet": 0.0,
+        "vICMSSTRet": 0.0,
     }
 
-    if profile.regime in ("simples", "mei"):
-        csosn = rng.choice(
-            ["102", "102", "101", "103", "300", "400", "500", "900"]
-            if profile.regime == "simples"
-            else ["102", "102", "103", "500"]
-        )
-        grp = code_tables.CSOSN_GROUPS[csosn]
+    # Simples/MEI usam CSOSN, exceto os CSTs do monofásico de combustíveis
+    # (NT 2023.001, exceção da regra N12-20), que seguem o grupo ICMS61.
+    if profile.regime in ("simples", "mei") and cst not in fiscal_rules.MONOFASICO_CSTS:
+        grp = code_tables.CSOSN_GROUPS[cst]
         g = xml_builder.sub(icms, grp["tag"], ns)
-        xml_builder.sub_fields(g, ns, [("orig", orig), ("CSOSN", csosn)])
+        xml_builder.sub_fields(g, ns, [("orig", orig), ("CSOSN", cst)])
+        credit = []
         if grp["credit"]:
             p_cred = rng.choice([1.25, 1.86, 2.56, 3.95])
-            xml_builder.sub_fields(
-                g,
-                ns,
-                [
-                    ("pCredSN", f"{p_cred:.4f}"),
-                    ("vCredICMSSN", _money(_r2(v_prod * p_cred / 100))),
-                ],
-            )
-        elif csosn == "900":
-            p = rng.choice([7.0, 12.0, 18.0])
-            v = _r2(v_prod * p / 100)
+            credit = [
+                ("pCredSN", f"{p_cred:.4f}"),
+                ("vCredICMSSN", _money(_r2(v_prod * p_cred / 100))),
+            ]
+        if grp.get("st"):
+            # ICMS próprio só como dedução do ST; o Simples não o destaca
+            v_proprio = _r2(base_icms * p_icms / 100)
+            pairs, v_bcst, v_st = _st_fields(rng, base_st, v_proprio, p_dest)
+            xml_builder.sub_fields(g, ns, pairs)
+            out.update(vBCST=v_bcst, vST=v_st)
+        if cst == "500":
+            pairs, v_ret = _st_retido_fields(rng, base_st, p_emit)
+            xml_builder.sub_fields(g, ns, pairs)
+            out["vICMSSTRet"] = v_ret
+        elif cst == "900":
+            v = _r2(base_icms * p_icms / 100)
             xml_builder.sub_fields(
                 g,
                 ns,
                 [
                     ("modBC", "3"),
-                    ("vBC", _money(v_prod)),
-                    ("pICMS", f"{p:.4f}"),
+                    ("vBC", _money(base_icms)),
+                    ("pICMS", f"{p_icms:.4f}"),
                     ("vICMS", _money(v)),
                 ],
             )
-            out.update(vBC=v_prod, pICMS=p, vICMS=v)
-        out["cst"] = csosn
+            out.update(vBC=base_icms, pICMS=p_icms, vICMS=v)
+        xml_builder.sub_fields(g, ns, credit)
         return out
 
-    cst = rng.choices(
-        list(code_tables.ICMS_CST_GROUPS.keys()),
-        weights=[0.35, 0.12, 0.15, 0.1, 0.05, 0.13, 0.1],
-        k=1,
-    )[0]
     grp = code_tables.ICMS_CST_GROUPS[cst]
     g = xml_builder.sub(icms, grp["tag"], ns)
     xml_builder.sub_fields(g, ns, [("orig", orig), ("CST", cst)])
-    out["cst"] = cst
 
-    if cst == "60":
-        p_st = rng.choice([17.0, 18.0, 20.0])
-        v_bc_ret = _r2(v_prod * rng.uniform(1.2, 1.6))
+    if cst == "61":
+        product = fiscal_rules.fuel_product(item["NCM"])
+        rate = fiscal_rules.ad_rem(product, ctx["emissao"].date())
+        q = item["_qtd"]
+        v_mono = _r2(q * rate)
         xml_builder.sub_fields(
             g,
             ns,
             [
-                ("vBCSTRet", _money(v_bc_ret)),
-                ("pST", f"{p_st:.4f}"),
-                ("vICMSSubstituto", _money(_r2(v_bc_ret * 0.05))),
-                ("vICMSSTRet", _money(_r2(v_bc_ret * p_st / 100))),
+                ("qBCMonoRet", f"{q:.4f}"),
+                ("adRemICMSRet", f"{rate:.4f}"),
+                ("vICMSMonoRet", _money(v_mono)),
             ],
         )
+        out.update(qBCMonoRet=q, vICMSMonoRet=v_mono)
         return out
-    if not grp["bc"]:
+    if cst == "60":
+        pairs, v_ret = _st_retido_fields(rng, base_st, p_emit)
+        xml_builder.sub_fields(g, ns, pairs)
+        out["vICMSSTRet"] = v_ret
+        return out
+    if not grp["bc"]:  # 40, 41, 50: sem destaque
         return out
 
     p_red = rng.choice([30.0, 41.67, 51.11, 61.11]) if grp["red"] else 0.0
-    v_bc = _r2(v_prod * (1 - p_red / 100))
-    p_icms = rng.choice([4.0, 7.0, 12.0, 17.0, 18.0, 19.0, 20.5])
+    v_bc = _r2(base_icms * (1 - p_red / 100))
     v_icms = _r2(v_bc * p_icms / 100)
+    v_fcp = _r2(v_bc * p_fcp / 100)
     pairs = [("modBC", "3")]
     if grp["red"]:
         pairs.append(("pRedBC", f"{p_red:.4f}"))
@@ -484,83 +628,136 @@ def _build_icms(imposto, ns, rng, profile, item):
         ("pICMS", f"{p_icms:.4f}"),
         ("vICMS", _money(v_icms)),
     ]
+    if p_fcp:
+        if cst != "00":
+            pairs.append(("vBCFCP", _money(v_bc)))
+        pairs += [("pFCP", f"{p_fcp:.4f}"), ("vFCP", _money(v_fcp))]
     xml_builder.sub_fields(g, ns, pairs)
-    out.update(vBC=v_bc, pICMS=p_icms, vICMS=v_icms)
+    out.update(vBC=v_bc, pICMS=p_icms, vICMS=v_icms, vFCP=v_fcp)
 
     if grp["st"]:
-        mva = rng.choice([30.0, 40.0, 50.32, 71.78])
-        v_bcst = _r2(v_prod * (1 + mva / 100))
-        p_st = 18.0
-        v_st = max(0.0, _r2(v_bcst * p_st / 100 - v_icms))
-        xml_builder.sub_fields(
-            g,
-            ns,
-            [
-                ("modBCST", "4"),
-                ("pMVAST", f"{mva:.4f}"),
-                ("vBCST", _money(v_bcst)),
-                ("pICMSST", f"{p_st:.4f}"),
-                ("vICMSST", _money(v_st)),
-            ],
-        )
+        st_pairs, v_bcst, v_st = _st_fields(rng, base_st, v_icms, p_dest)
+        xml_builder.sub_fields(g, ns, st_pairs)
         out.update(vBCST=v_bcst, vST=v_st)
     return out
 
 
-def _build_ipi(imposto, ns, rng, profile, item):
-    if profile.regime != "normal":
+def _operation_value(item):
+    """Valor da operação do item: produto + frete + seguro + outras − desconto."""
+    return _r2(
+        item["_v_prod"]
+        + item["_vFrete"]
+        + item["_vSeg"]
+        + item["_vOutro"]
+        - item["_vDesc"]
+    )
+
+
+def _build_ipi(imposto, ns, ipi, base, v_ipi):
+    """Grupo <IPI> a partir de `fiscal_rules.ipi_for` (None = sem grupo)."""
+    if ipi is None:
         return {"vIPI": 0.0, "pIPI": 0.0}
-    ipi = xml_builder.sub(imposto, "IPI", ns)
-    xml_builder.sub(ipi, "cEnq", ns, "999")
-    if profile.ipi_tributado and rng.random() < 0.8:
-        p = rng.choice([3.25, 5.0, 6.5, 9.75, 15.0])
-        v = _r2(item["_v_prod"] * p / 100)
-        g = xml_builder.sub(ipi, "IPITrib", ns)
+    cst, p = ipi
+    el = xml_builder.sub(imposto, "IPI", ns)
+    xml_builder.sub(el, "cEnq", ns, "999")  # enquadramento: tributação normal
+    if cst == "50":
+        g = xml_builder.sub(el, "IPITrib", ns)
         xml_builder.sub_fields(
             g,
             ns,
             [
-                ("CST", "50"),
-                ("vBC", item["vProd"]),
+                ("CST", cst),
+                ("vBC", _money(base)),
                 ("pIPI", f"{p:.4f}"),
-                ("vIPI", _money(v)),
+                ("vIPI", _money(v_ipi)),
             ],
         )
-        return {"vIPI": v, "pIPI": p}
-    g = xml_builder.sub(ipi, "IPINT", ns)
-    xml_builder.sub(g, "CST", ns, rng.choice(["51", "52", "53", "54", "55"]))
+        return {"vIPI": v_ipi, "pIPI": p}
+    g = xml_builder.sub(el, "IPINT", ns)
+    xml_builder.sub(g, "CST", ns, cst)
     return {"vIPI": 0.0, "pIPI": 0.0}
 
 
-def _build_pis_cofins(imposto, ns, rng, profile, item, cumulativo):
-    out = {}
-    for tax, (p_cum, p_ncum) in (("PIS", (0.65, 1.65)), ("COFINS", (3.0, 7.6))):
+def _build_icms_uf_dest(imposto, ns, profile, item, ctx, taxes):
+    """Grupo <ICMSUFDest> (EC 87/2015): venda interestadual a não contribuinte.
+
+    Só no regime normal: o Simples Nacional está dispensado do DIFAL nessas
+    vendas (ADI 5464, que suspendeu a cláusula nona do Convênio ICMS
+    93/2015). Desde 2019 a partilha é 100% para a UF de destino, então o
+    emitente recolhe o diferencial entre a alíquota interna do destino e a
+    interestadual, mais o FCP do destino. Sem base de ICMS (isento, imune,
+    serviço), não há grupo.
+    """
+    zero = {"vICMSUFDest": 0.0, "vFCPUFDest": 0.0}
+    v_bc = taxes.get("vBC", 0.0)
+    applies = ctx["difal"] and profile.regime == "normal"
+    if not applies or item["kind"] == "service" or not v_bc:
+        return zero
+    day = ctx["emissao"].date()
+    p_dest, p_fcp_dest = fiscal_rules.internal_rate(ctx["dest_uf"], day)
+    p_inter = taxes["pICMS"]
+    v_dest = max(0.0, _r2(v_bc * (p_dest - p_inter) / 100))
+    v_fcp = _r2(v_bc * p_fcp_dest / 100)
+    g = xml_builder.sub(imposto, "ICMSUFDest", ns)
+    xml_builder.sub_fields(
+        g,
+        ns,
+        [
+            ("vBCUFDest", _money(v_bc)),
+            ("vBCFCPUFDest", _money(v_bc if p_fcp_dest else 0.0)),
+            ("pFCPUFDest", f"{p_fcp_dest:.4f}"),
+            ("pICMSUFDest", f"{p_dest:.4f}"),
+            ("pICMSInter", f"{p_inter:.2f}"),
+            ("pICMSInterPart", "100.0000"),
+            ("vFCPUFDest", _money(v_fcp)),
+            ("vICMSUFDest", _money(v_dest)),
+            ("vICMSUFRemet", "0.00"),
+        ],
+    )
+    item["_difal"] = True
+    return {"vICMSUFDest": v_dest, "vFCPUFDest": v_fcp}
+
+
+def _approx_taxes(profile, item, taxes, ctx):
+    """Valor aproximado dos tributos do item (Lei 12.741/2012, `vTotTrib`).
+
+    Regime normal: soma dos tributos efetivos do item (ICMS próprio, FCP, ST,
+    ST/monofásico retidos antes, IPI, PIS, COFINS, ISSQN). Simples/MEI, que
+    não destacam os tributos: alíquota efetiva do DAS do documento sobre o
+    valor do item. Não substitui a tabela IBPT, que estima também os
+    tributos embutidos na cadeia; fica abaixo dela, mas coerente com a nota.
+    """
+    if profile.regime != "normal":
+        return _r2(_operation_value(item) * ctx["simples_rate"] / 100)
+    keys = (
+        "vICMS", "vFCP", "vST", "vICMSSTRet", "vICMSMonoRet",
+        "vICMSUFDest", "vFCPUFDest", "vIPI", "vPIS", "vCOFINS", "vISSQN",
+    )
+    return _r2(sum(taxes.get(k, 0.0) for k in keys))
+
+
+def _build_pis_cofins(imposto, ns, profile, item, ctx, base):
+    """Grupos <PIS> e <COFINS> a partir de `fiscal_rules.pis_cofins_for`."""
+    cst, p_pis, p_cofins = fiscal_rules.pis_cofins_for(
+        profile.regime, ctx["operation"], item["kind"], item["NCM"], ctx["cumulativo"]
+    )
+    group = fiscal_rules.pis_cofins_group(cst)
+    out = {"cst_pis_cofins": cst}
+    for tax, p in (("PIS", p_pis), ("COFINS", p_cofins)):
         el = xml_builder.sub(imposto, tax, ns)
-        if profile.regime == "normal":
-            p = p_cum if cumulativo else p_ncum
-            v = _r2(item["_v_prod"] * p / 100)
-            g = xml_builder.sub(el, f"{tax}Aliq", ns)
+        g = xml_builder.sub(el, f"{tax}{group}", ns)
+        v = _r2(base * p / 100) if group == "Aliq" else 0.0
+        if group == "NT":
+            xml_builder.sub(g, "CST", ns, cst)
+        else:
             xml_builder.sub_fields(
                 g,
                 ns,
                 [
-                    ("CST", "01"),
-                    ("vBC", item["vProd"]),
+                    ("CST", cst),
+                    ("vBC", _money(base if group == "Aliq" else 0.0)),
                     (f"p{tax}", f"{p:.4f}"),
                     (f"v{tax}", _money(v)),
-                ],
-            )
-        else:
-            v = 0.0
-            g = xml_builder.sub(el, f"{tax}Outr", ns)
-            xml_builder.sub_fields(
-                g,
-                ns,
-                [
-                    ("CST", "99"),
-                    ("vBC", "0.00"),
-                    (f"p{tax}", "0.0000"),
-                    (f"v{tax}", "0.00"),
                 ],
             )
         out[f"v{tax}"] = v
@@ -672,10 +869,15 @@ def _fill_det(det_el, ns, rng, profile, item, idx, extras):
     xml_builder.set_text(prod, "uTrib", ns, item["uCom"])
     xml_builder.set_text(prod, "qTrib", ns, item["qCom"])
     xml_builder.set_text(prod, "vUnTrib", ns, item["vUnCom"])
-    if rng.random() < 0.3 and item["kind"] == "goods":
-        ean = f"789{rng.randint(0, 9999999999):010d}"
-        xml_builder.set_text(prod, "cEAN", ns, ean)
-        xml_builder.set_text(prod, "cEANTrib", ns, ean)
+    xml_builder.set_text(prod, "cEAN", ns, item["cEAN"])
+    xml_builder.set_text(prod, "cEANTrib", ns, item["cEAN"])
+    if item.get("CEST"):
+        # CEST vem logo depois do NCM (e do NVE, que não é gerado)
+        ncm_el = prod.find(f"{{{ns}}}NCM")
+        cest_el = ET.Element(f"{{{ns}}}CEST")
+        cest_el.text = item["CEST"]
+        cest_el.tail = ncm_el.tail
+        prod.insert(list(prod).index(ncm_el) + 1, cest_el)
     for tag in ("vFrete", "vSeg", "vDesc", "vOutro"):
         val = item[f"_{tag}"]
         if val > 0:
@@ -686,6 +888,7 @@ def _fill_det(det_el, ns, rng, profile, item, idx, extras):
 
     imposto = xml_builder.find_one(det_el, "imposto", ns)
     taxes = {}
+    v_oper = _operation_value(item)
     if item["kind"] == "service":
         taxes.update(_build_issqn(imposto, ns, rng, item, extras["c_mun_fg"]))
         taxes.update(
@@ -702,14 +905,25 @@ def _fill_det(det_el, ns, rng, profile, item, idx, extras):
             }
         )
     else:
-        taxes.update(_build_icms(imposto, ns, rng, profile, item))
-        taxes.update(_build_ipi(imposto, ns, rng, profile, item))
-    taxes.update(
-        _build_pis_cofins(imposto, ns, rng, profile, item, extras["cumulativo"])
-    )
+        # IPI antes do ICMS: entra na base do ICMS (consumidor final) e do ST
+        ipi = fiscal_rules.ipi_for(
+            profile.regime, extras["operation"], item["kind"], item["NCM"]
+        )
+        v_ipi = _r2(v_oper * ipi[1] / 100) if ipi else 0.0
+        taxes.update(
+            _build_icms(imposto, ns, rng, profile, item, extras, v_oper, v_ipi)
+        )
+        taxes.update(_build_ipi(imposto, ns, ipi, v_oper, v_ipi))
+        item["_cst_ipi"] = ipi[0] if ipi else ""
+    # base de PIS/COFINS sem o ICMS destacado (STF Tema 69; Lei 14.592/2023)
+    base_pis = _r2(v_oper - taxes.get("vICMS", 0.0))
+    taxes.update(_build_pis_cofins(imposto, ns, profile, item, extras, base_pis))
+    item["_cst_pis_cofins"] = taxes["cst_pis_cofins"]
+    # partilha do ICMS (DIFAL): depois de COFINS e antes de IBSCBS no leiaute
+    taxes.update(_build_icms_uf_dest(imposto, ns, profile, item, extras, taxes))
     if profile.ibs_cbs:
         taxes.update(_build_ibscbs(imposto, ns, item))
-    v_tot_trib = _r2(item["_v_prod"] * rng.uniform(0.12, 0.38))
+    v_tot_trib = _approx_taxes(profile, item, taxes, extras)
     xml_builder.set_text(imposto, "vTotTrib", ns, _money(v_tot_trib))
     taxes["vTotTrib"] = v_tot_trib
     item.update({f"_{k}": v for k, v in taxes.items() if isinstance(v, float)})
@@ -720,7 +934,13 @@ def _fill_det(det_el, ns, rng, profile, item, idx, extras):
     item["vIPI"] = _money(taxes["vIPI"])
 
     if rng.random() < profile.inf_ad_prod_rate:
-        txt = rng.choice(_INF_AD_PROD).format(
+        options = [
+            s
+            for s in _INF_AD_PROD
+            if "substituição tributária" not in s
+            or item.get("_st_mode") in ("substituto", "substituido")
+        ]
+        txt = rng.choice(options).format(
             g=rng.choice([3, 6, 12, 24]),
             n=rng.randint(1000, 999999),
             k=rng.randint(1, 24),
@@ -749,6 +969,7 @@ def _fill_totals(root, ns, profile, items, emissao):
     t = {
         "vBC": _sum(items, "_vBC"),
         "vICMS": _sum(items, "_vICMS"),
+        "vFCP": _sum(items, "_vFCP"),
         "vBCST": _sum(items, "_vBCST"),
         "vST": _sum(items, "_vST"),
         "vProd": _sum(items, "_v_prod", goods),
@@ -777,9 +998,45 @@ def _fill_totals(root, ns, profile, items, emissao):
     )
 
     base = "infNFe/total/ICMSTot"
+    # Totais do ICMS monofásico retido (NT 2023.001): opcionais, só quando há
+    # combustível com CST 61; ficam entre vFCPSTRet e vProd.
+    q_mono = round(sum(i.get("_qBCMonoRet", 0.0) for i in items), 4)
+    v_mono = _sum(items, "_vICMSMonoRet")
+    t.update(qBCMonoRet=q_mono, vICMSMonoRet=v_mono)
+    if v_mono:
+        tot = xml_builder.find_one(root, base, ns)
+        v_prod_el = tot.find(f"{{{ns}}}vProd")
+        pos = list(tot).index(v_prod_el)
+        for offset, (tag, text) in enumerate(
+            (("qBCMonoRet", _money(q_mono)), ("vICMSMonoRet", _money(v_mono)))
+        ):
+            el = ET.Element(f"{{{ns}}}{tag}")
+            el.text, el.tail = text, v_prod_el.tail
+            tot.insert(pos + offset, el)
+
+    # Totais da partilha do ICMS (DIFAL): opcionais, logo após vICMSDeson.
+    v_fcp_dest = _sum(items, "_vFCPUFDest")
+    v_icms_dest = _sum(items, "_vICMSUFDest")
+    t.update(vFCPUFDest=v_fcp_dest, vICMSUFDest=v_icms_dest, vICMSUFRemet=0.0)
+    if any(i.get("_difal") for i in items):
+        tot = xml_builder.find_one(root, base, ns)
+        deson = tot.find(f"{{{ns}}}vICMSDeson")
+        pos = list(tot).index(deson) + 1
+        for offset, (tag, value) in enumerate(
+            (
+                ("vFCPUFDest", v_fcp_dest),
+                ("vICMSUFDest", v_icms_dest),
+                ("vICMSUFRemet", 0.0),
+            )
+        ):
+            el = ET.Element(f"{{{ns}}}{tag}")
+            el.text, el.tail = _money(value), deson.tail
+            tot.insert(pos + offset, el)
+
     for k in (
         "vBC",
         "vICMS",
+        "vFCP",
         "vBCST",
         "vST",
         "vProd",
@@ -827,9 +1084,21 @@ def _fill_totals(root, ns, profile, items, emissao):
     return t
 
 
-def _fill_cobr_pag(root, ns, rng, profile, n_nf, v_nf, emissao):
+def _fill_cobr_pag(root, ns, rng, profile, n_nf, v_nf, emissao, is_sale=True):
+    """Cobrança (fatura e duplicatas) e pagamento.
+
+    Só venda tem cobrança e pagamento. Devolução, transferência, bonificação
+    e remessa saem sem duplicatas e com tPag=90 ("Sem pagamento"), que exige
+    vPag zero.
+    """
     cobr = xml_builder.find_one(root, "infNFe/cobr", ns)
     dups = []
+    if not is_sale:
+        xml_builder.remove(root, "infNFe/cobr", ns)
+        xml_builder.remove(root, "infNFe/pag/detPag/indPag", ns)
+        xml_builder.set_text(root, "infNFe/pag/detPag/tPag", ns, "90")
+        xml_builder.set_text(root, "infNFe/pag/detPag/vPag", ns, "0.00")
+        return {"nFat": "", "dups": [], "tPag": "90"}
     if profile.cobr:
         n_dup = rng.choices([1, 2, 3, 4, 6], weights=[0.3, 0.25, 0.25, 0.1, 0.1], k=1)[
             0
@@ -864,17 +1133,32 @@ def _fill_cobr_pag(root, ns, rng, profile, n_nf, v_nf, emissao):
     return {"nFat": n_fat, "dups": dups, "tPag": t_pag}
 
 
-def _fill_inf_adic(root, ns, rng, faker, profile):
+# Frases do infCpl que só valem em certos documentos
+_SIMPLES_ONLY = ("Simples Nacional", "crédito fiscal de IPI")
+_ENTREGA_ONLY = ("Local de entrega",)
+
+
+def _fill_inf_adic(root, ns, rng, faker, profile, nfref=None, operation=""):
     inf_cpl = ""
     if profile.inf_cpl:
+        options = [
+            s
+            for s in code_tables.INF_CPL_SENTENCES
+            if (profile.regime != "normal" or not any(k in s for k in _SIMPLES_ONLY))
+            and (profile.entrega or not any(k in s for k in _ENTREGA_ONLY))
+        ]
         n = rng.choices([1, 3, 6, 14], weights=[0.35, 0.35, 0.2, 0.1], k=1)[0]
         sentences = [
-            rng.choice(code_tables.INF_CPL_SENTENCES).format(
+            rng.choice(options).format(
                 n=rng.randint(1000, 999999), nome=fake_data.person_name(rng, faker)
             )
             for _ in range(n)
         ]
         inf_cpl = " ".join(sentences)
+    if nfref:
+        origem = "venda" if operation == "devolucao_venda" else "compra"
+        devol = f"Devolução referente à NF-e de {origem}, chave {nfref['refNFe']}."
+        inf_cpl = f"{devol} {inf_cpl}".strip()
     inf_fisco = ""
     if rng.random() < 0.2:
         inf_fisco = f"Documento emitido por: {fake_data.person_name(rng, faker)}"
@@ -890,6 +1174,28 @@ def _fill_inf_adic(root, ns, rng, faker, profile):
     if not inf_cpl and not inf_fisco:
         xml_builder.remove(root, "infNFe/infAdic", ns)
     return {"infCpl": inf_cpl, "infAdFisco": inf_fisco}
+
+
+def _add_nfref(root, ns, rng, supplier_doc, emissao):
+    """<NFref> da devolução: chave da NF-e de compra, emitida pelo fornecedor
+    (o destinatário desta nota) de 5 a 120 dias antes. Mesmas regras
+    anti-validade da chave principal (cUF 00, DV corrompido)."""
+    compra = emissao - datetime.timedelta(days=rng.randint(5, 120))
+    chave = fake_data.access_key(
+        rng,
+        cnpj_digits=supplier_doc,
+        serie=str(rng.choice([1, 1, 2, 3])),
+        numero=str(rng.randint(1, 999999)),
+        emissao_aamm=compra.strftime("%y%m"),
+    )
+    ide = xml_builder.find_one(root, "infNFe/ide", ns)
+    c_mun = ide.find(f"{{{ns}}}cMunFG")
+    nfref = ET.Element(f"{{{ns}}}NFref")
+    ref = xml_builder.sub(nfref, "refNFe", ns, chave)
+    ref.tail = c_mun.tail
+    nfref.text, nfref.tail = c_mun.tail, c_mun.tail
+    ide.insert(list(ide).index(c_mun) + 1, nfref)
+    return {"refNFe": chave, "dhEmi_compra": compra.date().isoformat()}
 
 
 def _wrap_nfeproc(root, ns, rng, chave, emissao):
@@ -1089,10 +1395,20 @@ def generate_danfe(
 
     fv.update(_fill_emit(root, ns, rng, faker, profile, cnpj_alnum_ratio))
     emit_end = fv["emit_endereco"]
+    # Operação do documento: define natOp, finNFe, destinatário e CFOPs.
+    # Perfil com ISSQN (ex.: leiaute Galago) só existe em venda.
+    operation = fiscal_rules.sample_operation(rng, force_sale=profile.issqn)
+    is_sale = operation in fiscal_rules.SALE_OPERATIONS
+    # cliente (PF ou PJ) só em venda e devolução de venda; demais operações
+    # são entre empresas
+    dest_pj = profile.dest_pj or not (is_sale or operation == "devolucao_venda")
     fv.update(
-        _fill_dest(root, ns, rng, faker, profile, cnpj_alnum_ratio, emit_end["uf"])
+        _fill_dest(
+            root, ns, rng, faker, cnpj_alnum_ratio, fv, operation, dest_pj
+        )
     )
     interstate = fv["dest_endereco"]["uf"] != emit_end["uf"]
+    fv["operacao"] = operation
 
     for tag in ("retirada", "entrega"):
         if getattr(profile, tag):
@@ -1107,7 +1423,13 @@ def generate_danfe(
     serie = str(rng.choice([1, 1, 1, 2, 3, 10, 101]))
     n_nf = str(rng.randint(1, 999999))
     c_nf = f"{rng.randint(0, 99999999):08d}"
-    nat_op = rng.choice(_NAT_OP["venda"] if rng.random() < 0.85 else _NAT_OP["outras"])
+    nat_op = fiscal_rules.nat_op(operation, rng)
+    if fv["dest_doc_type"] == "cpf":
+        ind_final = "1"
+    elif is_sale or operation == "bonificacao":
+        ind_final = rng.choice(["0", "1"])  # revenda/industrialização ou uso e consumo
+    else:
+        ind_final = "0"
     ide = {
         "cUF": emit_end["municipality_code"][:2],
         "cNF": c_nf,
@@ -1120,11 +1442,19 @@ def generate_danfe(
         "cMunFG": emit_end["municipality_code"],
         "tpImp": "2" if profile.landscape else "1",
         "tpAmb": "2",  # regra anti-validade não-negociável (PLANO_GERADOR.md 9.5)
-        "indFinal": "1" if fv["dest_doc_type"] == "cpf" else rng.choice(["0", "1"]),
-        "indPres": rng.choice(["0", "1", "2", "9"]),
+        "tpNF": fiscal_rules.tp_nf(operation),
+        "finNFe": fiscal_rules.OPERATIONS[operation]["fin_nfe"],
+        "indFinal": ind_final,
+        "indPres": rng.choice(["0", "1", "2", "9"]) if is_sale else "9",
     }
     for k, v in ide.items():
         xml_builder.set_text(root, f"infNFe/ide/{k}", ns, v)
+
+    fv["nfref"] = None
+    if operation == "devolucao_compra":  # NF-e de compra, emitida pelo fornecedor
+        fv["nfref"] = _add_nfref(root, ns, rng, fv["dest_doc"], emissao)
+    elif operation == "devolucao_venda":  # NF-e de venda, emitida por nós
+        fv["nfref"] = _add_nfref(root, ns, rng, fv["emit_cnpj"], emissao)
 
     chave = fake_data.access_key(
         rng,
@@ -1148,9 +1478,20 @@ def generate_danfe(
     )
 
     # --- itens ---
-    items = [_make_item(rng, profile, interstate) for _ in range(profile.n_items)]
+    ctx = {
+        "operation": operation,
+        "interstate": interstate,
+        "emissao": emissao,
+        "emit_uf": emit_end["uf"],
+        "dest_uf": fv["dest_endereco"]["uf"],
+        "contribuinte": fv["dest_doc_type"] == "cnpj",  # PJ sempre com IE aqui
+        # venda interestadual a não contribuinte: partilha do ICMS (EC 87/2015)
+        "difal": interstate and is_sale and fv["dest_doc_type"] == "cpf",
+        "ind_final": ind_final,
+    }
+    items = [_make_item(rng, profile, ctx) for _ in range(profile.n_items)]
     if profile.issqn and not any(i["kind"] == "service" for i in items):
-        items[-1] = _make_item(rng, profile, interstate, force_service=True)
+        items[-1] = _make_item(rng, profile, ctx, force_service=True)
 
     weights = [i["_v_prod"] for i in items]
     doc_frete = (
@@ -1179,10 +1520,11 @@ def generate_danfe(
             item[key] = part
 
     extras = {
-        "emissao": emissao,
-        "dest_uf": fv["dest_endereco"]["uf"],
+        **ctx,
         "c_mun_fg": emit_end["municipality_code"],
-        "cumulativo": rng.random() < 0.5,
+        "cumulativo": rng.random() < 0.5,  # Lucro Presumido vs Lucro Real
+        # alíquota efetiva do DAS (Simples/MEI), para o vTotTrib
+        "simples_rate": round(rng.uniform(4.0, 14.0), 2),
     }
     clones = xml_builder.clone_repeatable(root, "infNFe", "det", ns, len(items))
     for idx, (det_el, item) in enumerate(zip(clones, items), start=1):
@@ -1194,8 +1536,12 @@ def generate_danfe(
     fv["transp"] = _fill_transp(
         root, ns, rng, faker, profile, cnpj_alnum_ratio, peso_base
     )
-    fv["cobr"] = _fill_cobr_pag(root, ns, rng, profile, n_nf, totals["vNF"], emissao)
-    fv.update(_fill_inf_adic(root, ns, rng, faker, profile))
+    fv["cobr"] = _fill_cobr_pag(
+        root, ns, rng, profile, n_nf, totals["vNF"], emissao, is_sale=is_sale
+    )
+    fv.update(
+        _fill_inf_adic(root, ns, rng, faker, profile, fv.get("nfref"), operation)
+    )
 
     out_root = root
     fv["protocolo"] = None

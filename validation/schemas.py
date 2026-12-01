@@ -104,7 +104,7 @@ def validate_field_values(doctype: str, field_values: dict) -> list:
 
 
 # blocos opcionais da NF-e: None significa "ausente neste perfil", não erro
-_OPTIONAL_NONE_KEYS = {"retirada", "entrega", "transp", "protocolo"}
+_OPTIONAL_NONE_KEYS = {"retirada", "entrega", "transp", "protocolo", "nfref"}
 
 
 # --- Checagens de formato/consistência (NF-e) -------------------------------
@@ -149,4 +149,111 @@ def validate_danfe_consistency(fv: dict) -> list:
         s = round(sum(float(d["vDup"]) for d in cobr["dups"]), 2)
         if abs(s - fv["total_vNF"]) > 0.011:
             errors.append(f"danfe: soma das duplicatas {s} != vNF {fv['total_vNF']}")
+    errors.extend(validate_nfe_fiscal(fv))
+    return errors
+
+
+def validate_nfe_fiscal(fv: dict) -> list:
+    """Coerência fiscal dos itens contra as tabelas de generator/data/:
+    NCM vigente, CEST do NCM, CFOP x âmbito x operação, CST/CSOSN x regime
+    e x matriz do CFOP, classe de ST do CST x CFOP."""
+    from generator import fiscal_catalog, fiscal_rules
+
+    errors = []
+    profile = fv.get("_profile") or {}
+    regime = profile.get("regime")
+    operation = fv.get("operacao")
+    if not regime or not operation:
+        return errors  # field_values de versão anterior: sem dados para checar
+    interstate = fv["dest_endereco"]["uf"] != fv["emit_endereco"]["uf"]
+    leaves = set(fiscal_catalog.ncm_leaves())
+    cests = fiscal_catalog.cest_by_ncm()
+    cfops = fiscal_rules.cfop_table()
+    entrada = fiscal_rules.tp_nf(operation) == "0"
+    if entrada:
+        expected_scope = "2" if interstate else "1"
+    else:
+        expected_scope = "6" if interstate else "5"
+    is_sale = operation in fiscal_rules.SALE_OPERATIONS
+    pf_interstate = fv.get("dest_doc_type") == "cpf" and interstate
+
+    has_nfref = bool((fv.get("nfref") or {}).get("refNFe"))
+    if operation in fiscal_rules.DEVOLUCOES and not has_nfref:
+        errors.append("danfe: devolução sem NFref")
+    if operation == "transferencia" and fv["dest_doc"][:8] != fv["emit_cnpj"][:8]:
+        errors.append("danfe: transferência para outra raiz de CNPJ")
+    if pf_interstate and not is_sale:
+        errors.append(f"danfe: {operation} interestadual para pessoa física")
+    if not is_sale and (fv.get("cobr") or {}).get("dups"):
+        errors.append(f"danfe: duplicatas em documento de {operation}")
+
+    for idx, it in enumerate(fv.get("items", []), start=1):
+        p = f"danfe: item {idx}"
+        cfop, cst, ncm = it["CFOP"], it.get("CST", ""), it["NCM"]
+        row = cfops.get(cfop)
+        if row is None:
+            errors.append(f"{p}: CFOP {cfop} fora da tabela")
+            continue
+        if cfop[0] != expected_scope:
+            errors.append(
+                f"{p}: CFOP {cfop} não bate com idDest (interestadual={interstate})"
+            )
+        if it["kind"] == "service":
+            if row["grupo"] != "5933" or ncm != "00":
+                errors.append(f"{p}: serviço com CFOP {cfop} ou NCM {ncm}")
+            continue
+        if row["operacao"] not in (operation, "servico") and not (
+            row["grupo"] == "5656" and operation == "venda_terceiros"
+        ):
+            errors.append(
+                f"{p}: CFOP {cfop} ({row['operacao']}) em documento de {operation}"
+            )
+        if ncm not in leaves:
+            errors.append(f"{p}: NCM {ncm} não existe na NCM vigente")
+            continue  # sem NCM válido não há TIPI/CEST para conferir
+        if it.get("CEST") and it["CEST"] not in cests.get(ncm, ()):
+            errors.append(f"{p}: CEST {it['CEST']} não alcança o NCM {ncm}")
+        monofasico = cst in fiscal_rules.MONOFASICO_CSTS  # vale para todo regime
+        if not monofasico and (len(cst) == 3) != (regime != "normal"):
+            label = "CSOSN" if len(cst) == 3 else "CST"
+            errors.append(f"{p}: {label} {cst} no regime {regime}")
+        if pf_interstate:
+            if cfop not in ("6107", "6108", "6656"):
+                errors.append(f"{p}: venda interestadual a PF com CFOP {cfop}")
+            has_base = float(it.get("vBC", "0") or 0) > 0
+            if regime == "normal" and has_base and not it.get("_difal"):
+                errors.append(f"{p}: venda interestadual a PF sem partilha (DIFAL)")
+            if regime != "normal" and it.get("_difal"):
+                errors.append(f"{p}: DIFAL destacado por optante do Simples")
+        if cst not in fiscal_rules.allowed_csts(row["grupo"], regime):
+            errors.append(
+                f"{p}: CST/CSOSN {cst} não permitido no CFOP {cfop} ({regime})"
+            )
+        st_class = fiscal_rules.CST_ST_CLASS.get(cst, "sem")
+        if st_class != "sem" and not it.get("CEST"):
+            errors.append(f"{p}: CST {cst} com ST/monofásico em NCM {ncm} sem CEST")
+
+        # IPI: só industrial no regime normal, CST conforme a TIPI
+        ipi = fiscal_rules.ipi_for(regime, operation, it["kind"], ncm)
+        if "_cst_ipi" in it and it["_cst_ipi"] != (ipi[0] if ipi else ""):
+            errors.append(
+                f"{p}: CST de IPI {it['_cst_ipi']!r} difere da TIPI/operação ({ipi})"
+            )
+        if not ipi and float(it.get("vIPI", "0") or 0) > 0:
+            errors.append(
+                f"{p}: IPI destacado sem ser venda de produção no regime normal"
+            )
+
+    for idx, it in enumerate(fv.get("items", []), start=1):
+        if "_cst_pis_cofins" not in it:
+            continue
+        expected = {
+            fiscal_rules.pis_cofins_for(regime, operation, it["kind"], it["NCM"], c)[0]
+            for c in (True, False)
+        }
+        if it["_cst_pis_cofins"] not in expected:
+            errors.append(
+                f"danfe: item {idx}: CST de PIS/COFINS {it['_cst_pis_cofins']} "
+                f"(esperado {sorted(expected)})"
+            )
     return errors

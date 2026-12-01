@@ -31,7 +31,6 @@ class NfeProfile:
     entrega: bool = False
     frete_seguro_outros: bool = False
     desconto: bool = False
-    ipi_tributado: bool = False
     special_items: bool = False
     issqn: bool = False
     ibs_cbs: bool = False
@@ -77,6 +76,11 @@ def sample_profile(rng: random.Random, overrides: dict = None) -> NfeProfile:
     erp_map = r.get("erp_styles", {"standard": 1.0})
     erp_keys = list(erp_map.keys())
     erp_style = rng.choices(erp_keys, weights=[erp_map[k] for k in erp_keys], k=1)[0]
+    # Um estilo de ERP forçado (ex.: preset) vale já aqui, para que os campos
+    # que dependem dele (ISSQN no Galago, fonte, rótulos verticais) sigam o
+    # estilo final. O sorteio acima é mantido para não mudar a sequência do rng.
+    if overrides and "erp_style" in overrides:
+        erp_style = overrides["erp_style"]
     landscape = (erp_style == "classic_landscape") or _bern(rng, r["landscape"])
     font_helvetica = (
         True
@@ -94,7 +98,6 @@ def sample_profile(rng: random.Random, overrides: dict = None) -> NfeProfile:
         entrega=_bern(rng, w["entrega"]),
         frete_seguro_outros=_bern(rng, w["frete_seguro_outros"]),
         desconto=_bern(rng, w["desconto"]),
-        ipi_tributado=regime == "normal" and _bern(rng, w["ipi_tributado"]),
         special_items=_bern(rng, w["special_items"]),
         issqn=(erp_style == "galago") or _bern(rng, w["issqn"]),
         ibs_cbs=_bern(rng, w["ibs_cbs"]),

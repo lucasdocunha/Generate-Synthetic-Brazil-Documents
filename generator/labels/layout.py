@@ -523,7 +523,7 @@ def build_label(
     return {
         "doc_id": doc_id,
         "doc_type": doc_type,
-        "schema_version": "0.3-nfe-variants-alnum-cnpj",
+        "schema_version": "0.5-nfe-fiscal-difal-entrada",
         "source": source,
         "pages": pages,
         "elements": elements,
