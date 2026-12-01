@@ -1,0 +1,969 @@
+cest,segmento,descricao
+0100100,01,Catalisadores em colmeia cerâmica ou metálica para conversão catalítica de gases de escape de veículos e outros catalisadores
+0100200,01,"Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos"
+0100300,01,Protetores de caçamba
+0100400,01,Reservatórios de óleo
+0100500,01,"Frisos, decalques, molduras e acabamentos"
+0100600,01,"Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias"
+0100700,01,"Juntas, gaxetas e outros elementos com função semelhante de vedação"
+0100800,01,"Partes de veículos automóveis, tratores e máquinas autopropulsadas"
+0100900,01,"Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins"
+0101000,01,"Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico"
+0101100,01,"Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias"
+0101200,01,Encerados e toldos
+0101300,01,"Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores"
+0101400,01,"Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias"
+0101500,01,Vidros de dimensões e formatos que permitam aplicação automotiva
+0101600,01,Espelhos retrovisores
+0101700,01,"Lentes de faróis, lanternas e outros utensílios"
+0101800,01,Cilindro de aço para GNV (gás natural veicular)
+0101900,01,"Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço, exceto o descrito no item 18.0"
+0102000,01,"Molas e folhas de molas, de ferro ou aço"
+0102100,01,"Obras moldadas, de ferro fundido, ferro ou aço, exceto as do código 7325.91.00"
+0102200,01,Peso de chumbo para balanceamento de roda
+0102300,01,Peso para balanceamento de roda e outros utensílios de estanho
+0102400,01,Fechaduras e partes de fechaduras
+0102500,01,Chaves apresentadas isoladamente
+0102600,01,"Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns"
+0102700,01,Triângulo de segurança
+0102800,01,Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87
+0102900,01,Motores dos tipos utilizados para propulsão de veículos automotores
+0103000,01,Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408
+0103100,01,Motores hidráulicos
+0103200,01,"Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão"
+0103300,01,Bombas de vácuo
+0103400,01,Compressores e turbocompressores de ar
+0103500,01,"Partes das bombas, compressores e turbocompressores dos CEST 01.032.00, 01.033.00 e 01.034.00"
+0103600,01,Máquinas e aparelhos de ar condicionado
+0103700,01,Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão
+0103800,01,Filtros a vácuo
+0103900,01,Partes dos aparelhos para filtrar ou depurar líquidos ou gases
+0104000,01,"Extintores, mesmo carregados"
+0104100,01,Filtros de entrada de ar para motores de ignição por centelha ou por compressão
+0104200,01,Depuradores por conversão catalítica de gases de escape
+0104300,01,Macacos
+0104400,01,Partes para macacos do CEST 01.043.00
+0104500,01,Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias
+0104501,01,Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias
+0104600,01,Válvulas redutoras de pressão
+0104700,01,Válvulas para transmissão óleo-hidráulicas ou pneumáticas
+0104800,01,Válvulas solenoides
+0104900,01,Rolamentos
+0105000,01,"Árvores de transmissão (incluídas as árvores de “cames” e virabrequins) e manivelas; mancais e “bronzes”; engrenagens e rodas de fricção; eixos de esferas ou de roletes; redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque; volantes e polias, incluídas as polias para cadernais; embreagens e dispositivos de acoplamento, incluídas as juntas de articulação"
+0105100,01,"Juntas metaloplásticas; jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes; juntas de vedação mecânicas (selos mecânicos)"
+0105200,01,"Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos"
+0105300,01,"Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01"
+0105301,01,"Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão e de capacidade inferior ou igual a 20 Ah e tensão inferior ou igual a 12 V"
+0105400,01,"Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque); geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores"
+0105500,01,"Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de para-brisas, degeladores e desembaçadores (desembaciadores) elétricos e suas partes"
+0105600,01,Telefones móveis do tipo dos utilizados em veículos automóveis
+0105700,01,"Alto-falantes, amplificadores elétricos de audiofrequência e partes"
+0105800,01,Aparelhos elétricos de amplificação de som para veículos automotores
+0105900,01,Aparelhos de reprodução de som
+0106000,01,Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor)
+0106100,01,"Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis"
+0106200,01,"Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis"
+0106201,01,"Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores"
+0106300,01,Antenas
+0106400,01,Circuitos impressos
+0106500,01,Interruptores e seccionadores e comutadores
+0106600,01,Fusíveis e corta-circuitos de fusíveis
+0106700,01,Disjuntores
+0106800,01,Relés
+0106900,01,"Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00"
+0107000,01,"Faróis e projetores, em unidades seladas"
+0107100,01,"Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos"
+0107200,01,Cabos coaxiais e outros condutores elétricos coaxiais
+0107300,01,Jogos de fios para velas de ignição e outros jogos de fios
+0107400,01,"Carroçarias para os veículos automóveis das posições 8701 a 8705, incluídas as cabinas"
+0107500,01,Partes e acessórios dos veículos automóveis das posições 8701 a 8705
+0107600,01,Parte e acessórios de motocicletas (incluídos os ciclomotores)
+0107700,01,Engates para reboques e semirreboques
+0107800,01,Medidores de nível; Medidores de vazão
+0107900,01,Aparelhos para medida ou controle da pressão
+0108000,01,"Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios"
+0108100,01,Amperímetros
+0108200,01,"Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo)"
+0108300,01,Controladores eletrônicos
+0108400,01,Relógios para painéis de instrumentos e relógios semelhantes
+0108500,01,Assentos e partes de assentos
+0108600,01,Acendedores
+0108700,01,"Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios"
+0108800,01,Juntas de vedação de cortiça natural e de amianto
+0108900,01,"Papel-diagrama para tacógrafo, em disco"
+0109000,01,"Fitas, tiras, adesivos, autocolantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários"
+0109100,01,Cilindros pneumáticos
+0109200,01,Bomba elétrica de lavador de para-brisa
+0109300,01,Bomba de assistência de direção hidráulica
+0109400,01,Motoventiladores
+0109500,01,Filtros de pólen do ar-condicionado
+0109600,01,“Máquina” de vidro elétrico de porta
+0109700,01,Motor de limpador de para-brisa
+0109800,01,Bobinas de reatância e de autoindução
+0109900,01,Baterias de chumbo e de níquel-cádmio
+0110000,01,Aparelhos de sinalização acústica (buzina)
+0110100,01,Instrumentos para regulação de grandezas não elétricas
+0110200,01,Analisadores de gases ou de fumaça (sonda lambda)
+0110300,01,Perfilados de borracha vulcanizada não endurecida
+0110400,01,Artefatos de pasta de fibra de uso automotivo
+0110500,01,Tapetes/carpetes – náilon
+0110600,01,Tapetes de matérias têxteis sintéticas
+0110700,01,Forração interior capacete
+0110800,01,Outros para-brisas
+0110900,01,Moldura com espelho
+0111100,01,Corrente transmissão
+0111200,01,Outras correntes de transmissão
+0111300,01,Condensador tubular metálico
+0111400,01,Trocadores de calor
+0111500,01,Partes de aparelhos mecânicos de pulverizar ou dispersar
+0111600,01,Macacos manuais para veículos
+0111700,01,"Caçambas, pás, ganchos e tenazes para máquinas rodoviárias"
+0111800,01,Geradores de corrente alternada de potência não superior a 75 kva
+0111900,01,Aparelhos elétricos para alarme de uso automotivo
+0112000,01,Bússolas
+0112100,01,Indicadores de temperatura
+0112200,01,Partes de indicadores de temperatura
+0112300,01,Partes de aparelhos de medida ou controle
+0112400,01,Termostatos
+0112500,01,Instrumentos e aparelhos para regulação
+0112600,01,Pressostatos
+0112700,01,"Peças para reboques e semirreboques, exceto os itens classificados no CEST 01.077.00"
+0112800,01,"Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis"
+0199900,01,"Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens deste anexo"
+0200100,02,"Aperitivos, amargos, bitter e similares"
+0200200,02,Batida e similares
+0200300,02,Bebida ice
+0200400,02,Cachaça e aguardentes
+0200500,02,Catuaba e similares
+0200600,02,"Conhaque, brandy e similares"
+0200700,02,Cooler
+0200800,02,Gim (gin) e genebra
+0200900,02,Jurubeba e similares
+0201000,02,Licores e similares
+0201100,02,Pisco
+0201200,02,Rum
+0201300,02,Saquê
+0201400,02,Steinhaeger
+0201500,02,Tequila
+0201600,02,Uísque
+0201700,02,Vermute e similares
+0201800,02,Vodka
+0201900,02,Derivados de vodka
+0202000,02,Arak
+0202100,02,Aguardente vínica / grappa
+0202200,02,Sidra e similares
+0202300,02,Sangrias e coquetéis
+0202400,02,"Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas"
+0299900,02,Outras bebidas alcoólicas não especificadas nos itens anteriores
+0300300,03,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável"
+0300301,03,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável"
+0300500,03,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável"
+0300501,03,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável"
+0300502,03,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável"
+0300503,03,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável"
+0300504,03,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis"
+0300505,03,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis"
+0300600,03,"Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00"
+0300700,03,"Água aromatizada artificialmente, exceto os refrescos e refrigerantes"
+0300800,03,"Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes"
+0301000,03,Refrigerante em vidro descartável
+0301001,03,Refrigerante em embalagem pet
+0301002,03,Refrigerante em lata
+0301100,03,"Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01"
+0301101,03,Espumantes sem álcool
+0301200,03,"Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01"
+0301201,03,Cápsula de refrigerante
+0301300,03,Bebidas energéticas em lata
+0301301,03,Bebidas energéticas em embalagem PET
+0301302,03,Bebidas energéticas em vidro
+0301500,03,Bebidas hidroeletrolíticas
+0302100,03,Cerveja em garrafa de vidro retornável
+0302101,03,Cerveja em garrafa de vidro descartável
+0302102,03,Cerveja em garrafa de alumínio
+0302103,03,Cerveja em lata
+0302104,03,Cerveja em barril
+0302105,03,Cerveja em embalagem PET
+0302106,03,Cerveja em outras embalagens
+0302200,03,Cerveja sem álcool em garrafa de vidro retornável
+0302201,03,Cerveja sem álcool em garrafa de vidro descartável
+0302202,03,Cerveja sem álcool em garrafa de alumínio
+0302203,03,Cerveja sem álcool em lata
+0302204,03,Cerveja sem álcool em barril
+0302205,03,Cerveja sem álcool em embalagem PET
+0302206,03,Cerveja sem álcool em outras embalagens
+0302300,03,Chope
+0302400,03,Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros
+0302500,03,Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros
+0400100,04,"Charutos, cigarrilhas e cigarros, de tabaco ou dos seus sucedâneos"
+0400200,04,"Tabaco para fumar, mesmo contendo sucedâneos de tabaco em qualquer proporção"
+0500100,05,Cimento
+0600100,06,"Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - Com um teor de água igual ou inferior a 1 % vol (álcool etílico anidro combustível)"
+0600101,06,"Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - Outros (álcool etílico hidratado combustível)"
+0600200,06,"Gasolina automotiva A, exceto Premium"
+0600201,06,"Gasolina automotiva C, exceto Premium"
+0600202,06,Gasolina automotiva A Premium
+0600203,06,Gasolina automotiva C Premium
+0600300,06,Gasolina de aviação
+0600400,06,"Querosenes, exceto de aviação"
+0600500,06,Querosene de aviação
+0600600,06,"Óleo diesel A, exceto S10 e Marítimo"
+0600601,06,"Óleo diesel B, exceto S10 (mistura obrigatória)"
+0600602,06,"Óleo diesel B, exceto S10 (misturas autorizativas)"
+0600603,06,"Óleo diesel B, exceto S10 (misturas experimentais)"
+0600604,06,Óleo diesel A S10
+0600605,06,Óleo diesel B S10 (mistura obrigatória)
+0600606,06,Óleo diesel B S10 (misturas autorizativas)
+0600607,06,Óleo diesel B S10 (misturas experimentais)
+0600608,06,Óleo Diesel Marítimo
+0600609,06,"Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11"
+0600610,06,Óleo combustível derivado de xisto
+0600611,06,Óleo combustível pesado
+0600700,06,Óleos lubrificantes
+0600800,06,"Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes"
+0600801,06,Graxa lubrificante
+0600900,06,Resíduos de óleos
+0601000,06,"Gás de petróleo e outros hidrocarbonetos gasosos, exceto GLP, GLGN, Gás Natural e Gás de xisto"
+0601100,06,Gás liquefeito de petróleo em botijão de 13 Kg (GLP)
+0601101,06,"Gás liquefeito de petróleo (GLP), exceto em botijão de 13 Kg"
+0601102,06,Gás liquefeito de petróleo em botijão de 13 Kg (GLGNn)
+0601103,06,"Gás liquefeito de petróleo (GLGNn), exceto em botijão de 13 Kg"
+0601104,06,Gás liquefeito de petróleo em botijão de 13 Kg (GLGNi)
+0601105,06,"Gás liquefeito de petróleo (GLGNi), exceto em botijão de 13 Kg"
+0601106,06,Gás liquefeito de petróleo em botijão de 13 kg (Misturas)
+0601107,06,"Gás liquefeito de petróleo (Misturas), exceto em botijão de 13 Kg"
+0601200,06,Gás Natural Liquefeito
+0601300,06,Gás Natural Gasoso
+0601400,06,Gás de xisto
+0601500,06,Coque de petróleo e outros resíduos de óleo de petróleo ou de minerais betuminosos
+0601600,06,"Biodiesel e suas misturas, que não contenham ou que contenham menos de 70%, em peso, de óleos de petróleo ou de óleos minerais betuminosos"
+0601700,06,"Preparações lubrificantes, exceto as contendo, como constituintes de base, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos"
+0601800,06,"Óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, que contenham biodiesel, exceto os resíduos de óleos"
+0601900,06,"Naftas, exceto a Nafta petroquímica"
+0700100,07,Energia elétrica
+0800100,08,Ferramentas de borracha vulcanizada não endurecida
+0800200,08,"Ferramentas, armações e cabos de ferramentas, de madeira"
+0800300,08,"Mós e artefatos semelhantes, sem armação, para moer, desfibrar, triturar, amolar, polir, retificar ou cortar; pedras para amolar ou para polir, manualmente, e suas partes, de pedras naturais, de abrasivos naturais ou artificiais aglomerados ou de cerâmica, mesmo com partes de outras matérias"
+0800400,08,"Pás, alviões, picaretas, enxadas, sachos, forcados e forquilhas, ancinhos e raspadeiras; machados, podões e ferramentas semelhantes com gume; tesouras de podar de todos os tipos; foices e foicinhas, facas para feno ou para palha, tesouras para sebes, cunhas e outras ferramentas manuais para agricultura, horticultura ou silvicultura"
+0800500,08,Folhas de serras de fita
+0800600,08,Lâminas de serras máquinas
+0800700,08,"Serras manuais e outras folhas de serras (incluídas as fresas-serras e as folhas não dentadas para serrar), exceto as classificadas nos CEST 08.005.00 e 08.006.00"
+0800800,08,"Limas, grosas, alicates (mesmo cortantes), tenazes, pinças, cisalhas para metais, corta-tubos, corta-pinos, saca-bocados e ferramentas semelhantes, manuais, exceto as pinças para sobrancelhas classificadas na posição 8203.20.90"
+0800900,08,"Chaves de porcas, manuais (incluídas as chaves dinamométricas); chaves de caixa intercambiáveis, mesmo com cabos"
+0801000,08,"Ferramentas manuais (incluídos os diamantes de vidraceiro) não especificadas nem compreendidas em outras posições, lamparinas ou lâmpadas de soldar (maçaricos) e semelhantes; tornos de apertar, sargentos e semelhantes, exceto os acessórios ou partes de máquinas-ferramentas; bigornas; forjas-portáteis; mós com armação, manuais ou de pedal"
+0801100,08,"Ferramentas de pelo menos duas das posições 8202 a 8205, acondicionadas em sortidos para venda a retalho"
+0801200,08,Ferramentas de roscar interior ou exteriormente; de mandrilar ou de brochar; e de fresar
+0801300,08,"Outras ferramentas intercambiáveis para ferramentas manuais, mesmo mecânicas, ou para máquinas-ferramentas (por exemplo, de embutir, estampar, puncionar, furar, tornear, aparafusar), incluídas as fieiras de estiragem ou de extrusão, para metais, e as ferramentas de perfuração ou de sondagem, exceto forma ou gabarito de produtos em epoxy e as classificadas no CEST 08.012.00"
+0801400,08,"Facas e lâminas cortantes, para máquinas ou para aparelhos mecânicos"
+0801500,08,Plaquetas ou pastilhas intercambiáveis
+0801600,08,"Outras plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais (“cermets”), exceto as classificadas no CEST 08.015.00"
+0801700,08,"Facas de lâmina cortante ou serrilhada, incluídas as podadeiras de lâmina móvel, e suas lâminas, exceto as de uso doméstico"
+0801800,08,Tesouras e suas lâminas
+0801900,08,"Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto o descrito no CEST 08.019.01"
+0801901,08,"Moto-serras portáteis de corrente, com motor incorporado, não elétrico, de uso agrícola"
+0802000,08,"Instrumentos e aparelhos de geodesia, topografia, agrimensura, nivelamento, fotogrametria, hidrografia, oceanografia, hidrologia, meteorologia ou de geofísica, exceto bussolas; telêmetros"
+0802100,08,"Instrumentos de desenho, de traçado ou de cálculo; metros, micrômetros, paquímetros, calibres e semelhantes; partes e acessórios"
+0802200,08,"Termômetros, suas partes e acessórios"
+0802300,08,"Pirômetros, suas partes e acessórios"
+0900100,09,Lâmpadas elétricas
+0900200,09,Lâmpadas eletrônicas
+0900300,09,Reatores para lâmpadas ou tubos de descargas
+0900400,09,“Starter”
+0900500,09,Lâmpadas de LED (diodos emissores de luz)
+1000100,10,Cal
+1000200,10,Argamassas
+1000300,10,Outras argamassas
+1000400,10,"Silicones em formas primárias, para uso na construção"
+1000500,10,"Revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção"
+1000600,10,"Tubos, e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção"
+1000700,10,Revestimento de pavimento de PVC e outros plásticos
+1000800,10,"Chapas, folhas, tiras, fitas, películas e outras formas planas, autoadesivas, de plásticos, mesmo em rolos, para uso na construção"
+1000900,10,"Veda rosca, lona plástica para uso na construção, fitas isolantes e afins"
+1001000,10,"Telha de plástico, mesmo reforçada com fibra de vidro"
+1001100,10,"Cumeeira de plástico, mesmo reforçada com fibra de vidro"
+1001200,10,"Chapas, laminados plásticos em bobina, para uso na construção, exceto os descritos no CEST 10.010.00 e 10.011.00"
+1001300,10,"Banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos"
+1001400,10,"Artefatos de higiene/toucador de plástico, para uso na construção"
+1001500,10,"Caixa d’água, inclusive sua tampa, de plástico, mesmo reforçadas com fibra de vidro"
+1001600,10,"Outras telhas, cumeeira e caixa d’água, inclusive sua tampa, de plástico, mesmo reforçadas com fibra de vidro"
+1001700,10,"Artefatos para apetrechamento de construções, de plásticos, não especificados nem compreendidos em outras posições, incluindo persianas, sancas, molduras, apliques e rosetas, caixilhos de polietileno e outros plásticos, exceto os descritos nos CEST 10.015.00 e 10.016.00"
+1001800,10,"Portas, janelas e seus caixilhos, alizares e soleiras"
+1001900,10,"Postigos, estores (incluídas as venezianas) e artefatos semelhantes e suas partes"
+1002000,10,"Outras obras de plástico, para uso na construção"
+1002100,10,Papel de parede e revestimentos de parede semelhantes; papel para vitrais
+1002200,10,Telhas de concreto
+1002400,10,"Caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto"
+1002500,10,"Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis (“kieselghur”, tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes"
+1002600,10,"Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para uso na construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes"
+1002700,10,"Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica"
+1002800,10,"Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para uso na construção"
+1002900,10,"Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica"
+1003000,10,"Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento"
+1003001,10,"Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00"
+1003100,10,"Pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica"
+1003200,10,Artefatos de higiene/toucador de cerâmica
+1003300,10,"Vidro vazado ou laminado, em chapas, folhas ou perfis, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho"
+1003400,10,"Vidro estirado ou soprado, em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho"
+1003500,10,"Vidro flotado e vidro desbastado ou polido em uma ou em ambas as faces, em chapas ou em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho"
+1003600,10,Vidros temperados
+1003700,10,Vidros laminados
+1003800,10,Vidros isolantes de paredes múltiplas
+1003900,10,"Blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para uso na construção; cubos, pastilhas e outros artigos semelhantes"
+1004000,10,"Barras próprias para construções, exceto vergalhões"
+1004100,10,"Outras barras próprias para construções, exceto vergalhões"
+1004101,10,Outros vergalhões
+1004200,10,Vergalhões
+1004300,10,Outros vergalhões
+1004400,10,"Fios de ferro ou aço não ligados, não revestidos, mesmo polidos; cordas, cabos, tranças (entrançados), lingas e artefatos semelhantes, de ferro ou aço, não isolados para usos elétricos"
+1004500,10,"Outros fios de ferro ou aço, não ligados, galvanizados com teor de carbono superior ou igual a 0,6%, em peso"
+1004501,10,"Outros fios de ferro ou aço, não ligados, galvanizados"
+1004600,10,"Acessórios para tubos (inclusive uniões, cotovelos, luvas ou mangas), de ferro fundido, ferro ou aço"
+1004700,10,"Portas e janelas, e seus caixilhos, alizares e soleiras de ferro fundido, ferro ou aço"
+1004800,10,"Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço"
+1004900,10,Treliças de aço
+1005000,10,Telhas metálicas
+1005100,10,"Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro fundido, ferro ou aço; próprias para a construção"
+1005200,10,"Arame farpado, de ferro ou aço, arames ou tiras, retorcidos, mesmo farpados, de ferro ou aço, dos tipos utilizados em cercas"
+1005300,10,"Telas metálicas, grades e redes, de fios de ferro ou aço"
+1005400,10,"Correntes de rolos, de ferro fundido, ferro ou aço"
+1005500,10,"Outras correntes de elos articulados, de ferro fundido, ferro ou aço"
+1005600,10,"Correntes de elos soldados, de ferro fundido, de ferro ou aço"
+1005700,10,"Tachas, pregos, percevejos, escápulas, grampos ondulados ou biselados e artefatos semelhantes, de ferro fundido, ferro ou aço, mesmo com a cabeça de outra matéria, exceto cobre"
+1005800,10,"Parafusos, pinos ou pernos, roscados, porcas, tira-fundos, ganchos roscados, rebites, chavetas, contrapinos ou troços, arruelas (anilhas) (incluindo as de pressão) e artigos semelhantes, de ferro fundido, ferro ou aço"
+1005900,10,"Palha de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00"
+1005901,10,"Esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00"
+1006000,10,"Artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço, incluídas as pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço, para uso na construção"
+1006100,10,"Outras obras moldadas, de ferro fundido, ferro ou aço, para uso na construção"
+1006200,10,Abraçadeiras
+1006300,10,Barras de cobre
+1006400,10,"Tubos de cobre e suas ligas, para instalações de água quente e gás, para uso na construção"
+1006500,10,"Acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas) de cobre e suas ligas, para uso na construção"
+1006600,10,"Tachas, pregos, percevejos, escápulas e artefatos semelhantes, de cobre, ou de ferro ou aço com cabeça de cobre, parafusos, pinos ou pernos, roscados, porcas, ganchos roscados, rebites, chavetas, cavilhas, contrapinos, arruelas (incluídas as de pressão), e artefatos semelhantes, de cobre"
+1006700,10,"Artefatos de higiene/toucador de cobre, para uso na construção"
+1006800,10,Manta de subcobertura aluminizada
+1006900,10,"Tubos de alumínio e suas ligas, para refrigeração e ar condicionado, para uso na construção"
+1007000,10,"Acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas), de alumínio, para uso na construção"
+1007100,10,"Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções"
+1007200,10,"Artefatos de higiene/toucador de alumínio, para uso na construção"
+1007300,10,"Outras obras de alumínio, próprias para construções, incluídas as persianas"
+1007400,10,"Outras guarnições, ferragens e artigos semelhantes de metais comuns, para construções, inclusive puxadores"
+1007500,10,"Fechaduras e ferrolhos (de chave, de segredo ou elétricos), de metais comuns, incluídas as suas partes fechos e armações com fecho, com fechadura, de metais comuns chaves para estes artigos, de metais comuns; exceto os de uso automotivo"
+1007600,10,"Dobradiças de metais comuns, de qualquer tipo"
+1007700,10,"Tubos flexíveis de metais comuns, mesmo com acessórios, para uso na construção"
+1007800,10,"Fios, varetas, tubos, chapas, eletrodos e artefatos semelhantes, de metais comuns ou de carbonetos metálicos, revestidos exterior ou interiormente de decapantes ou de fundentes, para soldagem (soldadura) ou depósito de metal ou de carbonetos metálicos fios e varetas de pós de metais comuns aglomerados, para metalização por projeção"
+1007900,10,"Torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes"
+1008000,10,"Espelhos de vidro, mesmo emoldurados, exceto os de uso automotivo"
+1100100,11,"Água sanitária, branqueador e outros alvejantes"
+1100200,11,"Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas"
+1100300,11,"Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas"
+1100400,11,"Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes"
+1100500,11,"Detergentes líquidos, exceto para lavar roupa"
+1100600,11,"Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes"
+1100700,11,"Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto os produtos descritos nos CEST 11.001.00, 11.004.00, 11.005.00 e 11.006.00; em embalagem de conteúdo inferior ou igual a 50 litros ou 50 kg"
+1100800,11,Amaciante/suavizante
+1100900,11,Esponjas para limpeza
+1101000,11,Álcool etílico para limpeza
+1101100,11,"Esponjas e palhas de aço; esponjas para limpeza, polimento ou uso semelhantes; todas de uso doméstico"
+1101200,11,Sacos de lixo de conteúdo igual ou inferior a 100 litros
+1200100,12,"Transformadores, bobinas de reatância e de auto indução, inclusive os transformadores de potência superior a 16 KVA, classificados nas posições 8504.33.00 e 8504.34.00; exceto os demais transformadores da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados no código 8504.10.00, os carregadores de acumuladores do código 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), no código 8504.40.40 e os de uso automotivo"
+1200200,12,"Aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes; exceto outros fornos, fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, classificados na posição 8516.60.00"
+1200300,12,"Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta-circuitos, para-raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V, exceto os de uso automotivo"
+1200400,12,"Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas; exceto “starter” classificado na subposição 8536.50 e os de uso automotivo"
+1200500,12,Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8535 e 8536
+1200600,12,"Cabos, tranças e semelhantes, de cobre, não isolados para usos elétricos, exceto os de uso automotivo"
+1200700,12,"Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão, inclusive fios e cabos elétricos, para tensão não superior a 1000V, para uso na construção; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas, constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio, não isolados para uso elétricos; exceto os de uso automotivo"
+1200800,12,"Isoladores de qualquer matéria, para usos elétricos"
+1200900,12,"Peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente"
+1300100,13,"Medicamentos de referência - positiva, exceto para uso veterinário"
+1300101,13,"Medicamentos de referência - negativa, exceto para uso veterinário"
+1300102,13,"Medicamentos de referência - neutra, exceto para uso veterinário"
+1300200,13,"Medicamentos genérico - positiva, exceto para uso veterinário"
+1300201,13,"Medicamentos genérico - negativa, exceto para uso veterinário"
+1300202,13,"Medicamentos genérico - neutra, exceto para uso veterinário"
+1300300,13,"Medicamentos similar - positiva, exceto para uso veterinário"
+1300301,13,"Medicamentos similar - negativa, exceto para uso veterinário"
+1300302,13,"Medicamentos similar - neutra, exceto para uso veterinário"
+1300400,13,"Outros tipos de medicamentos - positiva, exceto para uso veterinário"
+1300401,13,"Outros tipos de medicamentos - negativa, exceto para uso veterinário"
+1300402,13,"Outros tipos de medicamentos - neutra, exceto para uso veterinário"
+1300500,13,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva"
+1300501,13,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa"
+1300502,13,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva"
+1300503,13,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa"
+1300504,13,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva"
+1300505,13,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa"
+1300600,13,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - neutra"
+1300700,13,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva
+1300701,13,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa
+1300800,13,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - positiva"
+1300801,13,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - negativa"
+1300900,13,"Vacinas e produtos semelhantes, exceto para uso veterinário - positiva;"
+1300901,13,"Vacinas e produtos semelhantes, exceto para uso veterinário - negativa;"
+1301000,13,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva"
+1301001,13,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa"
+1301100,13,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra"
+1301200,13,Luvas cirúrgicas e luvas de procedimento - neutra
+1301300,13,Preservativo – neutra
+1301400,13,"Seringas, mesmo com agulhas - neutra"
+1301500,13,Agulhas para seringas - neutra
+1301600,13,Contraceptivos (dispositivos intrauterinos - DIU) - neutra
+1400100,14,Objetos de vidro para serviço de mesa ou de cozinha
+1400200,14,"Outros copos, exceto de vitrocerâmica"
+1400300,14,"Objetos para serviço de mesa (exceto copos) ou de cozinha, exceto de vitrocerâmica"
+1400400,14,"Lonas plásticas, exceto as para uso na construção"
+1400500,14,"Artefatos de higiene/toucador de plástico, exceto os para uso na construção"
+1400600,14,"Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis"
+1400601,14,"Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis"
+1400700,14,"Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - estojos"
+1400800,14,"Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - avulsos"
+1400900,14,"Artigos para serviço de mesa ou de cozinha, de cerâmica"
+1401000,14,Velas para filtros
+1401100,14,Filtros descartáveis para coar café ou chá
+1401200,14,"Bandejas, travessas, pratos, xícaras ou chávenas, taças, copos e artigos semelhantes, de papel ou cartão"
+1401300,14,Papel para cigarro
+1600100,16,"Pneus novos, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida)"
+1600200,16,"Pneus novos, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira"
+1600300,16,Pneus novos para motocicletas
+1600400,16,"Outros tipos de pneus novos, exceto os itens classificados no CEST 16.005.00"
+1600500,16,Pneus novos de borracha dos tipos utilizados em bicicletas
+1600600,16,Pneus recauchutados
+1600700,16,"Protetores de borracha, exceto os itens classificados no CEST 16.007.01"
+1600701,16,Protetores de borracha para bicicletas
+1600800,16,"Câmaras de ar de borracha, exceto os itens classificados no CEST 16.009.00"
+1600900,16,Câmaras de ar de borracha dos tipos utilizados em bicicletas
+1700100,17,"Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.005.00"
+1700101,17,"Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.005.00"
+1700102,17,"Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.008.00"
+1700103,17,"Coberturas de chocolate branco e outros produtos de confeitaria com manteiga de cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados no CEST 17.008.00"
+1700200,17,"Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg"
+1700201,17,"Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg"
+1700202,17,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg"
+1700203,17,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg"
+1700300,17,"Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
+1700301,17,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg"
+1700400,17,"Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00"
+1700401,17,"Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00"
+1700500,17,Ovos de páscoa de chocolate branco
+1700501,17,Ovos de páscoa de chocolate
+1700600,17,"Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.006.02"
+1700601,17,"Cacau em pó, com adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1kg"
+1700602,17,"Achocolatados em pó, em cápsulas"
+1700700,17,"Caixas de bombons contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg"
+1700800,17,"Bombons, inclusive à base de chocolate branco sem cacau"
+1700900,17,"Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau"
+1701000,17,Sucos de frutas ou de produtos hortícolas; mistura de sucos
+1701100,17,Água de coco
+1701200,17,"Leite em pó, blocos ou grânulos, exceto creme de leite"
+1701300,17,Farinha láctea
+1701400,17,Leite modificado para alimentação de crianças
+1701500,17,"Preparações para alimentação infantil à base de farinhas, grumos, sêmolas ou amidos e outros"
+1701600,17,"Leite “longa vida” (UHT - “Ultra High Temperature”), em recipiente de conteúdo inferior ou igual a 2 litros"
+1701601,17,"Leite “longa vida” (UHT - “Ultra High Temperature”), em recipiente de conteúdo superior a 2 litros e inferior ou igual a 5 litros"
+1701700,17,Leite em recipiente de conteúdo inferior ou igual a 1 litro
+1701701,17,Leite em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros
+1701800,17,Leite do tipo pasteurizado em recipiente de conteúdo inferior ou igual a 1 litro
+1701801,17,Leite do tipo pasteurizado em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros
+1701900,17,"Creme de leite, em recipiente de conteúdo inferior ou igual a 1 kg"
+1701901,17,"Creme de leite, em recipiente de conteúdo superior a 1 kg"
+1701902,17,"Outros cremes de leite, em recipiente de conteúdo inferior ou igual a 1kg"
+1701903,17,"Outros cremes de leite, em recipiente de conteúdo superior a 1kg"
+1702000,17,"Leite condensado, em recipiente de conteúdo inferior ou igual a 1 kg"
+1702001,17,"Leite condensado, em recipiente de conteúdo superior a 1 kg"
+1702100,17,"Iogurte e leite fermentado em recipiente de conteúdo inferior ou igual a 2 litros, exceto o item classificado no CEST 17.022.00"
+1702101,17,"Iogurte e leite fermentado em recipiente de conteúdo superior a 2 litros, exceto o item classificado no CEST 17.022.00"
+1702200,17,Coalhada
+1702300,17,"Requeijão e similares, em recipiente de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702301,17,"Requeijão e similares, em recipiente de conteúdo superior a 1 kg"
+1702400,17,"Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03, 17.024.04 e 17.024.05"
+1702401,17,Queijo muçarela
+1702402,17,Queijo minas frescal
+1702403,17,Queijo ricota
+1702404,17,Queijo petitsuisse
+1702405,17,Queijo cremoso (“cream cheese”)
+1702500,17,"Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702501,17,"Manteiga, em embalagem de conteúdo superior a 1 kg"
+1702502,17,Manteiga de garrafa
+1702600,17,"Margarina e creme vegetal em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702700,17,"Margarina e creme vegetal, em recipiente de conteúdo superior a 500 g e inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702701,17,"Margarina e creme vegetal, em recipiente de conteúdo superior a 1 kg"
+1702702,17,"Outras margarinas e cremes vegetais em recipiente de conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702800,17,"Gorduras e óleos vegetais e respectivas frações, parcial ou totalmente hidrogenados, interesterificados, reesterificados ou elaidinizados, mesmo refinados, mas não preparados de outro modo, em recipiente de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702801,17,"Gorduras e óleos vegetais e respectivas frações, parcial ou totalmente hidrogenados, interesterificados, reesterificados ou elaidinizados, mesmo refinados, mas não preparados de outro modo, em recipiente de conteúdo superior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1702900,17,Doces de leite
+1703000,17,"Produtos à base de cereais, obtidos por expansão ou torrefação"
+1703100,17,"Salgadinhos diversos, exceto os classificados no CEST 17.031.01 e 17.031.02"
+1703101,17,"Salgadinhos diversos, derivados de farinha de trigo"
+1703102,17,Biscoitos de polvilho
+1703200,17,"Batata frita, inhame e mandioca fritos"
+1703300,17,"Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo inferior ou igual a 1 kg"
+1703301,17,"Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo superior a 1 kg"
+1703400,17,"Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1703500,17,"Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 3 g"
+1703600,17,"Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1703700,17,Farinha de mostarda em embalagens de conteúdo inferior ou igual a 1 kg
+1703800,17,"Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1703900,17,"Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1704000,17,"Tomates preparados ou conservados, exceto em vinagre ou em ácido acético, em embalagens de conteúdo inferior ou igual a 1 kg"
+1704100,17,Molhos de tomate em embalagens imediatas de conteúdo inferior ou igual a 1 kg
+1704200,17,Barra de cereais
+1704300,17,Barra de cereais contendo cacau
+1704400,17,"Farinha de trigo especial, em embalagem inferior ou igual a 1 kg"
+1704401,17,"Farinha de trigo especial, em embalagem superior a 1 kg e inferior a 5 kg"
+1704402,17,"Farinha de trigo especial, em embalagem igual a 5 kg"
+1704403,17,"Farinha de trigo especial, em embalagem superior a 5 kg e inferior ou igual a 25 kg"
+1704404,17,"Farinha de trigo especial, em embalagem superior a 25 kg e inferior ou igual a 50 kg"
+1704405,17,"Farinha de trigo comum, em embalagem igual a 5 kg"
+1704406,17,"Farinha de trigo comum, em embalagem superior a 5 kg e inferior ou igual a 25 kg"
+1704407,17,"Farinha de trigo comum, em embalagem superior a 25 kg e inferior ou igual a 50 kg"
+1704408,17,"Farinha de trigo doméstica especial, em embalagem superior a 5 kg e inferior e igual a 10 kg"
+1704409,17,"Farinha de trigo doméstica com fermento, em embalagem superior a 5 kg e inferior e igual a 10 kg"
+1704410,17,"Farinha de trigo especial, em embalagem superior a 50 Kg"
+1704411,17,"Farinha de trigo comum, em embalagem inferior ou igual a 1 kg"
+1704412,17,"Farinha de trigo comum, em embalagem superior a 1 kg e inferior a 5 Kg"
+1704413,17,"Farinha de trigo comum, em embalagem superior a 50 kg"
+1704414,17,"Farinha de trigo doméstica especial, em embalagem inferior ou igual a 1 kg"
+1704415,17,"Farinha de trigo doméstica especial, em embalagem superior a 1 kg e inferior a 5 Kg"
+1704416,17,"Farinha de trigo doméstica especial, em embalagem igual a 5 Kg"
+1704417,17,"Farinha de trigo doméstica especial, em embalagem superior a 10 Kg"
+1704418,17,"Farinha de trigo doméstica com fermento, em embalagem inferior ou igual a 1 kg"
+1704419,17,"Farinha de trigo doméstica com fermento, em embalagem superior a 1 kg e inferior a 5 Kg"
+1704420,17,"Farinha de trigo doméstica com fermento, em embalagem igual a 5 Kg"
+1704421,17,"Farinha de trigo doméstica com fermento, em embalagem superior a 10 Kg"
+1704422,17,"Outras farinhas de trigo, em embalagem inferior ou igual a 1 kg"
+1704423,17,"Outras farinhas de trigo, em embalagem superior a 1 kg e inferior a 5 Kg"
+1704424,17,"Outras farinhas de trigo, em embalagem igual a 5 Kg"
+1704425,17,"Outras farinhas de trigo, em embalagem superior a 5 Kg e inferior ou igual a 25 kg"
+1704426,17,"Outras farinhas de trigo, em embalagem superior a 25 Kg e inferior ou igual a 50 kg"
+1704427,17,"Outras farinhas de trigo, em embalagem superior a 50 Kg"
+1704500,17,Farinha de mistura de trigo com centeio (méteil)
+1704600,17,"Misturas e preparações para bolos, em embalagem inferior 5 kg"
+1704601,17,"Misturas e preparações para bolos, em embalagem igual a 5 kg"
+1704602,17,"Misturas e preparações para bolos, em embalagem superior a 5 kg e inferior ou igual a 25 Kg"
+1704603,17,"Misturas e preparações para bolos, em embalagem superior a 25 kg e inferior ou igual a 50 Kg"
+1704604,17,"Misturas e preparações para bolos, em embalagem superior a 50 Kg"
+1704605,17,"Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg"
+1704606,17,"Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg"
+1704607,17,"Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 Kg"
+1704608,17,"Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 Kg"
+1704609,17,"Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 50 Kg"
+1704610,17,"Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg"
+1704611,17,"Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg"
+1704612,17,"Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 Kg"
+1704613,17,"Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 Kg"
+1704614,17,"Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 50 Kg"
+1704615,17,"Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14 e 17.046.16"
+1704616,17,"Misturas e preparações com, no mínimo, 80% de farinha de trigo na sua composição final, exceto as descritas nos CEST 17.046.10 a 17.046.15"
+1704700,17,"Massas alimentícias tipo instantânea, exceto as descritas no CEST 17047.01"
+1704701,17,"Massas alimentícias tipo instantânea, derivadas de farinha de trigo"
+1704800,17,"Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00, 17.048.01, e 17.048.02"
+1704801,17,Cuscuz
+1704802,17,Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo)
+1704900,17,"Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo"
+1704901,17,"Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo"
+1704902,17,"Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos"
+1704903,17,"Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo"
+1704904,17,"Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo"
+1704905,17,"Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos"
+1704906,17,"Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo"
+1704907,17,"Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo"
+1705000,17,"Pães industrializados, inclusive de especiarias, exceto panetones e bolo de forma"
+1705100,17,"Bolo de forma, inclusive de especiarias"
+1705200,17,Panetones
+1705300,17,"Biscoitos e bolachas derivados de farinha de trigo; (exceto dos tipos “cream cracker”, “água e sal”, “maisena”, “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial)"
+1705301,17,"Biscoitos e bolachas derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.053.02"
+1705302,17,"Biscoitos e bolachas derivados de farinha de trigo dos tipos ""cream cracker"" e ""água e sal"" de consumo popular"
+1705400,17,"Biscoitos e bolachas não derivados de farinha de trigo; (exceto dos tipos ""cream cracker"", ""água e sal"", ""maisena"" e ""maria"" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial)"
+1705401,17,"Biscoitos e bolachas não derivados de farinha de trigo dos tipos ""maisena"" e ""maria"" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.054.02"
+1705402,17,"Biscoitos e bolachas não derivados de farinha de trigo dos tipos ""cream cracker"" e ""água e sal"" de consumo popular"
+1705600,17,Biscoitos e bolachas derivados de farinha de trigo dos tipos “cream cracker” e “água e sal”
+1705601,17,Biscoitos e bolachas não derivados de farinha de trigo dos tipos “cream cracker” e “água e sal”
+1705602,17,"Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01"
+1705700,17,“Waffles” e “wafers” - sem cobertura
+1705800,17,“Waffles” e “wafers” - com cobertura
+1705900,17,"Torradas, pão torrado e produtos semelhantes torrados"
+1706000,17,Outros pães de forma
+1706200,17,"Outros pães, exceto o classificado no CEST 17.062.03"
+1706201,17,"Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03"
+1706202,17,Casquinhas para sorvete
+1706203,17,Pão francês até 200g
+1706300,17,Pão denominado knackebrot
+1706400,17,Demais pães industrializados
+1706500,17,"Óleo de soja refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1706600,17,"Óleo de amendoim refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1706700,17,"Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 20 mililitros"
+1706701,17,"Azeites de oliva, em recipientes com capacidade igual ou superior a 2 litros e inferior ou igual a 5 litros"
+1706702,17,"Azeites de oliva, em recipientes com capacidade superior a 5 litros"
+1706800,17,"Outros óleos e respectivas frações, obtidos exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente modificados, e misturas desses óleos ou frações com óleos ou frações da posição 15.09, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1706900,17,"Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1706901,17,"Óleo de algodão refinado em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707000,17,"Óleo de canola, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707100,17,"Óleo de linhaça refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707200,17,"Óleo de milho refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707300,17,"Outros óleos refinados, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707400,17,"Misturas de óleos refinados, para consumo humano, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros"
+1707500,17,Outros óleos vegetais comestíveis não especificados anteriormente
+1707600,17,"Enchidos (embutidos) e produtos semelhantes, de carne, miudezas ou sangue; exceto salsicha, linguiça e mortadela"
+1707700,17,"Salsicha e linguiça, exceto as descritas nos CEST 17.077.01"
+1707701,17,Salsicha em lata
+1707800,17,Mortadela
+1707900,17,"Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06, 17.079.07 e 17.079.08"
+1707901,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08"
+1707902,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08"
+1707903,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08"
+1707904,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: pernas e respectivos pedaços"
+1707905,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas, exceto os descritos no CEST 17.079.07"
+1707906,17,"Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina"
+1707907,17,Apresuntado
+1707908,17,"Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas"
+1708000,17,Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe; exceto os descritos nos CEST 17.080.01 e 17.081.00
+1708001,17,Outras preparações e conservas de atuns
+1708100,17,Sardinha em conserva
+1708200,17,"Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas"
+1708300,17,"Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01"
+1708301,17,Charque e jerkedbeef
+1708400,17,"Carne de gado bovino, ovino e bufalino e demais produtos comestíveis resultantes da matança desse gado frescos, refrigerados ou congelados"
+1708500,17,"Carnes de animais das espécies caprina, frescas, refrigeradas ou congeladas"
+1708600,17,"Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados ou salmourados resultantes do abate de caprinos"
+1708700,17,"Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02"
+1708701,17,"Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de suínos"
+1708702,17,Carnes de aves inteiras e com peso unitário superior a 3 kg
+1708800,17,"Produtos hortícolas, cozidos em água ou vapor, congelados, em embalagens de conteúdo inferior ou igual a 1 kg"
+1708801,17,"Produtos hortícolas, cozidos em água ou vapor, congelados, em embalagens de conteúdo superior a 1 kg"
+1708900,17,"Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg"
+1708901,17,"Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg"
+1709000,17,"Produtos hortícolas, frutas e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo inferior ou igual a 1 kg"
+1709001,17,"Produtos hortícolas, frutas e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo superior a 1 kg"
+1709100,17,"Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo inferior ou igual a 1 kg"
+1709101,17,"Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo superior a 1 kg"
+1709200,17,"Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo inferior ou igual a 1 kg"
+1709201,17,"Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo superior a 1 kg"
+1709300,17,"Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo inferior ou igual a 1 kg"
+1709301,17,"Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo superior a 1 kg"
+1709400,17,"Doces, geleias, “marmelades”, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g"
+1709401,17,"Doces, geleias, “marmelades”, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg"
+1709500,17,"Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens de conteúdo inferior ou igual a 1 kg"
+1709501,17,"Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens superior a 1 kg"
+1709600,17,"Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05"
+1709601,17,"Café torrado e moído, em embalagens de conteúdo superior a 2 kg"
+1709602,17,"Café torrado em grão, em embalagens de conteúdo inferior ou igual a 2 kg"
+1709603,17,"Café torrado em grão, em embalagens de conteúdo superior a 2 kg"
+1709604,17,"Café torrado e moído, em cápsulas, exceto os descritos no CEST 17.096.05"
+1709605,17,"Café descafeinado torrado e moído, em cápsulas"
+1709700,17,"Chá, mesmo aromatizado"
+1709800,17,Mate
+1709900,17,"Açúcar refinado, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1709901,17,"Açúcar refinado, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1709902,17,"Açúcar refinado, em embalagens de conteúdo superior a 5 kg"
+1710000,17,"Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710001,17,Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg
+1710002,17,Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 5 kg
+1710100,17,"Açúcar cristal, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710101,17,"Açúcar cristal, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1710102,17,"Açúcar cristal, em embalagens de conteúdo superior a 5 kg"
+1710200,17,"Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710201,17,"Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1710202,17,"Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg"
+1710300,17,"Outros tipos de açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710301,17,"Outros tipos de açúcar, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1710302,17,"Outros tipos de açúcar, em embalagens de conteúdo superior a 5 kg"
+1710400,17,"Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710401,17,"Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1710402,17,"Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg"
+1710500,17,"Outros açúcares em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g"
+1710501,17,"Outros açúcares, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg"
+1710502,17,"Outros açúcares, em embalagens de conteúdo superior a 5 kg"
+1710600,17,Milho para pipoca (micro-ondas)
+1710700,17,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g, exceto os classificados no CEST 17.107.01"
+1710701,17,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em cápsulas"
+1710800,17,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em embalagens de conteúdo inferior ou igual a 500 g, exceto as bebidas prontas à base de mate ou chá e os itens classificados no CEST 17.108.01"
+1710801,17,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em cápsulas"
+1710900,17,"Preparações em pó para cappuccino e similares, em embalagens de conteúdo inferior ou igual a 500 g"
+1711000,17,"Refrescos e outras bebidas prontas para beber, à base de chá e mate"
+1711100,17,"Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00"
+1711200,17,"Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos"
+1711300,17,Bebidas prontas à base de mate ou chá
+1711400,17,Bebidas prontas à base de café
+1711500,17,"Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas"
+1711600,17,"Sementes de anis (erva-doce), badiana (anis-estrelado), funcho, coentro, cominho ou alcaravia; bagas de zimbro; fruta seca, misturas de fruta seca ou de fruta de casa rija; quando acondicionadas em saquinhos, especialmente, para a preparação de infusões ou de tisanas (“chás”)"
+1711700,17,"Outras preparações em blocos ou em barras, com peso superior a 2kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2kg"
+1900100,19,Tinta guache
+1900200,19,"Espiral - perfil para encadernação, de plástico e outros materiais classificados nas posições 3901 a 3914"
+1900300,19,"Outros espirais - perfil para encadernação, de plástico e outros materiais classificados nas posições 3901 a 3914"
+1900400,19,"Artigos de escritório e artigos escolares de plástico e outros materiais classificados nas posições 3901 a 3914, exceto estojos"
+1900500,19,"Maletas e pastas para documentos e de estudante, e artefatos semelhantes"
+1900501,19,"Baús, malas e maletas para viagem"
+1900600,19,Prancheta de plástico
+1900700,19,Bobina para fax
+1900800,19,Papel seda
+1900900,19,"Bobina para máquina de calcular, PDV ou equipamentos similares"
+1901000,19,"Cartolina escolar e papel cartão, brancos e coloridos, cortados em folhas em que um lado seja inferior ou igual a 500 mm e o outro inferior ou igual a 700 mm, quando não dobradas, e peso igual ou superior a 120g/m²; recados autoadesivos (LP note); papéis de presente; todos cortados em tamanho pronto para uso escolar e doméstico"
+1901100,19,"Papel fotográfico, exceto: (i) os papéis fotográficos emulsionados com haleto de prata tipo brilhante, matte ou lustre, em rolo e, com largura igual ou superior a 102 mm e comprimento inferior ou igual a 350 m, (ii) os papéis fotográficos emulsionados com haleto de prata tipo brilhante ou fosco, em folha e com largura igual ou superior a 152 mm e comprimento inferior ou igual a 307 mm, (iii) papel de qualidade fotográfica com tecnologia “Thermo-autochrome”, que submetido a um processo de aquecimento seja capaz de formar imagens por reação química e combinação das camadas cyan, magenta e amarela"
+1901200,19,Papel almaço
+1901300,19,Papel hectográfico
+1901400,19,Papel celofane e tipo celofane
+1901500,19,Papel impermeável
+1901600,19,Papel crepon
+1901700,19,Papel fantasia
+1901800,19,"Papel-carbono, papel autocopiativo (exceto os vendidos em rolos de diâmetro igual ou superior a 60 cm e os vendidos em folhas de formato igual ou superior a 60 cm de altura e igual ou superior a 90 cm de largura) e outros papéis para cópia ou duplicação (incluídos os papéis para estênceis ou para chapas ofsete), estênceis completos e chapas ofsete, de papel, em folhas, mesmo acondicionados em caixas"
+1901900,19,"Envelopes, aerogramas, bilhetes-postais não ilustrados e cartões para correspondência, de papel ou cartão, caixas, sacos e semelhantes, de papel ou cartão, contendo um sortido de artigos para correspondência"
+1902000,19,"Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes"
+1902100,19,Cadernos
+1902200,19,"Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos"
+1902300,19,"Formulários em blocos tipo “manifold”, mesmo com folhas intercaladas de papel-carbono"
+1902400,19,Álbuns para amostras ou para coleções
+1902500,19,"Pastas para documentos, outros artigos escolares, de escritório ou de papelaria, de papel ou cartão e capas para livros, de papel ou cartão"
+1902600,19,"Cartões postais impressos ou ilustrados, cartões impressos com votos ou mensagens pessoais, mesmo ilustrados, com ou sem envelopes, guarnições ou aplicações (conhecidos como cartões de expressão social - de época/sentimento)"
+1902700,19,Canetas esferográficas
+1902800,19,"Canetas e marcadores, com ponta de feltro ou com outras pontas porosas"
+1902900,19,Canetas tinteiro
+1903000,19,Outras canetas; sortidos de canetas
+1903100,19,"Papel cortado “cutsize” (tipo A3, A4, ofício I e II, carta e outros)"
+1903200,19,Papel camurça
+1903300,19,Papel laminado e papel espelho
+2000100,20,Henna (embalagens de conteúdo inferior ou igual a 200 g)
+2000101,20,Henna (embalagens de conteúdo superior a 200 g)
+2000200,20,Vaselina
+2000300,20,Amoníaco em solução aquosa (amônia)
+2000400,20,"Peróxido de hidrogênio, em embalagens de conteúdo inferior ou igual a 500 ml"
+2000500,20,Lubrificação íntima
+2000600,20,"Óleos essenciais (desterpenados ou não), incluídos os chamados “concretos” ou “absolutos”; resinoides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo inferior ou igual a 500 ml"
+2000700,20,Perfumes (extratos)
+2000800,20,Águas-de-colônia
+2000900,20,Produtos de maquilagem para os lábios
+2001000,20,"Sombra, delineador, lápis para sobrancelhas e rímel"
+2001100,20,Outros produtos de maquilagem para os olhos
+2001200,20,"Preparações para manicuros e pedicuros, incluindo removedores de esmalte à base de acetona"
+2001300,20,"Pós, incluídos os compactos"
+2001400,20,"Cremes de beleza, cremes nutritivos e loções tônicas"
+2001500,20,"Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações solares e antissolares"
+2001600,20,Preparações solares e antissolares
+2001700,20,Xampus para o cabelo
+2001800,20,"Preparações para ondulação ou alisamento, permanentes, dos cabelos"
+2001900,20,Laquês para o cabelo
+2002000,20,"Outras preparações capilares, incluindo máscaras e finalizadores"
+2002100,20,Condicionadores
+2002200,20,Tintura para o cabelo
+2002300,20,Dentifrícios
+2002400,20,Fios utilizados para limpar os espaços interdentais (fios dentais)
+2002500,20,Outras preparações para higiene bucal ou dentária
+2002600,20,"Preparações para barbear (antes, durante ou após)"
+2002700,20,"Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 20.027.01"
+2002701,20,Loções e óleos desodorantes hidratantes líquidos
+2002800,20,Antiperspirantes líquidos
+2002900,20,"Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 20.029.01"
+2002901,20,Outras loções e óleos desodorantes hidratantes
+2003000,20,Outros antiperspirantes
+2003100,20,Sais perfumados e outras preparações para banhos
+2003200,20,Outros produtos de perfumaria preparados
+2003201,20,Outros produtos de toucador preparados
+2003300,20,Soluções para lentes de contato ou para olhos artificiais
+2003400,20,"Sabões de toucador em barras, pedaços ou figuras moldados, exceto CEST 20.034.01"
+2003401,20,Lenços umedecidos
+2003500,20,"Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados"
+2003600,20,Sabões de toucador sob outras formas
+2003700,20,"Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão"
+2003800,20,Bolsa para gelo ou para água quente
+2003900,20,"Chupetas e bicos para mamadeiras e para chupetas, de borracha"
+2004000,20,"Chupetas e bicos para mamadeiras e para chupetas, de silicone"
+2004100,20,Malas e maletas de toucador
+2004200,20,Papel higiênico - folha simples
+2004300,20,"Papel higiênico - folha dupla, tripla e quádrupla"
+2004400,20,Lenços (incluídos os de maquilagem) e toalhas de mão
+2004500,20,Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas
+2004600,20,Toalhas e guardanapos de mesa
+2004700,20,Toalhas de cozinha (papel toalha de uso doméstico)
+2004800,20,"Fraldas, exceto os descritos no CEST 20.048.01"
+2004801,20,Fraldas de fibras têxteis
+2004900,20,Tampões higiênicos
+2005000,20,Absorventes higiênicos externos
+2005100,20,Hastes flexíveis (uso não medicinal)
+2005200,20,"Sutiã descartável, assemelhados e papel para depilação"
+2005300,20,Pinças para sobrancelhas
+2005400,20,Espátulas (artigos de cutelaria)
+2005500,20,Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas)
+2005600,20,"Termômetros, inclusive o digital"
+2005700,20,"Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dentes"
+2005800,20,"Escovas de dentes, incluídas as escovas para dentaduras"
+2005900,20,Pincéis para aplicação de produtos cosméticos
+2006000,20,"Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas"
+2006100,20,"Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os classificados na posição 8516 e suas partes"
+2006200,20,Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador
+2006300,20,Mamadeiras
+2006400,20,Aparelhos e lâminas de barbear
+2006500,20,"Algodão hidrófilo, não estéril, destinado à higiene pessoal"
+2100100,21,Fogões de cozinha de uso doméstico e suas partes
+2100200,21,"Combinações de refrigeradores e congeladores (“freezers”), munidos de portas exteriores separadas"
+2100300,21,"Refrigeradores do tipo doméstico, de compressão"
+2100400,21,Outros refrigeradores do tipo doméstico
+2100500,21,"Congeladores (“freezers”) horizontais tipo arca, de capacidade não superior a 800 litros"
+2100600,21,"Congeladores (“freezers”) verticais tipo armário, de capacidade não superior a 900 litros"
+2100700,21,"Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio"
+2100800,21,Mini adega e similares
+2100900,21,Máquinas para produção de gelo
+2101000,21,"Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00"
+2101100,21,Secadoras de roupa de uso doméstico
+2101200,21,Outras secadoras de roupas e centrífugas de uso doméstico
+2101300,21,Bebedouros refrigerados para água
+2101400,21,"Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos CEST 21.011.00 e 21.012.00 e 21.098.00"
+2101500,21,Máquinas de lavar louça do tipo doméstico e suas partes
+2101600,21,"Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede"
+2101700,21,"Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede"
+2101800,21,"Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si"
+2101900,21,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas"
+2102000,21,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado"
+2102100,21,"Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico"
+2102200,21,"Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg, em peso de roupa seca"
+2102300,21,"Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico"
+2102400,21,"Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca"
+2102500,21,Outras máquinas de secar de uso doméstico
+2102600,21,Partes de máquinas de secar de uso doméstico
+2102700,21,Máquinas de costura de uso doméstico
+2102800,21,"Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10 kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela"
+2102900,21,Outras máquinas automáticas para processamento de dados
+2103000,21,"Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída; baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão (“slots”), e valor FOB inferior ou igual a US$ 12.500,00, por unidade"
+2103100,21,"Unidades de entrada, exceto as classificadas no código 8471.60.54"
+2103200,21,"Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória"
+2103300,21,Unidades de memória
+2103400,21,"Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições"
+2103500,21,Partes e acessórios das máquinas da posição 84.71
+2103600,21,"Outros transformadores, exceto os classificados nos códigos 8504.33.00 e 8504.34.00"
+2103700,21,Carregadores de acumuladores
+2103800,21,Equipamentos de alimentação ininterrupta de energia (UPS ou “no break”)
+2103900,21,Outros acumuladores
+2104000,21,Aspiradores
+2104100,21,"Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes"
+2104200,21,Enceradeiras
+2104300,21,Chaleiras elétricas
+2104400,21,Ferros elétricos de passar
+2104500,21,Fornos de micro-ondas
+2104600,21,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, exceto os portáteis e os classificados no CEST 21.046.01"
+2104601,21,"Fogões de cozinha, exceto os portáteis"
+2104700,21,"Outros fornos; fogareiros (incluindo as chapas de cocção), grelhas e assadeiras, portáteis, exceto os classificados no CEST 21.047.01"
+2104701,21,Fogões portáteis de cozinha
+2104800,21,Outros aparelhos eletrotérmicos de uso doméstico - Cafeteiras
+2104900,21,Outros aparelhos eletrotérmicos de uso doméstico - Torradeiras
+2105000,21,Outros aparelhos eletrotérmicos de uso doméstico
+2105100,21,"Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00"
+2105101,21,"Partes dos fogões de cozinha da posição 85.16, descritos nos CEST 21.046.01 e 21.047.01"
+2105200,21,Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio
+2105300,21,"Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados nos CEST 21.053.01"
+2105301,21,"Telefones inteligentes (“smartphones”) e para redes celulares portáteis, excetos por satélite"
+2105400,21,"Outros telefones para outras redes sem fio, excetos os de uso automotivo e os classificados nos CEST 21.053.00 e 21.053.01"
+2105500,21,Outros aparelhos telefônicos não combinados com outros aparelhos
+2105501,21,Outros aparelhos telefônicos
+2105600,21,"Outros aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio"
+2105601,21,Distribuidores de conexões para rede (“hubs”) e moduladores/demoduladores (“modens”)
+2105700,21,"Microfones e seus suportes; alto-falantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofrequência, aparelhos elétricos de amplificação de som; suas partes e acessórios; exceto os de uso automotivo"
+2105800,21,Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia. Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo
+2105900,21,Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo
+2106000,21,"Gravador-reprodutor e editor de imagem e som, em discos, por meio magnético, óptico ou optomagnético, exceto de uso automotivo"
+2106100,21,"Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo"
+2106200,21,"Cartões de memória (""memorycards"")"
+2106300,21,"Cartões inteligentes (""smartcards""), exceto o item classificado no CEST 21.064.00"
+2106400,21,"Cartões inteligentes (""sim cards"")"
+2106500,21,Câmeras fotográficas digitais e câmeras de vídeo
+2106600,21,"Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518"
+2106700,21,"Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos"
+2106701,21,Projetores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina
+2106800,21,"Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos"
+2106900,21,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos)"
+2107000,21,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido)"
+2107100,21,"Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma"
+2107200,21,Outros aparelhos receptores de televisão não dotados de monitores ou display de vídeo
+2107300,21,"Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00"
+2107400,21,Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão
+2107500,21,Câmeras fotográficas para filmes de revelação e copiagem instantâneas
+2107600,21,Aparelhos de diatermia
+2107700,21,Aparelhos de massagem
+2107800,21,Reguladores de voltagem eletrônicos
+2107900,21,"Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30"
+2108000,21,Multiplexadores e concentradores
+2108100,21,"Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais"
+2108200,21,Outros aparelhos para comutação
+2108300,21,"Roteadores digitais, em redes com ou sem fio"
+2108400,21,Aparelhos emissores com receptor incorporado de tecnologia celular
+2108500,21,"Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento"
+2108600,21,"Antenas próprias para telefones celulares portáteis, exceto as telescópicas"
+2108700,21,"Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar, e suas partes"
+2108800,21,"Ventiladores, exceto os de uso agrícola e do CEST 21.088.01"
+2108801,21,Microventiladores com área de carcaça inferior a 90 cm²
+2108900,21,Ventiladores de uso agrícola
+2109000,21,Coifas com dimensão horizontal máxima não superior a 120 cm
+2109100,21,Partes de ventiladores ou coifas aspirantes
+2109200,21,"Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente"
+2109300,21,Aparelhos de ar-condicionado tipo Split System (sistema com elementos separados) com unidade externa e interna
+2109400,21,Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora
+2109500,21,Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora
+2109600,21,"Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora"
+2109700,21,"Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora"
+2109800,21,"Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os itens classificados no CEST 21.098.01"
+2109801,21,Outros aparelhos elétricos para filtrar ou depurar água
+2109900,21,Lavadora de alta pressão e suas partes
+2110000,21,Furadeiras elétricas
+2110100,21,Aparelhos elétricos para aquecimento de ambientes
+2110200,21,Secadores de cabelo
+2110300,21,Outros aparelhos para arranjos do cabelo
+2110400,21,"Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, exceto os classificados na posição 8527.1, 8527.2 e 8527.9 que sejam de uso automotivo"
+2110500,21,Climatizadores de ar
+2110600,21,"Outras partes para máquinas e aparelhos de ar-condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente"
+2110700,21,Câmeras de televisão
+2110800,21,Balanças de uso doméstico
+2110900,21,"Tubos e válvulas, eletrônicos, de cátodo quente, cátodo frio ou fotocátodo (por exemplo, tubos e válvulas, de vácuo, de vapor ou de gás, ampolas retificadoras de vapor de mercúrio, tubos catódicos, tubos e válvulas para câmeras de televisão)"
+2111000,21,"Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00"
+2111100,21,"Interfones, seus acessórios, tomadas e “plugs”"
+2111200,21,Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8525 a 8528; exceto as de uso automotivo
+2111300,21,"Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, quadros indicadores, aparelhos de alarme para proteção contra roubo ou incêndio); exceto os de uso automotivo e os classificados nas posições 8531.10 e 8531.80.00"
+2111400,21,"Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo"
+2111500,21,"Outros aparelhos de sinalização acústica ou visual, exceto os de uso automotivo"
+2111600,21,"Circuitos impressos, exceto os de uso automotivo"
+2111700,21,"Diodos emissores de luz (LED), exceto diodos “laser”"
+2111800,21,Eletrificadores de cercas eletrônicos
+2111900,21,"Aparelhos e instrumentos para medida ou controle da tensão, intensidade, resistência ou da potência, sem dispositivo registrador; exceto os de uso automotivo"
+2112000,21,"Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção"
+2112100,21,"Interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono"
+2112200,21,"Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124.00 e 21.125.00"
+2112300,21,"Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública; e suas partes"
+2112400,21,"Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes"
+2112500,21,"Outras luminárias e aparelhos de iluminação, elétricos, e suas partes"
+2112600,21,Microprocessador
+2112700,21,"Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch”"
+2200100,22,Ração tipo “pet” para animais domésticos
+2300100,23,Sorvetes de qualquer espécie
+2300200,23,Preparados para fabricação de sorvete em máquina
+2400100,24,"Tintas, vernizes"
+2400200,24,"Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código NCM 3206.11.10"
+2400201,24,"Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código NCM 3206.11.10"
+2400300,24,"Corantes para aplicação em bases, tintas e vernizes"
+2500100,25,"Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor de pistão, de ignição por compressão (diesel ou semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³"
+2500200,25,"Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor elétrico para propulsão, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³"
+2500300,25,"Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada não superior a 1000 cm³"
+2500400,25,"Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular"
+2500500,25,"Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, exceto carro celular"
+2500600,25,"Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida"
+2500700,25,"Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida"
+2500800,25,"Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida"
+2500900,25,"Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida"
+2501000,25,"Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto ambulância, carro celular e carro funerário"
+2501100,25,"Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, exceto ambulância, carro celular e carro funerário"
+2501200,25,"Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular e carro funerário"
+2501300,25,"Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, exceto carro celular e carro funerário"
+2501400,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, chassis com motor diesel ou semidiesel e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2501500,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2501600,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos, com motor diesel ou semidiesel, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2501700,25,"Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas"
+2501800,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, chassis e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2501900,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor explosão com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2502000,25,"Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos com motor explosão, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2502100,25,"Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas"
+2502200,25,"Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (diesel ou semidiesel) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³"
+2502300,25,"Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão alternativo, de ignição por centelha (faísca) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³"
+2502400,25,"Outros veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³"
+2502500,25,"Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, o carro celular e o carro funerário"
+2502600,25,"Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário"
+2502700,25,"Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário"
+2502800,25,"Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário"
+2502900,25,"Outros veículos, equipados unicamente com motor elétrico para propulsão"
+2503000,25,"Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por compressão (diesel ou semidiesel) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2503100,25,"Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por centelha (faísca) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 toneladas"
+2503200,25,"Outros veículos para transporte de mercadorias, unicamente com motor elétrico para propulsão, exceto veículo de peso em carga máxima superior a 3,9 toneladas"
+2600100,26,"Motocicletas (incluídos os ciclomotores) e outros ciclos equipados com motor auxiliar, mesmo com carro lateral, exceto os classificados no CEST 26.001.01; carros laterais"
+2600101,26,Bicicletas e outros ciclos (incluídos os triciclos) com propulsão de motor elétrico auxiliar assistido pela força humana

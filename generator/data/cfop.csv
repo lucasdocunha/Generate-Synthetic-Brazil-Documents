@@ -1,0 +1,33 @@
+cfop,grupo,operacao,descricao
+5101,5101,venda_producao,Venda de produção do estabelecimento
+6101,5101,venda_producao,Venda de produção do estabelecimento
+5102,5102,venda_terceiros,Venda de mercadoria adquirida ou recebida de terceiros
+6102,5102,venda_terceiros,Venda de mercadoria adquirida ou recebida de terceiros
+5401,5401,venda_producao,"Venda de produção do estabelecimento em operação com produto sujeito ao regime de substituição tributária, na condição de contribuinte substituto"
+6401,5401,venda_producao,"Venda de produção do estabelecimento em operação com produto sujeito ao regime de substituição tributária, na condição de contribuinte substituto"
+5403,5403,venda_terceiros,"Venda de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária, na condição de contribuinte substituto"
+6403,5403,venda_terceiros,"Venda de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária, na condição de contribuinte substituto"
+5405,5405,venda_terceiros,"Venda de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária, na condição de contribuinte substituído"
+6404,5405,venda_terceiros,"Venda de mercadoria sujeita ao regime de substituição tributária, cujo imposto já tenha sido retido anteriormente"
+5152,5152,transferencia,Transferência de mercadoria adquirida ou recebida de terceiros
+6152,5152,transferencia,Transferência de mercadoria adquirida ou recebida de terceiros
+5409,5409,transferencia,Transferência de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária
+6409,5409,transferencia,Transferência de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária
+5202,5202,devolucao_compra,Devolução de compra para comercialização
+6202,5202,devolucao_compra,Devolução de compra para comercialização
+5411,5411,devolucao_compra,Devolução de compra para comercialização em operação com mercadoria sujeita ao regime de substituição tributária
+6411,5411,devolucao_compra,Devolução de compra para comercialização em operação com mercadoria sujeita ao regime de substituição tributária
+5910,5910,bonificacao,"Remessa em bonificação, doação ou brinde"
+6910,5910,bonificacao,"Remessa em bonificação, doação ou brinde"
+5915,5915,remessa_conserto,Remessa de mercadoria ou bem para conserto ou reparo
+6915,5915,remessa_conserto,Remessa de mercadoria ou bem para conserto ou reparo
+5656,5656,venda_terceiros,Venda de combustível ou lubrificante adquirido ou recebido de terceiros destinado a consumidor ou usuário final
+6656,5656,venda_terceiros,Venda de combustível ou lubrificante adquirido ou recebido de terceiros destinado a consumidor ou usuário final
+5933,5933,servico,Prestação de serviço tributado pelo Imposto Sobre Serviços de Qualquer Natureza
+6933,5933,servico,Prestação de serviço tributado pelo Imposto Sobre Serviços de Qualquer Natureza
+6107,5101,venda_producao,"Venda de produção do estabelecimento, destinada a não contribuinte"
+6108,5102,venda_terceiros,"Venda de mercadoria adquirida ou recebida de terceiros, destinada a não contribuinte"
+1202,1202,devolucao_venda,Devolução de venda de mercadoria adquirida ou recebida de terceiros
+2202,1202,devolucao_venda,Devolução de venda de mercadoria adquirida ou recebida de terceiros
+1411,1411,devolucao_venda,Devolução de venda de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária
+2411,1411,devolucao_venda,Devolução de venda de mercadoria adquirida ou recebida de terceiros em operação com mercadoria sujeita ao regime de substituição tributária

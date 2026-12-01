@@ -11,7 +11,7 @@ include = [
 [tool.setuptools.package-data]
 "renderers.danfse" = ["*.png", "*.csv"]
 "htmlgen" = ["templates/*.j2"]
-"generator" = ["templates/**/*.xml", "templates/**/*.yaml", "schemas/*.yaml"]
+"generator" = ["templates/**/*.xml", "templates/**/*.yaml", "schemas/*.yaml", "data/*.csv"]
 
 [project]
 name = "generate-synthetic-brazil-documents"

@@ -1,0 +1,448 @@
+prefixo,unidade,peso,preco_min,preco_max,categoria
+01,UN,1,50,8000,animais vivos
+0101,CB,1,3000,80000,cavalos e muares
+0102,CB,1,2500,15000,bovinos
+0103,CB,1,300,2500,suínos
+0104,CB,1,250,1500,ovinos e caprinos
+0105,UN,1,3,45,aves vivas
+02,KG,1,12,90,carnes
+03,KG,1,15,150,peixes e frutos do mar
+04,UN,2,3,60,laticínios embalados
+04,KG,1,15,90,laticínios a granel
+0401,LT,1,3.5,8,leite
+0401,UN,1,3.5,9,leite (embalagem)
+0405,UN,1,8,40,manteiga
+0406,KG,1,30,140,queijos
+0407,DZ,1,8,25,ovos
+0409,KG,1,25,80,mel
+05,KG,1,2,200,outros produtos de origem animal
+06,UN,2,5,300,plantas e flores
+06,MC,1,8,60,flores em maço
+07,KG,3,2,25,hortícolas
+07,CX,1,30,200,hortícolas (caixa)
+08,KG,3,3,45,frutas
+08,CX,1,40,250,frutas (caixa)
+09,KG,1,15,200,café chá e especiarias
+09,PCT,1,5,60,café chá e especiarias (pacote)
+0901,KG,1,20,90,café
+0901,PCT,1,12,45,café (pacote 500 g)
+10,KG,1,1,8,cereais
+10,SC,1,60,400,cereais (saca)
+1006,PCT,1,18,45,arroz (pacote 5 kg)
+1006,KG,1,3,9,arroz
+11,KG,1,2,15,farinhas e amidos
+11,PCT,1,4,40,farinhas (pacote)
+11,SC,1,80,300,farinhas (saca)
+12,KG,1,2,60,sementes e grãos oleaginosos
+12,SC,1,100,400,sementes (saca)
+13,KG,1,20,400,gomas e resinas
+14,KG,1,2,60,matérias vegetais
+15,UN,2,6,60,óleos (garrafa)
+15,LT,1,5,60,óleos
+15,KG,1,8,40,gorduras
+16,UN,2,4,60,embutidos e conservas de carne
+16,KG,1,15,90,embutidos a granel
+16,CX,1,60,400,embutidos (caixa)
+17,KG,1,3,40,açúcares
+17,PCT,1,3,25,açúcar (pacote)
+17,UN,1,2,20,balas e doces
+18,UN,2,3,60,chocolates
+18,KG,1,25,150,cacau e chocolate a granel
+18,CX,1,30,300,chocolates (caixa)
+19,UN,2,2,30,massas biscoitos e pães
+19,PCT,2,3,25,massas e biscoitos (pacote)
+19,CX,1,25,200,massas e biscoitos (caixa)
+20,UN,2,4,40,conservas de vegetais e frutas
+20,CX,1,40,300,conservas (caixa)
+21,UN,2,3,60,preparações alimentícias
+21,CX,1,30,400,preparações alimentícias (caixa)
+21,KG,1,10,120,preparações alimentícias a granel
+22,UN,3,2.5,250,bebidas
+22,CX,1,30,900,bebidas (caixa)
+22,FD,1,20,90,bebidas (fardo)
+2201,UN,2,1.5,6,água mineral
+2201,FD,1,8,30,água mineral (fardo)
+2201,GF,1,8,25,água mineral (galão 20 L)
+2202,UN,2,3,12,refrigerantes e sucos
+2202,FD,1,18,60,refrigerantes (fardo)
+2203,UN,2,3,20,cervejas
+2203,CX,1,40,150,cervejas (caixa)
+2203,FD,1,25,90,cervejas (fardo)
+2204,UN,2,25,400,vinhos
+2204,CX,1,150,2500,vinhos (caixa)
+2208,UN,1,20,600,destilados
+23,KG,1,1.5,15,resíduos e rações
+23,SC,1,60,250,rações (saca)
+2309,KG,1,8,50,rações para animais
+2309,SC,1,80,350,rações para animais (saca)
+24,UN,1,7,20,fumo e cigarros (maço)
+24,PCT,1,30,200,fumo (pacote)
+25,KG,1,0.5,10,sal pedras e minerais
+25,SC,1,20,60,minerais (saca)
+25,TON,1,80,900,minerais a granel
+2523,SC,3,30,50,cimento (saca 50 kg)
+2523,TON,1,500,900,cimento a granel
+26,TON,1,100,3000,minérios
+26,KG,1,1,50,minérios
+27,KG,1,2,40,combustíveis sólidos e betumes
+27,TON,1,600,8000,combustíveis sólidos a granel
+28,KG,2,3,120,químicos inorgânicos
+28,LT,1,5,80,químicos inorgânicos líquidos
+29,KG,2,8,400,químicos orgânicos
+29,LT,1,10,200,químicos orgânicos líquidos
+30,UN,2,3,150,produtos farmacêuticos
+30,CX,1,10,300,produtos farmacêuticos (caixa)
+3001,KG,1,50,3000,glândulas e extratos
+31,KG,1,2,12,adubos e fertilizantes
+31,SC,2,80,350,adubos (saca)
+31,TON,1,1800,6000,adubos a granel
+32,LT,1,20,120,tintas e vernizes
+32,GL,1,60,400,tintas (galão)
+32,UN,1,10,150,pigmentos e tintas (unidade)
+32,KG,1,15,200,pigmentos
+3208,GL,2,60,450,tintas e vernizes (galão)
+3208,LT,1,25,120,tintas e vernizes (litro)
+3208,UN,1,150,900,tintas e vernizes (lata 18 L)
+3209,GL,2,60,450,tintas látex (galão)
+3209,UN,1,150,900,tintas látex (lata 18 L)
+33,UN,3,5,400,perfumaria e higiene
+33,CX,1,40,600,perfumaria e higiene (caixa)
+34,UN,2,2,40,sabões e detergentes
+34,CX,1,25,250,sabões e detergentes (caixa)
+34,LT,1,5,30,detergentes (litro)
+35,KG,1,10,150,colas e albuminoides
+35,UN,1,5,60,colas (unidade)
+36,UN,1,2,200,pólvoras e fósforos
+36,CX,1,20,500,explosivos (caixa)
+37,UN,1,10,600,produtos fotográficos
+38,KG,1,5,200,químicos diversos
+38,LT,1,10,200,químicos diversos (litro)
+38,UN,1,10,200,químicos diversos (unidade)
+39,UN,3,2,500,obras de plástico
+39,PC,2,1,300,peças de plástico
+39,KG,1,6,40,plástico a granel
+3901,KG,1,6,45,resinas plásticas
+3902,KG,1,6,45,resinas plásticas
+3903,KG,1,6,45,resinas plásticas
+3904,KG,1,6,45,resinas plásticas
+3905,KG,1,8,60,resinas plásticas
+3906,KG,1,8,60,resinas plásticas
+3907,KG,1,8,60,resinas plásticas
+3908,KG,1,15,90,resinas plásticas
+3909,KG,1,8,60,resinas plásticas
+3910,KG,1,30,200,silicones
+3911,KG,1,10,80,resinas plásticas
+3912,KG,1,10,80,celulose e derivados
+3913,KG,1,20,200,polímeros naturais
+3914,KG,1,30,200,resinas trocadoras de íons
+3917,M,2,3,60,tubos de plástico
+3917,UN,1,2,80,conexões de plástico
+3923,UN,2,0.3,40,embalagens plásticas
+3923,PCT,1,8,80,embalagens plásticas (pacote)
+3923,CX,1,30,300,embalagens plásticas (caixa)
+3924,UN,1,5,120,utensílios domésticos de plástico
+3925,UN,1,15,800,artefatos de plástico para construção
+40,UN,2,5,1500,artefatos de borracha
+40,PC,1,2,300,peças de borracha
+40,KG,1,10,60,borracha a granel
+4001,KG,1,8,40,borracha natural
+4002,KG,1,8,40,borracha sintética
+4010,UN,1,30,1500,correias de borracha
+4011,UN,1,180,4500,pneus novos
+4012,UN,1,90,1500,pneus recauchutados ou usados
+4013,UN,1,25,250,câmaras de ar
+41,M2,1,40,300,couros
+41,KG,1,10,80,peles em bruto
+42,UN,1,30,1500,bolsas malas e artigos de couro
+43,UN,1,200,8000,artigos de peleteria
+44,UN,2,5,500,obras de madeira
+44,PC,1,2,200,peças de madeira
+44,M3,1,900,6000,madeira
+44,M2,1,20,300,painéis de madeira
+4403,M3,1,400,3000,madeira em bruto
+4407,M3,1,800,5000,madeira serrada
+4410,UN,1,60,400,painéis de partículas (chapa)
+4411,UN,1,60,400,painéis de fibras e MDF (chapa)
+4412,UN,1,60,500,compensados (chapa)
+45,KG,1,10,100,cortiça
+45,UN,1,1,50,obras de cortiça
+46,UN,1,10,300,cestaria
+47,TON,1,2500,6000,pastas de celulose
+48,UN,2,1,200,papel e cartão
+48,PCT,1,5,80,papel (pacote)
+48,CX,1,30,500,papel (caixa)
+48,KG,1,5,30,papel a granel
+4802,RS,2,20,55,papel para escrita (resma)
+4818,PCT,2,6,60,papel higiênico e toalha (pacote)
+4818,FD,1,25,120,papel higiênico (fardo)
+4819,UN,1,1,25,caixas de papelão
+4819,PCT,1,30,250,caixas de papelão (pacote)
+4820,UN,1,5,80,cadernos e agendas
+49,UN,2,0.5,250,impressos
+4901,UN,1,25,300,livros
+4902,UN,1,5,40,jornais e revistas
+50,KG,1,80,600,seda
+50,M,1,40,300,tecidos de seda
+51,KG,1,40,300,lã
+51,M,1,30,250,tecidos de lã
+52,KG,1,15,60,fios de algodão
+52,M,2,8,60,tecidos de algodão
+53,KG,1,8,60,outras fibras vegetais
+53,M,1,8,60,tecidos de fibras vegetais
+54,KG,1,15,80,filamentos sintéticos
+54,M,2,6,60,tecidos de filamentos sintéticos
+55,KG,1,12,60,fibras sintéticas descontínuas
+55,M,2,6,60,tecidos de fibras sintéticas
+56,KG,1,10,80,pastas e feltros
+56,M,1,1,30,cordas e cordéis
+56,UN,1,5,200,artigos de cordoaria
+57,M2,1,30,400,tapetes
+57,UN,1,40,3000,tapetes (unidade)
+58,M,2,5,120,tecidos especiais e rendas
+58,KG,1,30,200,tecidos especiais a granel
+59,M,1,10,200,tecidos técnicos
+59,M2,1,15,250,tecidos técnicos
+60,M,1,10,80,tecidos de malha
+60,KG,1,25,120,tecidos de malha a granel
+61,UN,2,20,400,vestuário de malha
+61,PC,2,20,400,vestuário de malha
+62,UN,2,30,900,vestuário
+62,PC,2,30,900,vestuário
+63,UN,2,10,600,artefatos têxteis
+63,JG,1,50,1200,jogos de cama mesa e banho
+6305,UN,1,1,30,sacos para embalagem
+6306,UN,1,80,3000,lonas e barracas
+64,PAR,1,25,900,calçados
+65,UN,1,15,400,chapéus e bonés
+66,UN,1,20,400,guarda-chuvas e bengalas
+67,UN,1,5,300,flores artificiais e perucas
+68,UN,2,5,2500,obras de pedra e cimento
+68,M2,1,40,600,revestimentos de pedra
+6802,M2,1,120,1500,mármore e granito trabalhados
+6810,UN,1,2,200,obras de cimento e concreto
+6813,JG,1,40,400,guarnições de fricção (pastilhas)
+69,M2,2,25,250,cerâmicos
+69,UN,1,5,2500,artigos cerâmicos
+6904,UN,1,0.6,6,tijolos cerâmicos
+6905,UN,1,1,15,telhas cerâmicas
+6907,M2,1,25,250,pisos e revestimentos cerâmicos
+6910,UN,1,150,3000,louças sanitárias
+6911,UN,1,5,200,louça de mesa
+6911,JG,1,60,1500,aparelhos de jantar
+6912,UN,1,5,150,louça de mesa
+70,UN,2,2,1500,obras de vidro
+70,M2,1,60,600,vidro em chapas
+7005,M2,1,60,400,vidro plano
+7007,UN,1,200,2500,vidros de segurança
+7009,UN,1,40,1500,espelhos
+7013,UN,1,3,150,copos e utensílios de vidro
+7013,JG,1,30,600,jogos de copos
+71,UN,1,80,20000,joias e metais preciosos
+71,G,1,5,700,metais preciosos (grama)
+7106,G,1,4,12,prata
+7108,G,1,400,750,ouro
+7113,UN,1,150,30000,joias
+7117,UN,1,5,200,bijuterias
+72,KG,2,4,35,ferro e aço
+72,TON,1,3500,30000,ferro e aço a granel
+73,UN,2,2,3000,obras de ferro e aço
+73,PC,2,1,500,peças de ferro e aço
+73,KG,1,8,60,obras de ferro e aço a granel
+73,CX,1,20,500,obras de ferro e aço (caixa)
+7304,M,1,15,600,tubos de aço
+7306,M,1,15,400,tubos de aço
+7306,UN,1,50,2000,tubos de aço (barra)
+7308,KG,1,10,40,estruturas metálicas
+7308,UN,1,200,20000,estruturas metálicas
+7310,UN,1,5,600,latas e tambores
+7317,KG,1,12,35,pregos
+7317,CX,1,20,150,pregos (caixa)
+7318,UN,2,0.1,12,parafusos porcas e arruelas
+7318,CX,2,15,400,parafusos (caixa)
+7318,KG,1,15,80,parafusos a granel
+7321,UN,1,400,6000,fogões e aquecedores
+7323,UN,1,10,400,utensílios de cozinha
+7326,UN,1,2,600,outras obras de ferro e aço
+74,KG,1,50,150,cobre
+74,M,1,3,150,fios e tubos de cobre
+75,KG,1,120,400,níquel
+76,KG,1,18,70,alumínio
+76,PC,1,5,500,peças de alumínio
+76,UN,1,10,800,obras de alumínio
+7604,KG,1,25,70,perfis de alumínio
+7604,M,1,10,120,perfis de alumínio
+7615,UN,1,15,600,utensílios de alumínio
+78,KG,1,10,40,chumbo
+79,KG,1,15,50,zinco
+80,KG,1,200,450,estanho
+81,KG,1,50,3000,outros metais comuns
+82,UN,2,5,2500,ferramentas
+82,PC,1,5,500,ferramentas (peça)
+82,JG,1,30,2500,jogos de ferramentas
+8207,UN,1,5,600,brocas e ferramentas intercambiáveis
+8207,JG,1,30,800,jogos de brocas
+8211,UN,1,3,150,facas
+8215,UN,1,3,150,talheres
+8215,JG,1,40,1500,faqueiros
+83,UN,2,5,1500,fechaduras e obras de metais comuns
+83,PC,1,2,300,ferragens
+84,UN,3,150,60000,máquinas e aparelhos
+84,PC,1,5,3000,partes de máquinas
+8401,UN,1,50000,2000000,reatores e partes
+8402,UN,1,20000,800000,caldeiras
+8403,UN,1,5000,200000,caldeiras de aquecimento
+8407,UN,1,1500,90000,motores a explosão
+8408,UN,1,3000,150000,motores diesel
+8409,PC,1,20,3000,partes de motores
+8409,UN,1,20,3000,partes de motores
+8411,UN,1,50000,5000000,turbinas a gás
+8413,UN,1,300,40000,bombas
+8414,UN,1,80,30000,compressores e ventiladores
+8415,UN,1,1300,25000,ar condicionado
+8418,UN,1,1500,15000,refrigeradores
+8419,UN,1,300,40000,aquecedores e trocadores de calor
+8421,UN,1,20,20000,centrífugas e filtros
+842123,UN,1,15,150,filtros de óleo
+842131,UN,1,20,250,filtros de ar
+8422,UN,1,2000,60000,lava-louças e máquinas de embalar
+8423,UN,1,100,20000,balanças
+8424,UN,1,80,25000,pulverizadores e extintores
+8425,UN,1,800,80000,talhas e macacos
+8426,UN,1,30000,3000000,guindastes
+8427,UN,1,20000,400000,empilhadeiras
+8428,UN,1,3000,800000,elevadores e transportadores
+8429,UN,1,150000,2500000,tratores e escavadeiras
+8430,UN,1,20000,1500000,máquinas de terraplenagem
+8432,UN,1,2000,400000,máquinas agrícolas
+8433,UN,1,1500,2500000,colheitadeiras e cortadores
+8436,UN,1,1000,200000,máquinas agropecuárias
+8437,UN,1,5000,600000,máquinas de beneficiamento
+8443,UN,1,400,60000,impressoras
+8450,UN,1,1500,8000,lavadoras de roupa
+8451,UN,1,2000,80000,máquinas de lavanderia
+8452,UN,1,600,15000,máquinas de costura
+8456,UN,1,20000,1500000,máquinas-ferramenta
+8457,UN,1,80000,1500000,centros de usinagem
+8458,UN,1,30000,1200000,tornos
+8459,UN,1,5000,600000,máquinas de furar e fresar
+8460,UN,1,3000,500000,retificadoras e esmerilhadoras
+8461,UN,1,3000,500000,máquinas de serrar e brochar
+8462,UN,1,20000,1500000,prensas e dobradeiras
+8465,UN,1,2000,400000,máquinas para madeira
+8466,PC,1,30,8000,partes de máquinas-ferramenta
+8467,UN,1,100,3000,ferramentas elétricas manuais
+8470,UN,1,20,600,calculadoras
+8471,UN,1,1500,25000,computadores
+847130,UN,1,2500,15000,notebooks
+847160,UN,1,60,3000,periféricos de computador
+847170,UN,1,150,3000,unidades de memória
+8473,UN,1,20,2500,partes de computadores e máquinas de escritório
+8479,UN,1,1000,300000,máquinas diversas
+8481,UN,1,15,5000,torneiras e válvulas
+8482,UN,1,10,1500,rolamentos
+8483,UN,1,30,8000,transmissões e engrenagens
+8484,UN,1,5,300,juntas
+8486,UN,1,50000,5000000,máquinas para semicondutores
+8487,PC,1,10,1000,partes de máquinas
+85,UN,3,20,5000,máquinas e materiais elétricos
+85,PC,1,2,800,peças elétricas
+8501,UN,1,300,40000,motores elétricos
+8502,UN,1,3000,500000,geradores
+8504,UN,1,50,80000,transformadores e fontes
+850440,UN,1,25,2500,fontes e carregadores
+8506,UN,1,3,60,pilhas
+8507,UN,1,150,5000,baterias
+8508,UN,1,200,3500,aspiradores
+8509,UN,1,80,2500,eletrodomésticos de cozinha
+8510,UN,1,60,1500,barbeadores e cortadores de cabelo
+8511,UN,1,15,1500,ignição e partida (autopeças)
+8512,UN,1,25,2500,iluminação e sinalização veicular
+8513,UN,1,15,400,lanternas
+8516,UN,1,50,4000,chuveiros e eletrotérmicos
+8517,UN,1,300,9000,telefones e celulares
+851762,UN,1,80,15000,roteadores e equipamentos de rede
+8518,UN,1,20,5000,áudio (fones e caixas de som)
+8521,UN,1,200,5000,aparelhos de vídeo
+8523,UN,1,15,600,mídias e cartões de memória
+8525,UN,1,150,25000,câmeras
+8528,UN,1,600,15000,monitores e televisores
+8529,UN,1,10,2000,partes de rádio e TV
+8531,UN,1,40,5000,alarmes e sinalização
+8532,UN,1,0.1,80,capacitores
+8533,UN,1,0.1,50,resistores
+8534,UN,1,5,3000,circuitos impressos
+8535,UN,1,20,20000,aparelhos de alta tensão
+8536,UN,1,3,2500,interruptores tomadas e disjuntores
+8537,UN,1,300,80000,quadros elétricos
+8539,UN,1,5,300,lâmpadas
+8541,UN,1,0.2,1500,semicondutores e painéis solares
+854143,UN,1,400,1500,painéis solares
+8542,UN,1,1,3000,circuitos integrados
+8543,UN,1,50,20000,aparelhos elétricos diversos
+8544,M,3,1,80,fios e cabos
+8544,RL,1,80,1500,fios e cabos (rolo 100 m)
+8546,UN,1,10,500,isoladores
+86,UN,1,5000,3000000,material ferroviário
+86,PC,1,50,20000,partes de material ferroviário
+8706,UN,1,30000,400000,chassis com motor
+8707,UN,1,5000,300000,carrocerias
+8708,PC,2,10,8000,partes e acessórios de veículos
+8708,UN,1,10,8000,partes e acessórios de veículos
+8708,JG,1,40,3000,jogos de autopeças
+8709,UN,1,30000,300000,veículos industriais
+8710,UN,1,500000,5000000,veículos blindados
+8712,UN,1,300,25000,bicicletas
+8713,UN,1,500,20000,cadeiras de rodas
+8714,UN,1,5,2500,partes de motos e bicicletas
+8715,UN,1,200,4000,carrinhos de bebê
+8716,UN,1,3000,400000,reboques
+871690,UN,1,20,5000,partes de reboques
+88,UN,1,100,200000,partes de aeronaves
+8801,UN,1,20000,800000,planadores e balões
+8802,UN,1,500000,50000000,aviões e helicópteros
+8806,UN,1,1500,80000,drones
+89,UN,1,5000,20000000,embarcações
+8903,UN,1,15000,5000000,barcos de recreio
+8907,UN,1,200,20000,boias e estruturas flutuantes
+90,UN,3,50,30000,instrumentos e aparelhos
+90,PC,1,10,3000,partes de instrumentos
+9001,UN,1,10,3000,lentes e fibras ópticas
+9003,UN,1,60,1500,armações de óculos
+9004,UN,1,30,1500,óculos
+9018,UN,1,20,150000,instrumentos médicos
+9021,UN,1,50,30000,próteses e órteses
+9022,UN,1,20000,3000000,aparelhos de raios X
+9025,UN,1,10,1500,termômetros
+9026,UN,1,100,50000,medidores de vazão e pressão
+9027,UN,1,500,500000,instrumentos de análise
+9029,UN,1,30,3000,contadores e velocímetros
+9030,UN,1,100,80000,instrumentos de medida elétrica
+9031,UN,1,100,200000,instrumentos de medida diversos
+9032,UN,1,50,10000,termostatos e reguladores
+91,UN,1,30,30000,relógios
+92,UN,1,50,60000,instrumentos musicais
+93,UN,1,50,3000,armas brancas e acessórios
+9304,UN,1,300,3000,armas de pressão
+9305,UN,1,50,3000,partes de armas
+9306,UN,1,2,30,munições (unidade)
+9306,CX,1,100,1500,munições (caixa)
+94,UN,3,60,20000,móveis e iluminação
+94,PC,1,10,1500,partes de móveis
+94,JG,1,300,20000,conjuntos de móveis
+9401,UN,1,100,8000,assentos e cadeiras
+9403,UN,1,150,20000,móveis
+9404,UN,1,300,9000,colchões
+9405,UN,1,20,5000,luminárias
+9406,UN,1,10000,400000,construções pré-fabricadas
+95,UN,3,10,3000,brinquedos e artigos esportivos
+95,JG,1,30,2000,jogos
+95,CX,1,30,600,brinquedos (caixa)
+96,UN,3,1,300,obras diversas
+96,CX,1,10,300,obras diversas (caixa)
+96,PCT,1,5,100,obras diversas (pacote)
+9603,UN,1,2,80,escovas e vassouras
+9608,UN,1,1,60,canetas
+9608,CX,1,20,300,canetas (caixa)
+9619,PCT,2,10,120,fraldas e absorventes
+9619,FD,1,60,300,fraldas (fardo)
+97,UN,1,300,500000,objetos de arte e antiguidades
