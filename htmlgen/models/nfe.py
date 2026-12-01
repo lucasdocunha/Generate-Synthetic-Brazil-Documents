@@ -194,7 +194,8 @@ def parse_nfe(xml: str | bytes, fmt: Fmt | None = None) -> dict:
     prot = root.find(".//protNFe/infProt")
     tot = inf.find("total/ICMSTot")
 
-    chave = re.sub(r"\D", "", inf.get("Id", "")[3:]) or _t(prot, "chNFe")
+    # a chave pode ter letras (CNPJ alfanumérico, posições 7-20)
+    chave = re.sub(r"[^0-9A-Z]", "", inf.get("Id", "")[3:].upper()) or _t(prot, "chNFe")
     tp_amb = _t(ide, "tpAmb") or _t(prot, "tpAmb")
 
     items = []
