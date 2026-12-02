@@ -3,12 +3,21 @@ resume = rodar o mesmo comando de novo (o check de "pronto" já está em
 `export.writer.is_sample_done`, chamado dentro de `pipeline.single.generate_one`).
 """
 
+import os
 from pathlib import Path
 
 from joblib import Parallel, delayed
 
 from export.manifest import write_manifest
 from pipeline.single import generate_one
+
+
+def _backend() -> str:
+    """Backend do joblib. `loky` (padrão) recria os semáforos POSIX em
+    /dev/shm a cada worker novo; em clusters onde esse diretório é limpo no meio
+    do job isso derruba o lote (FileNotFoundError no _SemLock). `multiprocessing`
+    usa fork e herda os semáforos, sem depender desses arquivos."""
+    return os.environ.get("GERADOR_JOBLIB_BACKEND", "loky")
 
 
 def _splits_for_count(count: int, split_ratios: dict):
@@ -32,7 +41,7 @@ def run_batch(doctype: str, cfg, log=print):
         if n <= 0:
             continue
         log(f"[{doctype}/{split}] gerando {n} amostras...")
-        results = Parallel(n_jobs=cfg.workers)(
+        results = Parallel(n_jobs=cfg.workers, backend=_backend())(
             delayed(generate_one)(
                 doctype, split, i, cfg.seed, out_dir, cfg.dpi_options, cfg.generate_geometric_variant,
                 gen_opts={"cnpj_alnum_ratio": cfg.cnpj_alnum_ratio},

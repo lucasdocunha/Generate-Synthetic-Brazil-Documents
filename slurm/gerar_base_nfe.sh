@@ -1,6 +1,6 @@
 #!/bin/bash -l
 #SBATCH --job-name=mest-nfe-sintetica
-#SBATCH --partition=gpu
+#SBATCH --partition=shared         # uma única partição (geração é só CPU)
 #SBATCH --array=0-1                # uma tarefa por tipo em DOCTYPES (0 .. N-1)
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -11,8 +11,7 @@
 #SBATCH --error=%x_%A_%a.err
 #SBATCH --mail-user=lucas.ocunha@ppgia.pucpr.br
 #SBATCH --mail-type=END,FAIL,ARRAY_TASKS
-# A geração é só CPU: não pedimos --gres=gpu. A partição "gpu" fica porque é a
-# que o cluster oferece; troque se houver uma partição de CPU.
+# A geração é só CPU: não pedimos GPU.
 #
 # Uso:
 #   sbatch slurm/gerar_base_nfe.sh
@@ -43,6 +42,10 @@ set -euo pipefail
 # Um processo por worker (joblib): evita que numpy/OpenCV abram N threads cada.
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 export PYTHONUNBUFFERED=1
+# O loky (padrão do joblib) recria semáforos em /dev/shm a cada worker novo e
+# morre com "FileNotFoundError ... _SemLock" / TerminatedWorkerError(EXIT(1)) se
+# esse diretório for limpo durante o job. Com fork os semáforos são herdados.
+export GERADOR_JOBLIB_BACKEND=multiprocessing
 export PYTHONWARNINGS="ignore::FutureWarning"   # aviso do PyMuPDF (fitz), um por worker
 
 # Escolhe o(s) tipo(s) desta tarefa.
