@@ -28,6 +28,7 @@ DOCTYPES=(danfe nfe_portal)       # tipos a gerar (um por tarefa do array)
 SEED=42                           # mesma seed, mesma base
 HTML=0                            # 1 = também HTML/Markdown (usa Chromium)
 CNPJ_ALNUM_RATIO=0.3              # fração de CNPJs alfanuméricos (só danfe)
+MAX_TENTATIVAS=5                  # reexecuções se o joblib/loky cair no meio
 REPO_DIR="/users/home/lucas.ocunha/research/Generate-Synthetic-Brazil-Documents"
 CONDA_ENV="gerador"               # ambiente conda (Python >= 3.11)
 WORKERS="${SLURM_CPUS_PER_TASK:-16}"
@@ -84,7 +85,16 @@ for dt in "${MY_DOCTYPES[@]}"; do
           --seed "$SEED" --workers "$WORKERS" --cnpj-alnum-ratio "$CNPJ_ALNUM_RATIO")
     [[ "$HTML" == "1" ]] && ARGS+=(--html)
 
-    python -m pipeline.cli "${ARGS[@]}" || status=$?
+    # O lote é retomável (amostras prontas são puladas). Se um worker do
+    # loky morrer (ex.: "FileNotFoundError" no _SemLock), o Parallel aborta e o
+    # manifesto não é escrito; rodar de novo continua e fecha o lote.
+    ok=0
+    for ((t = 1; t <= MAX_TENTATIVAS; t++)); do
+        echo "[$dt] tentativa $t/$MAX_TENTATIVAS em $(date -Iseconds)"
+        if python -m pipeline.cli "${ARGS[@]}"; then ok=1; break; fi
+        sleep 30
+    done
+    [[ "$ok" == "1" ]] || status=1
     # confere o lote gerado (esquema, arquivos e coerência fiscal dos XMLs)
     python -m pipeline.cli validate "$dt" --out "$DATASET_DIR" || true
     python -m pipeline.cli stats "$dt" --out "$DATASET_DIR" || true
