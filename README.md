@@ -49,6 +49,8 @@ python -m pipeline.cli generate -c examples/configs/so_pdfs.yaml --count 200 --o
 
 Os pesos são relativos (`55/10/35` ou `0.55/0.10/0.35`). Chave ausente mantém o comportamento de antes, com as mesmas seeds; chave desconhecida ou valor inválido é erro com o caminho do campo. O mix reparte `count` pelo método do maior resto, então a soma é exata. Em `profile`, um número é a probabilidade de ligar um campo booleano do `NfeProfile`, `true`/`false` fixa o campo e um mapa dá pesos para valores categóricos (`regime: {normal: 55, mei: 10}`).
 
+Uma base completa de exemplo (50k NF-e, 95% scan, só `images_aug` + labels) está em [`examples/configs/nfe_realista_50k.yaml`](examples/configs/nfe_realista_50k.yaml) e roda no Slurm com `sbatch slurm/gerar_base_yaml.sh`.
+
 Sem imagens a gravar nem export de treino (`images`, `images_aug` e `exports` desligados), a rasterização e a degradação são puladas: só PDF, XML e labels, bem mais rápido. Nesse caso o label traz as bboxes da página limpa. Para mudar `outputs` numa pasta já gerada use `--force` ou outra `out_dir`; `--count`, `--seed`, `--workers` e `--out` na linha de comando valem mais que o YAML.
 
 ## Export para Qwen-VL

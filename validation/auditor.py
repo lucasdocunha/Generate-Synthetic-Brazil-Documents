@@ -52,16 +52,29 @@ def audit_doctype(out_dir: Path, doctype: str) -> dict:
                 results["schema_errors"].append((str(label_path), str(e)))
                 continue
 
-            for ref_key in ("xml_path", "pdf_path", "html_path", "md_path", "html_visible_path"):
+            stem = label_path.stem
+            shard = label_path.parent.name
+            # `outputs` (YAML) fica no meta: artefato desligado não é "ausente".
+            # Sem meta/outputs (dataset legado) confere tudo, como sempre.
+            meta_path = base / "metadata" / shard / f"{stem}.meta.json"
+            try:
+                saved = json.loads(meta_path.read_text(encoding="utf8")).get("outputs") or {}
+            except (OSError, json.JSONDecodeError):
+                saved = {}
+
+            def _expected(flag):
+                return saved.get(flag, True)
+
+            for ref_key, flag in (("xml_path", "xml"), ("pdf_path", "pdf"), ("html_path", None),
+                                  ("md_path", None), ("html_visible_path", None)):
                 ref = record.source.get(ref_key)
-                if ref and not (out_dir / doctype / ref).exists():
+                if ref and (flag is None or _expected(flag)) and not (out_dir / doctype / ref).exists():
                     results["missing_files"].append((str(label_path), ref_key, ref))
 
             # imagens (limpas por página e degradada)
-            stem = label_path.stem
-            shard = label_path.parent.name
-            for rel in (f"images/{shard}/{stem}_p1.png", f"images_aug/{shard}/{stem}.png"):
-                if not (out_dir / doctype / rel).exists():
+            for rel, flag in ((f"images/{shard}/{stem}_p1.png", "images"),
+                              (f"images_aug/{shard}/{stem}.png", "images_aug")):
+                if _expected(flag) and not (out_dir / doctype / rel).exists():
                     results["missing_files"].append((str(label_path), "image", rel))
 
             if not any(m[0] == str(label_path) for m in results["missing_files"]):

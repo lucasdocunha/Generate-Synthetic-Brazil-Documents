@@ -1,0 +1,65 @@
+# Base de fine-tuning: 50k NF-e com cara de scan real.
+#   sbatch slurm/gerar_base_yaml.sh
+# Depois da geração, o JSONL do Qwen (lê labels/ + images_aug/ desta base):
+#   python -m pipeline.cli export-qwen -c examples/configs/nfe_realista_50k.yaml --out <DATASET_DIR>
+#
+# `count` é o TOTAL. Os pesos de `documents` somam 50.000, então danfe=47.000
+# e nfe_portal=3.000 exatamente (maior resto).
+run:
+  count: 50000
+  seed: 42
+  workers: 16                          # o sbatch sobrescreve com --workers
+  out_dir: dataset_nfe                 # o sbatch sobrescreve com --out
+  splits: {train: 0.8, val: 0.1, test: 0.1}
+
+render:
+  dpi: {150: 1, 200: 1}                # metade 150, metade 200 (300 dpi só pesa em disco)
+
+documents:
+  danfe:
+    weight: 47000
+    cnpj_alnum_ratio: 0.3              # fração de CNPJs alfanuméricos (IN RFB 2.229/2024); é recente, ajuste se quiser
+    erp_style:                         # layouts de ERP (mesmos pesos padrão do gerador)
+      standard: 20
+      linx_autosystem: 20
+      xpert: 20
+      galago: 15
+      minimal_open: 15
+      classic_landscape: 10
+  nfe_portal:
+    weight: 3000
+    portal_variant: {classic_fazenda: 1, modern_svrs: 1}
+
+augmentation:
+  # "Digital" = clean_digital: 5%. O resto é scan (cor ou preto e branco binarizado).
+  scan_mode: {clean_digital: 5, color_scan: 55, bw_binarized_scan: 40}
+  # Maioria com artefatos físicos (carimbo, CNPJ carimbado, POS, assinatura, riscos).
+  # `none` (sem nenhum artefato) fica em 5%, independente do scan_mode.
+  artifact_preset:
+    none: 5
+    stamps_only: 25
+    stamp_and_cnpj: 20
+    pos_overlay: 15
+    signature_and_scratches: 15
+    all_stamps: 10
+    pos_and_stamp: 10
+  tilt: {probability: 0.85, min_deg: 0.5, max_deg: 3.8}   # padrão do gerador: 0.65 / 0.7 / 3.8
+
+outputs:                               # só a imagem degradada e o label
+  xml: false
+  pdf: false
+  images: false
+  images_aug: true
+  images_geo: false
+  labels: true
+  html: false
+
+exports:
+  qwen_vl:
+    enabled: false                     # não gera na hora; `export-qwen` usa este bloco mesmo assim
+    model: qwen2_5_vl
+    min_pixels: 200704                 # 256*28*28 (fixe os mesmos valores no processor do treino)
+    max_pixels: 1605632                # 2048*28*28
+    prompt: "Extract the document fields. Return JSON with label, text and bbox_2d."
+    labels: {include: ["*"], exclude: [], rename: {}}
+    pages: first

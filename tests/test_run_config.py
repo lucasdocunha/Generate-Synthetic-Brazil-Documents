@@ -237,3 +237,24 @@ def test_run_mix_reparte_total_e_gera_jsonl(tmp_path):
     before = (tmp_path / "qwen_vl" / "train.jsonl").read_text()
     run_mix(cfg, log=lambda *_: None)
     assert (tmp_path / "qwen_vl" / "train.jsonl").read_text() == before
+
+
+def test_mix_do_yaml_da_base_realista_e_auditor_respeita_outputs(tmp_path):
+    root = Path(__file__).resolve().parent.parent / "examples" / "configs"
+    cfg = load_config(root / "nfe_realista_50k.yaml")
+    weights = {dt: d["weight"] for dt, d in cfg.documents.items()}
+    assert allocate_counts(cfg.count, weights) == {"danfe": 47000, "nfe_portal": 3000}
+    assert cfg.outputs == {"xml": False, "pdf": False, "images": False, "images_aug": True, "labels": True}
+    assert cfg.generate_geometric_variant is False and cfg.qwen is None  # JSONL só via export-qwen
+    assert cfg.augmentation["scan_mode"]["clean_digital"] == 5
+
+    from validation.auditor import audit_doctype
+
+    opts = SampleOptions(outputs=cfg.outputs)
+    generate_one("danfe", "train", 0, 3, tmp_path, dpi_options=(150,), generate_geometric_variant=False,
+                 force=True, sample_opts=opts)
+    res = audit_doctype(tmp_path, "danfe")
+    assert (res["total"], res["valid"], res["missing_files"]) == (1, 1, [])
+    # apagar a imagem que DEVERIA existir continua sendo detectado
+    next((tmp_path / "danfe" / "images_aug").rglob("*.png")).unlink()
+    assert audit_doctype(tmp_path, "danfe")["missing_files"]
