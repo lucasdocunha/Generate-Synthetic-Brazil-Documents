@@ -83,24 +83,41 @@ def write_sample(
     label: dict,
     meta: dict,
     texts: dict | None = None,
+    outputs: dict | None = None,
 ):
-    """`texts`: subconjunto de TEXT_KEYS -> conteúdo (html/md), quando `--html`."""
-    paths = sample_paths(out_dir, doctype, index, sid)
-    paths["images_dir"].mkdir(parents=True, exist_ok=True)
-    always = {"xml", "pdf", "image_aug", "image_geo", "label", "meta"} | set(texts or {})
-    for k in always:
-        paths[k].parent.mkdir(parents=True, exist_ok=True)
+    """`texts`: subconjunto de TEXT_KEYS -> conteúdo (html/md), quando `--html`.
 
-    _atomic_write_text(paths["xml"], xml_str)
-    _atomic_write_bytes(paths["pdf"], pdf_bytes)
-    for n, im in enumerate(page_images, 1):
-        im.save(page_image_path(out_dir, doctype, index, sid, n), format="PNG")
-    image_aug.save(paths["image_aug"], format="PNG")
+    `outputs`: `{xml, pdf, images, images_aug, labels} -> bool`; ausente = grava
+    tudo (comportamento de sempre). `image_geo` só é gravado quando não é None.
+    O `meta.json` é sempre escrito, e por último (checkpoint)."""
+    out = dict.fromkeys(("xml", "pdf", "images", "images_aug", "labels"), True) | (outputs or {})
+    paths = sample_paths(out_dir, doctype, index, sid)
+    wanted = {"meta"} | set(texts or {})
+    wanted |= {k for k, flag in (("xml", "xml"), ("pdf", "pdf"), ("label", "labels")) if out[flag]}
+    if out["images_aug"] and image_aug is not None:
+        wanted.add("image_aug")
+    if image_geo is not None:
+        wanted.add("image_geo")
+    for k in wanted:
+        paths[k].parent.mkdir(parents=True, exist_ok=True)
+    if out["images"] and page_images:
+        paths["images_dir"].mkdir(parents=True, exist_ok=True)
+
+    if out["xml"]:
+        _atomic_write_text(paths["xml"], xml_str)
+    if out["pdf"]:
+        _atomic_write_bytes(paths["pdf"], pdf_bytes)
+    if out["images"]:
+        for n, im in enumerate(page_images, 1):
+            im.save(page_image_path(out_dir, doctype, index, sid, n), format="PNG")
+    if "image_aug" in wanted:
+        image_aug.save(paths["image_aug"], format="PNG")
     if image_geo is not None:
         image_geo.save(paths["image_geo"], format="PNG")
     for key, content in (texts or {}).items():
         _atomic_write_text(paths[key], content)
-    _atomic_write_text(paths["label"], json.dumps(label, ensure_ascii=False, indent=2))
+    if out["labels"]:
+        _atomic_write_text(paths["label"], json.dumps(label, ensure_ascii=False, indent=2))
     # meta.json por ÚLTIMO — é o sinal de "amostra pronta" (ver is_sample_done)
     _atomic_write_text(paths["meta"], json.dumps(meta, ensure_ascii=False, indent=2))
 

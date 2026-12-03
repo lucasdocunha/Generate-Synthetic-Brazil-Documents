@@ -1,0 +1,19 @@
+# Só imagens degradadas (carimbo, inclinação, scanner) + label; sem XML/PDF.
+run:
+  count: 2000
+  out_dir: dataset_imagens
+render:
+  dpi: [200, 300]
+documents:
+  danfe: {weight: 50}
+  nfse_legado: {weight: 30}
+  nfe_portal: {weight: 20}
+augmentation:
+  scan_mode: {color_scan: 50, bw_binarized_scan: 50}
+outputs:
+  xml: false
+  pdf: false
+  images: false
+  images_aug: true
+  images_geo: false
+  labels: true

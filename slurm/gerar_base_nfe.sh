@@ -19,6 +19,11 @@
 # ou sem array, todos os tipos rodam em sequência.
 # O lote é retomável: se a tarefa estourar o tempo, reenvie com sbatch e ela
 # continua de onde parou (mesma seed e mesma pasta).
+#
+# Modo YAML: com CONFIG apontando para um YAML de execução (ver
+# examples/configs/), a base inteira (mix de tipos, artefatos, export Qwen-VL)
+# sai de UMA tarefa; DOCTYPES/COUNT/SEED/HTML/CNPJ_ALNUM_RATIO são ignorados e
+# --array deve ser 0-0 (ou removido).
 
 # ============================ CONFIGURAÇÃO ===================================
 DATASET_DIR="/datasets/Images/nfe_sinteticas"   # onde a base será criada
@@ -30,6 +35,7 @@ CNPJ_ALNUM_RATIO=0.3              # fração de CNPJs alfanuméricos (só danfe)
 MAX_TENTATIVAS=5                  # reexecuções se o joblib/loky cair no meio
 REPO_DIR="/users/home/lucas.ocunha/research/Generate-Synthetic-Brazil-Documents"
 CONDA_ENV="gerador"               # ambiente conda (Python >= 3.11)
+CONFIG=""                         # caminho (relativo a REPO_DIR) de um YAML; vazio = modo DOCTYPES
 WORKERS="${SLURM_CPUS_PER_TASK:-16}"
 # =============================================================================
 
@@ -47,6 +53,38 @@ export PYTHONUNBUFFERED=1
 # esse diretório for limpo durante o job. Com fork os semáforos são herdados.
 export GERADOR_JOBLIB_BACKEND=multiprocessing
 export PYTHONWARNINGS="ignore::FutureWarning"   # aviso do PyMuPDF (fitz), um por worker
+
+# Modo YAML: uma única execução; o YAML define tipos, seed, artefatos e exports.
+if [[ -n "$CONFIG" ]]; then
+    if [[ -n "${SLURM_ARRAY_TASK_ID:-}" && "$SLURM_ARRAY_TASK_ID" != "0" ]]; then
+        echo "erro: com CONFIG use --array=0-0 (tarefa $SLURM_ARRAY_TASK_ID não tem o que fazer)" >&2
+        exit 2
+    fi
+    mkdir -p "$DATASET_DIR"
+    DATASET_DIR="$(cd "$DATASET_DIR" && pwd)"
+    cd "$REPO_DIR"
+    python -c "import pipeline.cli" 2>/dev/null || pip install -e .
+    {
+        echo "inicio:     $(date -Iseconds)"
+        echo "job:        ${SLURM_JOB_ID:-local} em $(hostname)"
+        echo "commit:     $(git -C "$REPO_DIR" rev-parse HEAD 2>/dev/null || echo desconhecido)"
+        echo "config:     $CONFIG"
+        echo "workers:    $WORKERS"
+    } | tee -a "$DATASET_DIR/run_info.txt"
+    cp "$CONFIG" "$DATASET_DIR/run_config.yaml"   # a base carrega a receita que a gerou
+    ok=0
+    for ((t = 1; t <= MAX_TENTATIVAS; t++)); do
+        echo "[yaml] tentativa $t/$MAX_TENTATIVAS em $(date -Iseconds)"
+        if python -m pipeline.cli generate --config "$CONFIG" --out "$DATASET_DIR" --workers "$WORKERS"; then
+            ok=1; break
+        fi
+        sleep 30
+    done
+    echo "fim:        $(date -Iseconds) (saida=$((1 - ok)))" | tee -a "$DATASET_DIR/run_info.txt"
+    du -sh "$DATASET_DIR" || true
+    [[ "$ok" == "1" ]]
+    exit $?
+fi
 
 # Escolhe o(s) tipo(s) desta tarefa.
 if [[ -n "${SLURM_ARRAY_TASK_ID:-}" ]]; then

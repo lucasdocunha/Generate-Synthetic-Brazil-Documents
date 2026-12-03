@@ -4,11 +4,13 @@ resume = rodar o mesmo comando de novo (o check de "pronto" já está em
 """
 
 import os
+from dataclasses import replace
 from pathlib import Path
 
 from joblib import Parallel, delayed
 
 from export.manifest import write_manifest
+from pipeline.sampling import allocate_counts
 from pipeline.single import generate_one
 
 
@@ -36,6 +38,7 @@ def run_batch(doctype: str, cfg, log=print):
     out_dir = Path(cfg.out_dir)
     split_counts = _splits_for_count(cfg.count, cfg.split_ratios)
 
+    sample_opts = cfg.sample_options(doctype)
     rows = []
     for split, n in split_counts.items():
         if n <= 0:
@@ -46,6 +49,7 @@ def run_batch(doctype: str, cfg, log=print):
                 doctype, split, i, cfg.seed, out_dir, cfg.dpi_options, cfg.generate_geometric_variant,
                 gen_opts={"cnpj_alnum_ratio": cfg.cnpj_alnum_ratio},
                 html=cfg.html, image_source=cfg.image_source,
+                force=cfg.force, sample_opts=sample_opts,
             )
             for i in range(n)
         )
@@ -58,8 +62,39 @@ def run_batch(doctype: str, cfg, log=print):
     return rows
 
 
+def finish_exports(cfg, log=print):
+    """Passo único no processo principal, depois de todos os workers: monta os
+    JSONL de treino a partir dos fragmentos por amostra (ver export/qwen.py)."""
+    if cfg.qwen is None or not cfg.qwen.enabled:
+        return None
+    from export.qwen import merge_qwen
+
+    info = merge_qwen(Path(cfg.out_dir), cfg.qwen)
+    log(f"[qwen_vl] {info['records']} registros, {info['fields']} campos "
+        f"({info['model']}, factor {info['factor']}) -> {Path(cfg.out_dir) / 'qwen_vl'}")
+    if info["discarded"]:
+        log(f"[qwen_vl] descartes: {info['discarded']}")
+    return info
+
+
 def run_batch_all(cfg, log=print):
     all_rows = {}
     for doctype in cfg.doctypes:
         all_rows[doctype] = run_batch(doctype, cfg, log=log)
+    finish_exports(cfg, log=log)
+    return all_rows
+
+
+def run_mix(cfg, log=print):
+    """Mix por porcentagem: `cfg.count` é o TOTAL, repartido entre os tipos de
+    `cfg.documents` pelos pesos (maior resto — soma exata e determinística).
+    Cada tipo roda pelo `run_batch` normal: mesmos ids, pastas, seeds e resume."""
+    weights = {dt: spec["weight"] for dt, spec in cfg.documents.items()}
+    counts = allocate_counts(cfg.count, weights)
+    log("mix: " + ", ".join(f"{dt}={n}" for dt, n in counts.items()))
+    all_rows = {}
+    for doctype, n in counts.items():
+        if n > 0:
+            all_rows[doctype] = run_batch(doctype, replace(cfg, count=n), log=log)
+    finish_exports(cfg, log=log)
     return all_rows

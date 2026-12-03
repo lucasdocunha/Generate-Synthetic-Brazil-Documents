@@ -29,6 +29,51 @@ python -m pipeline.cli stats danfe --out dataset
 
 Opções úteis: `--seed` (mesma seed, mesmo lote), `--workers N`, `--cnpj-alnum-ratio 0.3` (fração de CNPJs alfanuméricos), `--image-source html` (imagem renderizada do HTML, em vez do PDF). O lote é retomável: rodar o mesmo comando de novo continua de onde parou.
 
+## Configuração por YAML
+
+Para gerar só o que você precisa, descreva a rodada num YAML (exemplos em [`examples/configs/`](examples/configs/)):
+
+```bash
+python -m pipeline.cli generate --config examples/configs/qwen_vl_50k.yaml
+python -m pipeline.cli generate -c examples/configs/so_pdfs.yaml --count 200 --out /tmp/pdfs
+```
+
+| Bloco | O que controla |
+|---|---|
+| `run` | `count` (**total** de amostras), `seed`, `workers`, `out_dir`, `splits` |
+| `documents` | mix de tipos em % (`weight`) e variantes por tipo: `cnpj_alnum_ratio`, `erp_style` e `profile` (DANFE), `portal_variant` (Portal NF-e), `city_layout` (NFS-e legada) |
+| `render` | `dpi` (lista = uniforme, mapa = pesos) e `image_source` |
+| `augmentation` | pesos de `artifact_preset` (carimbo, POS, assinatura, riscos), `scan_mode` e `tilt`; `enabled: false` desliga a degradação |
+| `outputs` | quais artefatos gravar: `xml`, `pdf`, `images`, `images_aug`, `images_geo`, `labels`, `html` |
+| `exports` | formatos de treino (hoje `qwen_vl`) |
+
+Os pesos são relativos (`55/10/35` ou `0.55/0.10/0.35`). Chave ausente mantém o comportamento de antes, com as mesmas seeds; chave desconhecida ou valor inválido é erro com o caminho do campo. O mix reparte `count` pelo método do maior resto, então a soma é exata. Em `profile`, um número é a probabilidade de ligar um campo booleano do `NfeProfile`, `true`/`false` fixa o campo e um mapa dá pesos para valores categóricos (`regime: {normal: 55, mei: 10}`).
+
+Sem imagens a gravar nem export de treino (`images`, `images_aug` e `exports` desligados), a rasterização e a degradação são puladas: só PDF, XML e labels, bem mais rápido. Nesse caso o label traz as bboxes da página limpa. Para mudar `outputs` numa pasta já gerada use `--force` ou outra `out_dir`; `--count`, `--seed`, `--workers` e `--out` na linha de comando valem mais que o YAML.
+
+## Export para Qwen-VL
+
+Com `exports.qwen_vl.enabled: true`, cada amostra vira uma linha de conversa em `<out>/qwen_vl/{train,val,test}.jsonl`:
+
+```json
+{"messages": [
+  {"role": "user", "content": "<image>Extract the document fields. Return JSON with label, text and bbox_2d."},
+  {"role": "assistant", "content": "[{\"label\": \"emit_cnpj_cpf\", \"text\": \"12.345.678/0001-90\", \"bbox_2d\": [412, 88, 640, 112]}]"}],
+ "images": ["images/danfe/0000/danfe_train_00000123.png"]}
+```
+
+- Os campos vêm de `labels/` (um item por `field_id` casado com bbox), sobre a imagem **degradada** (`images_aug`, já inclinada e com carimbos). `labels.include`/`exclude` filtram por glob e `labels.rename` troca o nome (`emit_cnpj_cpf: cnpj_emitente`). Campos cobertos por carimbo, POS ou assinatura (`occlusion_threshold`) e caixas menores que `min_box_px` ficam de fora; os itens saem em ordem de leitura.
+- A imagem gravada em `qwen_vl/images/` já está redimensionada por `smart_resize` (lados múltiplos de `factor`, área entre `min_pixels` e `max_pixels`) e `bbox_2d` é `[x1, y1, x2, y2]` em pixels **dessa** imagem, nunca da original. Fixe os mesmos `min_pixels`/`max_pixels` no processor do treino.
+- `model: qwen2_5_vl` usa fator 28 e pixels absolutos. `model: qwen3_vl` usa fator 32 e coordenadas normalizadas em 0-1000. Os valores usados ficam em `qwen_vl/dataset_info.json`.
+- `pages: all` exporta também as páginas 2 em diante (imagem limpa, já que só a página 1 é degradada).
+- `text` é o texto do trecho impresso no PDF, o mesmo que a caixa cobre, e não o valor bruto do XML. Um trecho com mais de um campo gera um item por campo, com a mesma caixa.
+
+Para refazer o JSONL com outros `min_pixels`, prompt, labels ou modelo sem regenerar as amostras (precisa de `outputs.labels` e `outputs.images_aug` ligados):
+
+```bash
+python -m pipeline.cli export-qwen --config examples/configs/qwen_vl_50k.yaml --out dataset
+```
+
 ## Tipos de documento
 
 | `--doctype` | Documento | Variações |
@@ -92,8 +137,8 @@ Os splits são 80/10/10 (`train/val/test`). A seed de cada amostra deriva de `(s
 | `renderers/` | PDFs (fpdf2) de cada tipo |
 | `htmlgen/` | HTML e Markdown de cada tipo |
 | `augmentation/` | degradações: carimbo, assinatura, POS, inclinação, scanner |
-| `pipeline/` | CLI e fluxo por amostra |
-| `export/`, `validation/`, `rasterization/` | escrita do lote, auditoria (inclusive fiscal da NF-e), PDF para imagem |
+| `pipeline/` | CLI, YAML de execução (`yaml_config.py`), sorteios (`sampling.py`) e fluxo por amostra |
+| `export/`, `validation/`, `rasterization/` | escrita do lote, export Qwen-VL (`export/qwen.py`), auditoria (inclusive fiscal da NF-e), PDF para imagem |
 | `tools/` | geração de tabelas a partir de fontes oficiais |
 
 Para gerar um PDF ou uma amostra direto em Python, veja `pipeline/single.py` (`generate_one`) e `pipeline/registry.py` (`DOCTYPES`).

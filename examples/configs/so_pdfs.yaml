@@ -1,0 +1,16 @@
+# Só PDFs vetoriais (sem rasterizar, sem degradação, sem imagens).
+# O label.json, se ligado, traz as bboxes da página limpa (sem `dpi`).
+run:
+  count: 1000
+  out_dir: dataset_pdfs
+documents:
+  danfe: {weight: 70}
+  dacte: {weight: 20}
+  damdfe: {weight: 10}
+outputs:
+  xml: true
+  pdf: true
+  images: false
+  images_aug: false
+  images_geo: false
+  labels: false

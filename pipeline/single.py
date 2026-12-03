@@ -40,18 +40,23 @@ def generate_one(
     gen_opts: dict = None,
     html: bool = False,
     image_source: str = "lib_pdf",
+    sample_opts=None,
 ):
+    """`sample_opts` (pipeline.config.SampleOptions): variantes, augmentation,
+    DPI ponderado, `outputs` e export Qwen vindos do YAML. `None` = fluxo legado."""
     out_dir = Path(out_dir)
     sid = sample_id(doctype, split, index)
 
-    if not force and is_sample_done(out_dir, doctype, index, sid):
+    if not force and is_sample_done(out_dir, doctype, index, sid) and _qwen_fragment_ok(
+        sample_opts, out_dir, doctype, index, sid
+    ):
         return _read_existing_manifest_row(out_dir, doctype, index, sid)
 
     seed = derive_seed(run_seed, doctype, split, index)
     try:
         return _generate_one_inner(
             doctype, split, index, sid, seed, out_dir, dpi_options, generate_geometric_variant,
-            gen_opts or {}, html, image_source,
+            gen_opts or {}, html, image_source, sample_opts,
         )
     except Exception:
         if _retry:
@@ -61,18 +66,43 @@ def generate_one(
         return generate_one(
             doctype, split, index, run_seed + 1_000_000_007, out_dir, dpi_options,
             generate_geometric_variant, force=True, _retry=True, gen_opts=gen_opts,
-            html=html, image_source=image_source,
+            html=html, image_source=image_source, sample_opts=sample_opts,
         )
 
 
+def _qwen_fragment_ok(sample_opts, out_dir, doctype, index, sid) -> bool:
+    """Com export Qwen ligado, amostra pronta SEM fragmento (dataset gerado antes
+    de ligar o export, ou fragmentos apagados) conta como não pronta e é refeita
+    — a seed é a mesma, então o resto da amostra sai idêntico."""
+    if sample_opts is None or sample_opts.qwen is None:
+        return True
+    from export.qwen import fragment_path
+
+    return fragment_path(out_dir, doctype, index, sid).exists()
+
+
 def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, gen_geo, gen_opts,
-                        html=False, image_source="lib_pdf"):
+                        html=False, image_source="lib_pdf", sample_opts=None):
     import random
 
     from generator.labels.layout import build_label
+    from pipeline.sampling import (
+        cfg_rng,
+        draw_augmentation,
+        draw_variants,
+        weighted_choice,
+    )
 
     rng = random.Random(seed)
     spec = DOCTYPES[doctype]
+
+    # YAML: sorteios em RNG próprio (não desloca `rng`, usado no DPI legado)
+    crng = cfg_rng(seed) if sample_opts is not None else None
+    outputs = sample_opts.outputs if sample_opts is not None else None
+    qwen = sample_opts.qwen if sample_opts is not None else None
+    need_images = sample_opts.needs_images if sample_opts is not None else True
+    drawn = draw_variants(sample_opts.variants, crng) if sample_opts is not None else {}
+    gen_opts = {**gen_opts, **drawn}
 
     xml_str, field_values, render_kwargs = spec.generate(seed, **gen_opts)
     field_errors = validate_field_values(doctype, field_values)  # log-only, ver validation/schemas.py
@@ -98,8 +128,15 @@ def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, 
         tmp.write(pdf_bytes)
         tmp.flush()
 
-        dpi = rng.choice(list(dpi_options))
-        images = rasterize(tmp.name, dpi=dpi)
+        if not need_images:
+            # só PDF/labels: sem rasterização nem degradação (bboxes limpas, sem dpi)
+            dpi, images = None, []
+        elif sample_opts is not None and sample_opts.dpi_weights:
+            dpi = weighted_choice(crng, sample_opts.dpi_weights)
+            images = rasterize(tmp.name, dpi=dpi)
+        else:
+            dpi = rng.choice(list(dpi_options))
+            images = rasterize(tmp.name, dpi=dpi)
 
         source = {
             "xml_path": f"xml/{index // 10_000:04d}/{sid}.xml",
@@ -119,14 +156,17 @@ def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, 
             flatten_fn=spec.flatten_fn, has_vector_barcode=spec.has_vector_barcode,
         )
         label["kie"] = spec.kie_builder(field_values, label.pop("field_id_to_element"))
-        label["dpi"] = dpi
-
-        image_aug, label, aug_params = augment_document(
-            images[0], label, field_values, seed=seed, context=spec.augment_context(field_values)
-        )
-        image_geo = None
-        if gen_geo:
-            image_geo, geo_params = augment_geometric_variant(images[0], seed=seed)
+        n_pages = len(label["pages"])
+        image_aug = image_geo = aug_params = None
+        if need_images:
+            label["dpi"] = dpi
+            aug_kwargs = draw_augmentation(sample_opts.augmentation, crng) if sample_opts is not None else {}
+            image_aug, label, aug_params = augment_document(
+                images[0], label, field_values, seed=seed, context=spec.augment_context(field_values),
+                **aug_kwargs,
+            )
+            if gen_geo:
+                image_geo, geo_params = augment_geometric_variant(images[0], seed=seed)
 
     try:
         LabelRecord(**label)
@@ -142,11 +182,15 @@ def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, 
         "index": index,
         "dpi": dpi,
         "image_source": image_source,
-        "n_pages": len(images),
+        "n_pages": n_pages,
+        "match_rate": label["extraction_stats"]["match_rate"],
         "field_errors": field_errors,
         "label_schema_ok": label_schema_ok,
         "augmentation": aug_params,
     }
+    if sample_opts is not None:
+        meta["variants"] = drawn  # o que o YAML sorteou para esta amostra
+        meta["outputs"] = outputs
     # Variante estrutural (quando o gerador expõe): perfil sorteado, config do
     # renderer e formato de CNPJ por parte — para estratificar splits/avaliação.
     for key in ("_template_id", "_profile", "_render", "_doc_formats"):
@@ -177,8 +221,16 @@ def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, 
             "occlusion": occ,
         }
 
+    if qwen is not None:
+        from export.qwen import write_qwen_sample
+
+        # fragmento ANTES do meta.json: meta pronto => fragmento pronto (resume)
+        page_imgs = {1: image_aug, **{n: im for n, im in enumerate(images, 1) if n > 1}}
+        frag = write_qwen_sample(out_dir, doctype, index, sid, split, label, page_imgs, qwen)
+        meta["qwen_vl"] = {"records": len(frag["records"]), **frag["stats"]}
+
     write_sample(out_dir, doctype, index, sid, xml_str, pdf_bytes, images, image_aug, image_geo,
-                 label, meta, texts)
+                 label, meta, texts, outputs=outputs)
 
     return {
         "doc_id": sid,
@@ -186,7 +238,7 @@ def _generate_one_inner(doctype, split, index, sid, seed, out_dir, dpi_options, 
         "split": split,
         "seed": seed,
         "match_rate": label["extraction_stats"]["match_rate"],
-        "n_pages": len(label["pages"]),
+        "n_pages": n_pages,
         "has_html": html_res is not None,
         "text_fidelity": text_fidelity,
     }
@@ -197,15 +249,21 @@ def _read_existing_manifest_row(out_dir, doctype, index, sid):
 
     paths = sample_paths(out_dir, doctype, index, sid)
     try:
-        label = json.loads(paths["label"].read_text(encoding="utf8"))
         meta = json.loads(paths["meta"].read_text(encoding="utf8"))
+        # `outputs.labels: false` -> sem label no disco; meta guarda o necessário
+        if paths["label"].exists():
+            label = json.loads(paths["label"].read_text(encoding="utf8"))
+            match_rate = label.get("extraction_stats", {}).get("match_rate", 0.0)
+            n_pages = len(label.get("pages", []))
+        else:
+            match_rate, n_pages = meta.get("match_rate", 0.0), meta.get("n_pages", 0)
         return {
             "doc_id": sid,
             "doctype": doctype,
             "split": meta.get("split"),
             "seed": meta.get("seed"),
-            "match_rate": label.get("extraction_stats", {}).get("match_rate", 0.0),
-            "n_pages": len(label.get("pages", [])),
+            "match_rate": match_rate,
+            "n_pages": n_pages,
             "has_html": "html" in meta,
             "text_fidelity": meta.get("html", {}).get("text_fidelity"),
         }

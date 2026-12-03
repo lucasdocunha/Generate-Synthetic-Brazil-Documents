@@ -1,0 +1,78 @@
+# Base sintética para fine-tuning de Qwen2.5-VL (extração de campos com bbox_2d).
+#   python -m pipeline.cli generate --config examples/configs/qwen_vl_50k.yaml
+# Reexportar o JSONL com outros min/max_pixels/prompt/labels, sem regenerar:
+#   python -m pipeline.cli export-qwen --config examples/configs/qwen_vl_50k.yaml
+#
+# Pesos são relativos (60/20/... ou 0.6/0.2/... dá no mesmo). `count` é o TOTAL.
+run:
+  count: 50000
+  seed: 42
+  workers: 8
+  out_dir: dataset_qwen
+  splits: {train: 0.8, val: 0.1, test: 0.1}
+
+render:
+  dpi: {150: 1, 200: 2, 300: 1}      # lista [150, 200, 300] = uniforme
+
+documents:                             # mix de tipos, em %
+  danfe:
+    weight: 55
+    cnpj_alnum_ratio: 0.3              # fração de CNPJs alfanuméricos (IN RFB 2.229/2024)
+    erp_style:                         # layout do DANFE (fixa logo; classic_landscape = paisagem)
+      standard: 20
+      linx_autosystem: 20
+      xpert: 20
+      galago: 15
+      minimal_open: 15
+      classic_landscape: 10
+    profile:                           # float = probabilidade; dict = pesos; ausente = padrão do gerador
+      dest_pj: 0.6
+      transporta: 0.5
+      cobr: 0.45
+      regime: {normal: 0.55, simples: 0.35, mei: 0.10}
+  nfe_portal:
+    weight: 10
+    portal_variant: {classic_fazenda: 1, modern_svrs: 1}
+  nfse_legado:
+    weight: 15
+  dacte: {weight: 8}
+  damdfe: {weight: 4}
+  danfse: {weight: 5}
+  dacce: {weight: 3}
+
+augmentation:                          # defaults = os valores de sempre
+  artifact_preset:
+    none: 20
+    stamps_only: 30
+    stamp_and_cnpj: 20
+    pos_overlay: 15
+    signature_and_scratches: 15
+  tilt: {probability: 0.65, min_deg: 0.7, max_deg: 3.8}
+  scan_mode: {clean_digital: 20, color_scan: 48, bw_binarized_scan: 32}
+
+outputs:                               # o que fica em disco além do export de treino
+  xml: false
+  pdf: false
+  images: false                        # páginas limpas
+  images_aug: false                    # o Qwen já guarda a imagem redimensionada em qwen_vl/images
+  images_geo: false
+  labels: true                         # labels/<id>.json (necessário p/ `export-qwen` e `validate`)
+  html: false
+
+exports:
+  qwen_vl:
+    enabled: true
+    model: qwen2_5_vl                  # qwen2_5_vl: lados múltiplos de 28, pixels absolutos
+                                       # qwen3_vl:   lados múltiplos de 32, coordenadas 0-1000
+    # Fixe os MESMOS valores no processor do treino (min_pixels/max_pixels).
+    min_pixels: 200704                 # 256 * 28 * 28
+    max_pixels: 1605632                # 2048 * 28 * 28
+    prompt: "Extract the document fields. Return JSON with label, text and bbox_2d."
+    labels:
+      include: ["*"]                   # globs sobre o field_id (todos os campos com bbox)
+      exclude: []
+      rename: {emit_cnpj_cpf: cnpj_emitente}
+    occlusion_threshold: 0.5           # descarta campo coberto por carimbo/POS/assinatura (1.0 desliga)
+    min_box_px: 4                      # menor lado aceito, em px da imagem redimensionada
+    image_format: png                  # png | jpg (jpg_quality: 92)
+    pages: first                       # first | all (páginas >= 2 usam a imagem limpa)

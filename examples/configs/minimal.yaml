@@ -1,0 +1,6 @@
+# Menor config possível: 100 amostras, todos os tipos com o mesmo peso,
+# artefatos e degradações como o gerador sempre fez.
+#   python -m pipeline.cli generate --config examples/configs/minimal.yaml
+run:
+  count: 100
+  out_dir: dataset
